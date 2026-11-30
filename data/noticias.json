@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 21:57 hrs",
+  "actualizado": "30/11/2026 09:05 hrs",
   "total": 24,
   "noticias": [
     {
@@ -150,10 +150,64 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Anuncia Radio Centro programa contra abuso sexual infantil",
-      "resumen": "Radio Centro anunció un programa para prevenir y atender el abuso sexual infantil y adolescente, tras el testimonio de Ximena Santaolalla.",
-      "link": "https://www.reforma.com/anuncia-radio-centro-programa-contra-abuso-sexual-infantil/ar3324028",
-      "fecha": "29 Nov 2026, 21:08 hrs"
+      "titulo": "Temen desaparición de clusters en NL",
+      "resumen": "Alertan que ante falta del apoyo económico del Gobierno estatal, al menos media docena de clusters industriales temen su desaparición.",
+      "link": "https://www.reforma.com/temen-desaparicion-de-clusters-en-nl/ar3324066",
+      "fecha": "30 Nov 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Salen en octubre 892 mdp de capitales",
+      "resumen": "En octubre se registró la salida de capitales por 892 mdp en la tenencia de valores gubernamentales por residentes en el extranjero.",
+      "link": "https://www.reforma.com/salen-en-octubre-892-mdp-de-capitales/ar3324074",
+      "fecha": "30 Nov 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Retoma peso bajas; se vende dólar en $19.77",
+      "resumen": "El tipo de cambio se negocia en $19.77 por dólar, con un descenso del 0.76% para la moneda mexicana frente al cierre del viernes.",
+      "link": "https://www.reforma.com/retoma-peso-bajas-se-vende-dolar-en-19-77/ar3324201",
+      "fecha": "30 Nov 2026, 08:17 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Sube en NL a 23% empleo precario",
+      "resumen": "En Nuevo León sube 23% empleo en condiciones críticas de ocupación, según el Inegi.",
+      "link": "https://www.reforma.com/sube-en-nl-a-23-empleo-precario/ar3324117",
+      "fecha": "30 Nov 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Retan a transporte peaje y gasolinas",
+      "resumen": "La industria del transporte y la logística enfrentarán retos operativos ante los pagos digitales de peaje y gasolinas, dice experto.",
+      "link": "https://www.reforma.com/retan-a-transporte-peaje-y-gasolinas/ar3324012",
+      "fecha": "30 Nov 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Estarían SpaceX y Tesla cerca de alcanzar acuerdo de fusión",
+      "resumen": "SpaceX y Tesla, dirigidas por Elon Musk, podrían alcanzar un acuerdo de fusión antes de que termine el año, informó The Wall Street Journal.",
+      "link": "https://www.reforma.com/estarian-spacex-y-tesla-cerca-de-alcanzar-acuerdo-de-fusion/ar3324180",
+      "fecha": "30 Nov 2026, 07:09 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cae 15% obra en NL",
+      "resumen": "En septiembre, el valor total de la construcción de obras localizadas en NL cayó 14.7%, a 6,206 mdp, respecto al mismo mes de 2025.",
+      "link": "https://www.reforma.com/cae-15-obra-en-nl/ar3324072",
+      "fecha": "30 Nov 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
@@ -163,60 +217,6 @@
       "resumen": "Pago en efectivo en gasolineras y casetas no será eliminado el 18 de diciembre y habrá plan para que sea gradual en 2027, aclaró Hacienda.",
       "link": "https://www.reforma.com/sera-gradual-en-2027-eliminacion-de-efectivo-en-gasolineras/ar3323448",
       "fecha": "28 Nov 2026, 13:57 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Anuncian quiebre bancario de United Fidelity",
-      "resumen": "Los reguladores federales de EU cerraron el United Fidelity Bank en lo que es la mayor quiebra bancaria en ese país en últimos dos años.",
-      "link": "https://www.reforma.com/anuncian-quiebre-bancario-de-united-fidelity/ar3323411",
-      "fecha": "28 Nov 2026, 11:16 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Epochal: la startup de IA que dice predecir el futuro",
-      "resumen": "Tres miembros fundadores de xAI se unieron para crear una compañía de IA con el ambicioso proyecto de predecir acontecimientos futuros.",
-      "link": "https://www.reforma.com/epochal-la-startup-de-ia-que-dice-predecir-el-futuro/ar3323291",
-      "fecha": "28 Nov 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "'Asusta' a empleados potencia de modelos de IA",
-      "resumen": "Reporta Axios que modelos internos de Anthropic y OpenAI son tan potentes que muchos empleados dudan de lanzarlos con seguridad.",
-      "link": "https://www.reforma.com/asusta-a-empleados-potencia-de-modelos-de-ia/ar3323289",
-      "fecha": "28 Nov 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Pagan 29% de regios en efectivo en gasolineras",
-      "resumen": "Pagos sólo digitales en gasolineras y casetas complicarán a 29.1% de usuarios de Nuevo León que paga en efectivo, dice PetroIntelligence.",
-      "link": "https://www.reforma.com/pagan-29-de-regios-en-efectivo-en-gasolineras/ar3323284",
-      "fecha": "28 Nov 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Van por quitar efectivo en gasolineras y casetas",
-      "resumen": "La SHCP oficializó el pago digital obligatorio en gasolineras y casetas de peaje del país; la eliminación del efectivo será gradual.",
-      "link": "https://www.reforma.com/van-por-quitar-efectivo-en-gasolineras-y-casetas/ar3323249",
-      "fecha": "28 Nov 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Anunciarán en 2027 ganador del Corredor del Golfo de México",
-      "resumen": "Empresa ganadora del proyecto carretero Corredor del Golfo de México será anunciada el próximo 7 de enero de 2027, informó Banobras.",
-      "link": "https://www.reforma.com/anunciaran-en-2027-ganador-del-corredor-del-golfo-de-mexico/ar3323188",
-      "fecha": "27 Nov 2026, 19:35 hrs"
     }
   ]
 }
