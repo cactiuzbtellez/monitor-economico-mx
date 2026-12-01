@@ -1,7 +1,16 @@
 {
-  "actualizado": "30/11/2026 09:05 hrs",
+  "actualizado": "01/12/2026 00:27 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "AMIS respalda reforma a seguros de gastos médicos, pero advierte riesgos en la portabilidad de pólizas",
+      "resumen": "El sector descarta que los cambios amenacen a las aseguradoras, pero pide a los diputados abrir un diálogo técnico y lamenta que se excluyera un seguro básico para adultos mayores.",
+      "link": "https://expansion.mx/economia/2026/11/30/amis-respalda-reforma-a-seguros-de-gastos-medicos-pero-advierte-riesgos-en-la-portabilidad-de-polizas",
+      "fecha": "30 Nov 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,39 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México gana primera batalla pero no la guerra en aranceles con Donald Trump",
-      "resumen": "Si bien la presidenta Sheinbaum busca cerrar un acuerdo con Donald Trump en Mar-a-Lago, Kenneth Smith recomienda pactar una exclusión de la Sección 232 para evitar nuevos aranceles por seguridad nacio…",
-      "link": "https://expansion.mx/economia/2026/11/27/mexico-blindar-t-mec-cheque-blanco-arancelario",
-      "fecha": "27 Nov 2026, 05:55 hrs"
+      "titulo": "Walmart lleva inteligencia artificial y experiencias interactivas a sus nuevas tiendas en México",
+      "resumen": "Los establecimientos incorporan herramientas de inteligencia artificial para la planeación comercial, dispositivos digitales para empleados y espacios interactivos en categorías como electrónica, hoga…",
+      "link": "https://expansion.mx/empresas/2026/11/30/walmart-tiendas-inteligencia-artificial-mexico",
+      "fecha": "30 Nov 2026, 21:57 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Telcel, AT&T, Bait y Movistar van por tus 200 pesos, pero una recarga de 30 días puede rendirte mucho menos",
+      "resumen": "Por 200 pesos, las compañías ofrecen paquetes de datos con llamadas, redes sociales ilimitadas y servicios adicionales. Esto es lo que hace diferente a cada una.",
+      "link": "https://expansion.mx/empresas/2026/11/30/telcel-at-t-bait-movistar-compiten-con-recargas-200-pesos",
+      "fecha": "30 Nov 2026, 17:59 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Dish recurre a concurso mercantil tras perder clientes en medio del avance del streaming",
+      "resumen": "La empresa busca reestructurar sus obligaciones financieras bajo supervisión judicial, luego de que sus ingresos cayeran 73.3% en cuatro años y su base de clientes descendiera por debajo del millón.",
+      "link": "https://expansion.mx/empresas/2026/11/30/dish-concurso-mercantil-pierde-ingresos",
+      "fecha": "30 Nov 2026, 17:11 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "VinFast adquiere por 370 millones de dólares la planta de Nissan y Mercedes-Benz para fabricar eléctricos en México",
+      "resumen": "Las instalaciones, que tienen una capacidad máxima de diseño de 200,000 vehículos anuales, servirán como plataforma para desarrollar manufactura local y atender los mercados de México y América Latina…",
+      "link": "https://expansion.mx/empresas/2026/11/30/vinfast-compra-planta-de-nissan-y-mercedes-benz-mexico",
+      "fecha": "30 Nov 2026, 13:22 hrs"
     },
     {
       "fuente": "Expansión",
@@ -82,15 +118,6 @@
       "resumen": "Después de descontinuar mundialmente el modelo de combustión en 2025, la automotriz japonesa recupera su nombre para lanzar su primer vehículo eléctrico urbano, que llegará a distintos mercados en 202…",
       "link": "https://expansion.mx/empresas/2026/11/27/suzuki-resucita-ignis-electrico-mexico-2027",
       "fecha": "27 Nov 2026, 17:09 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Dish recurre a concurso mercantil tras perder clientes en medio del avance del streaming",
-      "resumen": "La empresa busca reestructurar sus obligaciones financieras bajo supervisión judicial, luego de que sus ingresos cayeran 73.3% en cuatro años y su base de clientes descendiera por debajo del millón.",
-      "link": "https://expansion.mx/empresas/2026/11/27/dish-concurso-mercantil-caida-negocio-tv-satelital",
-      "fecha": "27 Nov 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -120,103 +147,76 @@
       "fecha": "26 Nov 2026, 10:45 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "BMW X7 2027 combina lujo, amplitud y tecnología en cada trayecto",
-      "resumen": "Con tres filas de asientos, motor Mild Hybrid de seis cilindros y tecnología de asistencia a la conducción, el BMW X7 xDrive40i 2027 reúne espacio, dinamismo y confort para distintos estilos de viaje.",
-      "link": "https://expansion.mx/empresas/2026/11/25/bmw-x7-2027-combina-lujo-y-tecnologia",
-      "fecha": "25 Nov 2026, 16:05 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Telcel bonificará megas gratis por fallas del 20 de noviembre: quién los recibirá y cuánto tiempo tendrá para usarlos",
-      "resumen": "Los datos móviles adicionales tendrán una vigencia de 30 días naturales y el momento en que se apliquen dependerá del tipo de servicio contratado.",
-      "link": "https://expansion.mx/empresas/2026/11/25/telcel-megas-gratis-bonificacion-fallas-20-noviembre-2026",
-      "fecha": "25 Nov 2026, 14:59 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Ni de Milán ni de Roma: Ferrioni es 100% chilanga y esta es la familia que la creó",
-      "resumen": "La marca nació en 1986 a partir de la Camisería Savoy, fundada por José Rión, y se consolidó como referente de elegancia casual.",
-      "link": "https://expansion.mx/empresas/2026/11/25/ferrioni-marca-mexicana-historia-perrito-terrier",
-      "fecha": "25 Nov 2026, 14:05 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Pierde minería 15,300 mdd por incendios y explosiones",
+      "resumen": "En las últimos 20 años, las catástrofes naturales dejaron en la industria minera mundial pérdidas por 15 mil 800 millones de dólares.",
+      "link": "https://www.reforma.com/pierde-mineria-15-300-mdd-por-incendios-y-explosiones/ar3324692",
+      "fecha": "30 Nov 2026, 20:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Temen desaparición de clusters en NL",
-      "resumen": "Alertan que ante falta del apoyo económico del Gobierno estatal, al menos media docena de clusters industriales temen su desaparición.",
-      "link": "https://www.reforma.com/temen-desaparicion-de-clusters-en-nl/ar3324066",
-      "fecha": "30 Nov 2026, 05:02 hrs"
+      "titulo": "Alcanzan pilotos de Aeroméxico acuerdo con aerolínea",
+      "resumen": "Pilotos de Aeroméxico aprobaron un nuevo contrato con alza salarial de 4.26% y tendrá vigencia hasta septiembre de 2028.",
+      "link": "https://www.reforma.com/alcanzan-pilotos-de-aeromexico-acuerdo-con-aerolinea/ar3324718",
+      "fecha": "30 Nov 2026, 20:34 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Salen en octubre 892 mdp de capitales",
-      "resumen": "En octubre se registró la salida de capitales por 892 mdp en la tenencia de valores gubernamentales por residentes en el extranjero.",
-      "link": "https://www.reforma.com/salen-en-octubre-892-mdp-de-capitales/ar3324074",
-      "fecha": "30 Nov 2026, 05:02 hrs"
+      "titulo": "Expulsa CIRT a Francisco Aguirre de su Consejo Directivo",
+      "resumen": "CIRT informó que expulsó a Francisco Aguirre de su Consejo Directivo luego de que Ximena Santaolalla denunció que abusó de ella siendo niña.",
+      "link": "https://www.reforma.com/expulsa-cirt-a-francisco-aguirre-de-su-consejo-directivo/ar3324711",
+      "fecha": "30 Nov 2026, 20:19 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Retoma peso bajas; se vende dólar en $19.77",
-      "resumen": "El tipo de cambio se negocia en $19.77 por dólar, con un descenso del 0.76% para la moneda mexicana frente al cierre del viernes.",
-      "link": "https://www.reforma.com/retoma-peso-bajas-se-vende-dolar-en-19-77/ar3324201",
-      "fecha": "30 Nov 2026, 08:17 hrs"
+      "titulo": "Nombran a Rocio Jalil country manager de Amazon México",
+      "resumen": "Amazon México anunció el nombramiento de Rocio Jalil como nueva country manager para el País a partir de 2027.",
+      "link": "https://www.reforma.com/nombran-a-rocio-jalil-country-manager-de-amazon-mexico/ar3324666",
+      "fecha": "30 Nov 2026, 18:48 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sube en NL a 23% empleo precario",
-      "resumen": "En Nuevo León sube 23% empleo en condiciones críticas de ocupación, según el Inegi.",
-      "link": "https://www.reforma.com/sube-en-nl-a-23-empleo-precario/ar3324117",
-      "fecha": "30 Nov 2026, 05:02 hrs"
+      "titulo": "Dejan de cobrar 124 mmdp por estímulos al IEPS.-Banamex",
+      "resumen": "Los estímulos al IEPS a combustibles costaron 124 mil mdp al fisco en 2026 y refinar en vez de exportar, 145 mil mdp, calcula Banamex.",
+      "link": "https://www.reforma.com/dejan-de-cobrar-124-mmdp-por-estimulos-al-ieps-banamex/ar3324641",
+      "fecha": "30 Nov 2026, 18:30 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Retan a transporte peaje y gasolinas",
-      "resumen": "La industria del transporte y la logística enfrentarán retos operativos ante los pagos digitales de peaje y gasolinas, dice experto.",
-      "link": "https://www.reforma.com/retan-a-transporte-peaje-y-gasolinas/ar3324012",
-      "fecha": "30 Nov 2026, 05:02 hrs"
+      "titulo": "Suma peso 3 meses con depreciación frente a dólar",
+      "resumen": "El peso cerró noviembre con una caída acumulada mensual de 90.57 centavos frente al dólar, sumando su tercer mes consecutivo con pérdidas.",
+      "link": "https://www.reforma.com/suma-peso-3-meses-con-depreciacion-frente-a-dolar/ar3324588",
+      "fecha": "30 Nov 2026, 18:28 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Estarían SpaceX y Tesla cerca de alcanzar acuerdo de fusión",
-      "resumen": "SpaceX y Tesla, dirigidas por Elon Musk, podrían alcanzar un acuerdo de fusión antes de que termine el año, informó The Wall Street Journal.",
-      "link": "https://www.reforma.com/estarian-spacex-y-tesla-cerca-de-alcanzar-acuerdo-de-fusion/ar3324180",
-      "fecha": "30 Nov 2026, 07:09 hrs"
+      "titulo": "Arranca cuarto paso para cruce de ganado a EU",
+      "resumen": "Arrancaron las operaciones del cuarto paso fronterizo de ganado en pie a EU, pertenece a Nogales, Sonora, según autoridades del Gobierno.",
+      "link": "https://www.reforma.com/arranca-cuarto-paso-para-cruce-de-ganado-a-eu/ar3324576",
+      "fecha": "30 Nov 2026, 18:28 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cae 15% obra en NL",
-      "resumen": "En septiembre, el valor total de la construcción de obras localizadas en NL cayó 14.7%, a 6,206 mdp, respecto al mismo mes de 2025.",
-      "link": "https://www.reforma.com/cae-15-obra-en-nl/ar3324072",
-      "fecha": "30 Nov 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Será gradual en 2027 eliminación de efectivo en gasolineras",
-      "resumen": "Pago en efectivo en gasolineras y casetas no será eliminado el 18 de diciembre y habrá plan para que sea gradual en 2027, aclaró Hacienda.",
-      "link": "https://www.reforma.com/sera-gradual-en-2027-eliminacion-de-efectivo-en-gasolineras/ar3323448",
-      "fecha": "28 Nov 2026, 13:57 hrs"
+      "titulo": "Refleja déficit con China dependencia de insumos.- analista",
+      "resumen": "El déficit con China refleja una dependencia de insumos más que un exceso de consumo, según un análisis de Consultores Internacionales.",
+      "link": "https://www.reforma.com/refleja-deficit-con-china-dependencia-de-insumos-analista/ar3324557",
+      "fecha": "30 Nov 2026, 18:28 hrs"
     }
   ]
 }
