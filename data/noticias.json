@@ -1,7 +1,61 @@
 {
-  "actualizado": "01/12/2026 00:27 hrs",
+  "actualizado": "01/12/2026 21:59 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Remesas crecen apenas 2.6% en octubre, reporta Banxico",
+      "resumen": "De enero a octubre, México recibió 53,255 millones de dólares por concepto de remesas, un flujo mayor al mismo periodo del año pasado cuando reportó 51,894 millones.",
+      "link": "https://expansion.mx/economia/2026/12/01/remesas-octubre-2026-banxico-crecen",
+      "fecha": "01 Dec 2026, 09:36 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México vuelve al déficit agropecuario con importaciones récord",
+      "resumen": "Las importaciones alcanzaron un máximo de 16,449 millones de dólares a septiembre, impulsadas principalmente por las compras de soya y maíz. Las exportaciones cayeron 2.3% y dejaron un saldo negativo …",
+      "link": "https://expansion.mx/economia/2026/12/01/deficit-agropecuario-mexico-importaciones-record",
+      "fecha": "01 Dec 2026, 05:55 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "De las fricciones con AMLO a Sheinbaum: México vende más a España y la inversión repunta",
+      "resumen": "Tras el triunfo del Partido Popular, Sheinbaum aseguró que el vínculo bilateral seguirá. Las exportaciones mexicanas al país ibérico crecieron 32.7% hasta septiembre de 2026.",
+      "link": "https://expansion.mx/economia/2026/11/30/mexico-espana-comercio-inversion-amlo-sheinbaum",
+      "fecha": "30 Nov 2026, 16:40 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Menos ISR e ingresos de Pemex dejan caídas en las finanzas públicas a octubre",
+      "resumen": "Cifras actualizadas de Hacienda refieren que también cayó la recaudación de IEPS que se cobran a las gasolinas y diésel, principalmente por otorgar estímulos fiscales.",
+      "link": "https://expansion.mx/economia/2026/11/30/isr-pemex-ieps-caen-ingresos-shcp-octubre",
+      "fecha": "30 Nov 2026, 16:14 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Seguro de gastos médicos reporta caída en utilidades de 52.3%; impactan inflación elevada y siniestros más caros",
+      "resumen": "Por cada 100 pesos de prima, las aseguradoras registraron costos de 100.3 pesos. Algunos clientes ya no pudieron pagar la renovación de su póliza, aunque crecieron las nuevas contrataciones, según la …",
+      "link": "https://expansion.mx/economia/2026/11/30/seguro-de-gastos-medicos-reporta-caida-en-utilidades-de-52-3-impactan-inflacion-elevada-y-siniestros-mas-caros",
+      "fecha": "30 Nov 2026, 16:02 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Las Afores cobrarán menos comisión en 2027, confirma Consar",
+      "resumen": "Se estima que la disminución de la comisión promedio de 0.54% a 0.53% que se aplicará el año próximo, traerá un ahorro adicional de cerca de 6,000 millones de pesos para el periodo 2027 a 2031.",
+      "link": "https://expansion.mx/economia/2026/11/30/las-afores-cobraran-menos-comision-en-2027-confirma-consar",
+      "fecha": "30 Nov 2026, 14:12 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -19,60 +73,6 @@
       "resumen": "Por tercera semana consecutiva, la gasolina Premium no tendrá estímulo fiscal; se le cobrarán 5.66 pesos de IEPS por litro. Al diésel se le cobrará un IEPS doblemente mayor al que pagó hasta hoy viern…",
       "link": "https://expansion.mx/economia/2026/11/27/gasolina-magna-premium-diesel-hacienda-subsidio-ieps",
       "fecha": "27 Nov 2026, 18:08 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "El campo mexicano quiere evitar una guerra comercial si EU limita la fresa",
-      "resumen": "Productores alertan que el caso de la fresa de invierno podría provocar represalias. Tras las elecciones en EU, el CNA ve margen para negociar, aunque duda de que Trump ceda.",
-      "link": "https://expansion.mx/economia/2026/11/27/campo-mexicano-guerra-comercial-si-eu-limita-fresa",
-      "fecha": "27 Nov 2026, 15:08 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Más vigilancia y menos tiempos de espera motivan a Hacienda a eliminar el efectivo en gasolineras y casetas",
-      "resumen": "La SHCP detalló en el Diario Oficial de la Federación los motivos para agilizar y promover los pagos digitales y electrónicos para la venta de gasolinas y cobro de peajes.",
-      "link": "https://expansion.mx/economia/2026/11/27/motivos-hacienda-pagos-digitales-gasolineras-casetas",
-      "fecha": "27 Nov 2026, 14:30 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Tendencias globales que perfilan el futuro de las inversiones en México",
-      "resumen": "La transición hacia un mundo fragmentado, los ajustes en la política monetaria en Estados Unidos y el avance de la inteligencia artificial redefinen la gestión de portafolios en el entorno local.",
-      "link": "https://expansion.mx/economia/2026/11/27/tendencias-globales-que-perfilan-el-futuro-de-las-inversiones-en-mexico",
-      "fecha": "27 Nov 2026, 13:14 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Nu bajará los rendimientos de sus cajitas en diciembre, pero hay una forma de conservar el 13%",
-      "resumen": "La fintech ajustará las tasas de sus herramientas de ahorro en diciembre, además puso una condición para conservar uno de los mayores rendimientos.",
-      "link": "https://expansion.mx/economia/2026/11/27/nu-bajara-rendimientos-cajitas-diciembre",
-      "fecha": "27 Nov 2026, 13:02 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Ley de Economía Digital: Bancos y empresas alistan campaña nacional para impulsar pagos digitales y reducir comisiones",
-      "resumen": "Impulso a campñas de educación financiera en el país, así como promociones en compra de tags y terminales puntop de venta, son la apuesta de arranque para impulsar los pagos digitales",
-      "link": "https://expansion.mx/economia/2026/11/27/ley-de-economia-digital-bancos-y-empresas-alistan-campana-nacional-para-impulsar-pagos-digitales-y-reducir-comisiones",
-      "fecha": "27 Nov 2026, 12:47 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México supera en octubre sus exportaciones de todo 2025 y alcanza 713,203 mdd",
-      "resumen": "Las ventas al exterior crecieron 30.3% de enero a octubre, impulsadas por las manufacturas. México pasó del déficit a un superávit comercial de 9,552.5 mdd.",
-      "link": "https://expansion.mx/economia/2026/11/27/exportaciones-mexico-record-octubre-2026",
-      "fecha": "27 Nov 2026, 07:59 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,73 +150,73 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Pierde minería 15,300 mdd por incendios y explosiones",
-      "resumen": "En las últimos 20 años, las catástrofes naturales dejaron en la industria minera mundial pérdidas por 15 mil 800 millones de dólares.",
-      "link": "https://www.reforma.com/pierde-mineria-15-300-mdd-por-incendios-y-explosiones/ar3324692",
-      "fecha": "30 Nov 2026, 20:40 hrs"
+      "titulo": "Murió Warren Buffett",
+      "resumen": "El inversionista estadounidense Warren Buffett, el 'Oráculo de Omaha', famoso por liderar Berkshire Hathaway, murió a los 96 años.",
+      "link": "https://www.reforma.com/murio-warren-buffett/ar3325322",
+      "fecha": "01 Dec 2026, 17:17 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Alcanzan pilotos de Aeroméxico acuerdo con aerolínea",
-      "resumen": "Pilotos de Aeroméxico aprobaron un nuevo contrato con alza salarial de 4.26% y tendrá vigencia hasta septiembre de 2028.",
-      "link": "https://www.reforma.com/alcanzan-pilotos-de-aeromexico-acuerdo-con-aerolinea/ar3324718",
-      "fecha": "30 Nov 2026, 20:34 hrs"
+      "titulo": "Advierte EU a empresas en China",
+      "resumen": "El Gobierno de Estados Unidos advirtió a las empresas en territorio estadounidense sobre mayores riesgos en la operación en China.",
+      "link": "https://www.reforma.com/advierte-eu-a-empresas-en-china/ar3325356",
+      "fecha": "01 Dec 2026, 20:44 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Expulsa CIRT a Francisco Aguirre de su Consejo Directivo",
-      "resumen": "CIRT informó que expulsó a Francisco Aguirre de su Consejo Directivo luego de que Ximena Santaolalla denunció que abusó de ella siendo niña.",
-      "link": "https://www.reforma.com/expulsa-cirt-a-francisco-aguirre-de-su-consejo-directivo/ar3324711",
-      "fecha": "30 Nov 2026, 20:19 hrs"
+      "titulo": "Reducen cupos de exportación de carnes",
+      "resumen": "Para 2027, el Gobierno federal redujo los cupos de importación de carne de res y cerdo entre 10% y 20%.",
+      "link": "https://www.reforma.com/reducen-cupos-de-exportacion-de-carnes/ar3325394",
+      "fecha": "01 Dec 2026, 20:44 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Nombran a Rocio Jalil country manager de Amazon México",
-      "resumen": "Amazon México anunció el nombramiento de Rocio Jalil como nueva country manager para el País a partir de 2027.",
-      "link": "https://www.reforma.com/nombran-a-rocio-jalil-country-manager-de-amazon-mexico/ar3324666",
-      "fecha": "30 Nov 2026, 18:48 hrs"
+      "titulo": "Deja 4T pérdidas por 840 mil mdp por robo de combustibles",
+      "resumen": "Las pérdidas por robo y contrabando de combustibles durante los gobiernos de la 4T suman alrededor de 840 mil millones de pesos.",
+      "link": "https://www.reforma.com/deja-4t-perdidas-por-840-mil-mdp-por-robo-de-combustibles/ar3325148",
+      "fecha": "01 Dec 2026, 14:25 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Dejan de cobrar 124 mmdp por estímulos al IEPS.-Banamex",
-      "resumen": "Los estímulos al IEPS a combustibles costaron 124 mil mdp al fisco en 2026 y refinar en vez de exportar, 145 mil mdp, calcula Banamex.",
-      "link": "https://www.reforma.com/dejan-de-cobrar-124-mmdp-por-estimulos-al-ieps-banamex/ar3324641",
-      "fecha": "30 Nov 2026, 18:30 hrs"
+      "titulo": "Advierte AMIS alza en seguros médicos por reforma",
+      "resumen": "Reforma en materia de seguros de gastos médicos podría encarecer las pólizas y reducir las alternativas de aseguramiento, advierte AMIS.",
+      "link": "https://www.reforma.com/advierte-amis-alza-en-seguros-medicos-por-reforma/ar3325156",
+      "fecha": "01 Dec 2026, 14:30 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suma peso 3 meses con depreciación frente a dólar",
-      "resumen": "El peso cerró noviembre con una caída acumulada mensual de 90.57 centavos frente al dólar, sumando su tercer mes consecutivo con pérdidas.",
-      "link": "https://www.reforma.com/suma-peso-3-meses-con-depreciacion-frente-a-dolar/ar3324588",
-      "fecha": "30 Nov 2026, 18:28 hrs"
+      "titulo": "Propone Coparmex aplazar meta de salario mínimo",
+      "resumen": "El sector patronal propuso aplazar la meta de alcanzar 2.5 canastas básicas del 2030 para el 2032.",
+      "link": "https://www.reforma.com/propone-coparmex-aplazar-meta-de-salario-minimo/ar3325120",
+      "fecha": "01 Dec 2026, 14:14 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Arranca cuarto paso para cruce de ganado a EU",
-      "resumen": "Arrancaron las operaciones del cuarto paso fronterizo de ganado en pie a EU, pertenece a Nogales, Sonora, según autoridades del Gobierno.",
-      "link": "https://www.reforma.com/arranca-cuarto-paso-para-cruce-de-ganado-a-eu/ar3324576",
-      "fecha": "30 Nov 2026, 18:28 hrs"
+      "titulo": "Reprocha IP alto costo de la formalidad e inseguridad",
+      "resumen": "El sector privado reprochó al Gobierno el alto costo de la formalidad en el País, la inseguridad y la incertidumbre para invertir.",
+      "link": "https://www.reforma.com/reprocha-ip-alto-costo-de-la-formalidad-e-inseguridad/ar3325119",
+      "fecha": "01 Dec 2026, 14:14 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Refleja déficit con China dependencia de insumos.- analista",
-      "resumen": "El déficit con China refleja una dependencia de insumos más que un exceso de consumo, según un análisis de Consultores Internacionales.",
-      "link": "https://www.reforma.com/refleja-deficit-con-china-dependencia-de-insumos-analista/ar3324557",
-      "fecha": "30 Nov 2026, 18:28 hrs"
+      "titulo": "Elevan a 1.9% expectativa de PIB y a 4% la de inflación",
+      "resumen": "Especialistas elevaron a 1.9% las expectativas del crecimiento del PIB y a 4% las de la inflación.",
+      "link": "https://www.reforma.com/elevan-a-1-9-expectativa-de-pib-y-a-4-la-de-inflacion/ar3325004",
+      "fecha": "01 Dec 2026, 10:41 hrs"
     }
   ]
 }
