@@ -1,78 +1,114 @@
 {
-  "actualizado": "01/12/2026 21:59 hrs",
+  "actualizado": "02/12/2026 21:39 hrs",
   "total": 24,
   "noticias": [
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Remesas crecen apenas 2.6% en octubre, reporta Banxico",
-      "resumen": "De enero a octubre, México recibió 53,255 millones de dólares por concepto de remesas, un flujo mayor al mismo periodo del año pasado cuando reportó 51,894 millones.",
-      "link": "https://expansion.mx/economia/2026/12/01/remesas-octubre-2026-banxico-crecen",
-      "fecha": "01 Dec 2026, 09:36 hrs"
+      "titulo": "Las gasolineras y casetas enfrentan altos costos y falta de infraestructura para aceptar pagos digitales",
+      "resumen": "Estaciones de servicio esperan que se mantenga la comisión cero en 2027; STP propone una capacitación profunda ante el reto de disminuir el uso del efectivo en el país.",
+      "link": "https://expansion.mx/economia/2026/12/02/las-gasolineras-y-casetas-enfrentan-altos-costos-y-falta-de-infraestructura-para-aceptar-pagos-digitales",
+      "fecha": "02 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "México vuelve al déficit agropecuario con importaciones récord",
-      "resumen": "Las importaciones alcanzaron un máximo de 16,449 millones de dólares a septiembre, impulsadas principalmente por las compras de soya y maíz. Las exportaciones cayeron 2.3% y dejaron un saldo negativo …",
-      "link": "https://expansion.mx/economia/2026/12/01/deficit-agropecuario-mexico-importaciones-record",
-      "fecha": "01 Dec 2026, 05:55 hrs"
+      "titulo": "Coparmex pide dos años más para cumplir la meta de salario mínimo de Sheinbaum",
+      "resumen": "El organismo empresarial propone llegar a las 2.5 canastas básicas en 2032 y plantea para 2027 un aumento cercano a 8%.",
+      "link": "https://expansion.mx/economia/2026/12/01/coparmex-salario-minimo-aplazar-meta-sheinbaum",
+      "fecha": "01 Dec 2026, 18:48 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "De las fricciones con AMLO a Sheinbaum: México vende más a España y la inversión repunta",
-      "resumen": "Tras el triunfo del Partido Popular, Sheinbaum aseguró que el vínculo bilateral seguirá. Las exportaciones mexicanas al país ibérico crecieron 32.7% hasta septiembre de 2026.",
-      "link": "https://expansion.mx/economia/2026/11/30/mexico-espana-comercio-inversion-amlo-sheinbaum",
-      "fecha": "30 Nov 2026, 16:40 hrs"
+      "titulo": "Ninguno de los tres hijos de Warren Buffett terminó la universidad, ¿a qué se dedican?",
+      "resumen": "La herencia de una de las fortunas más grandes del mundo no pasará directamente a manos de su descendencia, sino de la filantropía.",
+      "link": "https://expansion.mx/economia/2026/12/01/hijos-de-warren-buffett-que-hacen",
+      "fecha": "01 Dec 2026, 17:52 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Menos ISR e ingresos de Pemex dejan caídas en las finanzas públicas a octubre",
-      "resumen": "Cifras actualizadas de Hacienda refieren que también cayó la recaudación de IEPS que se cobran a las gasolinas y diésel, principalmente por otorgar estímulos fiscales.",
-      "link": "https://expansion.mx/economia/2026/11/30/isr-pemex-ieps-caen-ingresos-shcp-octubre",
-      "fecha": "30 Nov 2026, 16:14 hrs"
+      "titulo": "Warren Buffett, el \"Oráculo de Omaha\", muere a los 96 años",
+      "resumen": "Berkshire Hathaway, firma que dirigió por años, confirmó el fallecimiento de Buffet esta tarde del 1 de diciembre de 2026.",
+      "link": "https://expansion.mx/economia/2026/12/01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos",
+      "fecha": "01 Dec 2026, 17:34 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Seguro de gastos médicos reporta caída en utilidades de 52.3%; impactan inflación elevada y siniestros más caros",
-      "resumen": "Por cada 100 pesos de prima, las aseguradoras registraron costos de 100.3 pesos. Algunos clientes ya no pudieron pagar la renovación de su póliza, aunque crecieron las nuevas contrataciones, según la …",
-      "link": "https://expansion.mx/economia/2026/11/30/seguro-de-gastos-medicos-reporta-caida-en-utilidades-de-52-3-impactan-inflacion-elevada-y-siniestros-mas-caros",
-      "fecha": "30 Nov 2026, 16:02 hrs"
+      "titulo": "Sheinbaum y empresarios firman renovación de PACIC para mantener canasta básica en 910 pesos",
+      "resumen": "Esta es la quinta renovación semestral del acuerdo, desde su lanzamiento en 2022, ésta aplicará hasta mayo de 2027 para 24 productos como leche, arroz, carne de puerco, aceite y tortillas de maíz de s…",
+      "link": "https://expansion.mx/economia/2026/12/01/sheinbaum-empresas-renovacion-pacic-diciembre-2026",
+      "fecha": "01 Dec 2026, 17:12 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Las Afores cobrarán menos comisión en 2027, confirma Consar",
-      "resumen": "Se estima que la disminución de la comisión promedio de 0.54% a 0.53% que se aplicará el año próximo, traerá un ahorro adicional de cerca de 6,000 millones de pesos para el periodo 2027 a 2031.",
-      "link": "https://expansion.mx/economia/2026/11/30/las-afores-cobraran-menos-comision-en-2027-confirma-consar",
-      "fecha": "30 Nov 2026, 14:12 hrs"
+      "titulo": "Fernando Chico Pardo nombra a sus hijos vicepresidentes del Consejo Administración de Banamex",
+      "resumen": "Andrés y Felipe Chico Hernández tomarán sus cargos una vez que se concrete la desconsolidación de Citi estimada a que ocurra durante 2027.",
+      "link": "https://expansion.mx/economia/2026/12/01/fernando-chico-pardo-nombra-a-sus-hijos-vicepresidentes-del-consejo-administracion-de-banamex",
+      "fecha": "01 Dec 2026, 15:46 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "AMIS respalda reforma a seguros de gastos médicos, pero advierte riesgos en la portabilidad de pólizas",
-      "resumen": "El sector descarta que los cambios amenacen a las aseguradoras, pero pide a los diputados abrir un diálogo técnico y lamenta que se excluyera un seguro básico para adultos mayores.",
-      "link": "https://expansion.mx/economia/2026/11/30/amis-respalda-reforma-a-seguros-de-gastos-medicos-pero-advierte-riesgos-en-la-portabilidad-de-polizas",
-      "fecha": "30 Nov 2026, 05:55 hrs"
+      "titulo": "AMIS advierte que seguros de gastos médicos serán más caros ante aprobación de iniciativa en Cámara de Diputados",
+      "resumen": "De acuerdo con el organismo gremial, el riesgo es que una reforma que busca ampliar la protección de los mexicanos termine generando mayores barreras económicas para acceder a ella",
+      "link": "https://expansion.mx/economia/2026/12/01/amis-advierte-que-seguros-de-gastos-medicos-podrian-ser-mas-caros-ante-aprobacion-de-iniciativa-en-camara-de-diputados",
+      "fecha": "01 Dec 2026, 14:43 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Hacienda cobrará 6.70 pesos de IEPS a gasolina Magna; va por su segunda semana sin subsidio",
-      "resumen": "Por tercera semana consecutiva, la gasolina Premium no tendrá estímulo fiscal; se le cobrarán 5.66 pesos de IEPS por litro. Al diésel se le cobrará un IEPS doblemente mayor al que pagó hasta hoy viern…",
-      "link": "https://expansion.mx/economia/2026/11/27/gasolina-magna-premium-diesel-hacienda-subsidio-ieps",
-      "fecha": "27 Nov 2026, 18:08 hrs"
+      "titulo": "Ferrocarriles urgen extender el T-MEC para modernizar el paso de carga en la frontera",
+      "resumen": "Asociaciones de México, Estados Unidos y Canadá piden reglas estables para invertir en infraestructura y equipos, así como menos barreras para el paso de mercancías.",
+      "link": "https://expansion.mx/economia/2026/12/01/ferrocarriles-prorroga-tmec-cruces-fronterizos",
+      "fecha": "01 Dec 2026, 14:07 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "“El Padre Tiempo siempre gana”: por qué Warren Buffett dejó la presidencia de Berkshire Hathaway 74 días antes de morir",
+      "resumen": "El inversionista dedicó seis décadas a construir un conglomerado financiero e industrial cuyo futuro dependía de una sucesión preparada con anticipación.",
+      "link": "https://expansion.mx/empresas/2026/12/1/por-que-warren-buffett-dejo-la-presidencia-de-berkshire-hathaway",
+      "fecha": "01 Dec 2026, 18:30 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Promtel asumirá las funciones satelitales del país tras el nombramiento de Enrique de la Rosa como director general",
+      "resumen": "El organismo, ahora encabezado por Enrique de la Rosa Ramos, administrará Mexsat y deberá resolver el reemplazo de Satmex 7 antes del 25 de marzo de 2027, cuando México podría perder una posición orbi…",
+      "link": "https://expansion.mx/empresas/2026711/01/mexico-tiene-marzo-2027-lugar-espacio-promtel",
+      "fecha": "01 Dec 2026, 13:38 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Campeche busca convertirse en un nuevo polo de energía solar con inversión de Copenhagen Infrastructure Partners",
+      "resumen": "Con financiamiento de 990 millones de dólares, Copenhagen Infrastructure Partners desarrolla dos centrales que sumarán 1,300 megawatts solares y 463 megawatts de almacenamiento, con operaciones previs…",
+      "link": "https://expansion.mx/empresas/2026/12/01/campeche-polo-energia-solar-inversion-copenhagen-cip",
+      "fecha": "01 Dec 2026, 12:27 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "La metodología in-house de Grupo Constructor G2B",
+      "resumen": "La compañía atiende la demanda de inversión en México con un modelo integral que abarca desde insumos hasta construcción, acelerando los tiempos de ejecución y garantizando estándares globales.",
+      "link": "https://expansion.mx/empresas/2026/12/01/la-metodologia-in-house-de-grupo-constructor-g2b",
+      "fecha": "01 Dec 2026, 09:33 hrs"
     },
     {
       "fuente": "Expansión",
@@ -111,112 +147,76 @@
       "fecha": "30 Nov 2026, 13:22 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Suzuki resucita al Ignis, pero ahora con motor eléctrico",
-      "resumen": "Después de descontinuar mundialmente el modelo de combustión en 2025, la automotriz japonesa recupera su nombre para lanzar su primer vehículo eléctrico urbano, que llegará a distintos mercados en 202…",
-      "link": "https://expansion.mx/empresas/2026/11/27/suzuki-resucita-ignis-electrico-mexico-2027",
-      "fecha": "27 Nov 2026, 17:09 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El hospital del Tec de Monterrey que impulsó el empresario detrás de Cemex y atiende más de 100,000 pacientes",
-      "resumen": "Más allá de su trayectoria al frente de Cemex, Lorenzo Zambrano también participó en el impulso de proyectos educativos y médicos del Tecnológico de Monterrey.",
-      "link": "https://expansion.mx/empresas/2026/11/26/hospital-empresario-cemex-tec-monterrey-atiende-100-000",
-      "fecha": "26 Nov 2026, 17:02 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "CFE obtiene concesión para competir con Telcel, AT&T y Movistar en el mercado móvil",
-      "resumen": "La empresa estatal podrá ofrecer servicios de telefonía e internet con fines de lucro, bajo nuevas obligaciones de transparencia financiera, inversión y compartición de infraestructura.",
-      "link": "https://expansion.mx/empresas/2026/11/26/cfe-concesion-competir-telcel-mercado-movil",
-      "fecha": "26 Nov 2026, 11:57 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Xcaret planea un hotel más económico para familias ante la menor ocupación en la Riviera Maya",
-      "resumen": "Miguel Quintana Pali planea un hotel donde seis personas paguen por una sola habitación y visiten los parques con horarios fijos, en un Caribe mexicano con menor ocupación hotelera.",
-      "link": "https://expansion.mx/empresas/2026/11/26/xcaret-evitar-efecto-tulum-abrira-hotel-barato",
-      "fecha": "26 Nov 2026, 10:45 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Proyectan más de 600 puentes para eliminar cruces de tren",
+      "resumen": "ATTRAPI informó que proyecta la construcción de más de 600 puentes vehiculares a lo largo de los nuevos corredores ferroviarios del País",
+      "link": "https://www.reforma.com/proyectan-mas-de-600-puentes-para-eliminar-cruces-de-tren/ar3326244",
+      "fecha": "02 Dec 2026, 20:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Murió Warren Buffett",
-      "resumen": "El inversionista estadounidense Warren Buffett, el 'Oráculo de Omaha', famoso por liderar Berkshire Hathaway, murió a los 96 años.",
-      "link": "https://www.reforma.com/murio-warren-buffett/ar3325322",
-      "fecha": "01 Dec 2026, 17:17 hrs"
+      "titulo": "Cambian reglas para procesar pagos con tarjetas en comercios",
+      "resumen": "Banxico y CNBV modificaron las reglas para pagos con tarjetas, que buscan reducir costos para los comercios y agilizar los depósitos.",
+      "link": "https://www.reforma.com/cambian-reglas-para-procesar-pagos-con-tarjetas-en-comercios/ar3326205",
+      "fecha": "02 Dec 2026, 19:41 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte EU a empresas en China",
-      "resumen": "El Gobierno de Estados Unidos advirtió a las empresas en territorio estadounidense sobre mayores riesgos en la operación en China.",
-      "link": "https://www.reforma.com/advierte-eu-a-empresas-en-china/ar3325356",
-      "fecha": "01 Dec 2026, 20:44 hrs"
+      "titulo": "Pactan precio de café en 53 pesos",
+      "resumen": "Caficultores de Chiapas y Nestlé pactaron un precio de compra por kilo de café en 53 pesos; oferta mayor a los 43 inicialmente ofrecidos.",
+      "link": "https://www.reforma.com/pactan-precio-de-cafe-en-53-pesos/ar3326175",
+      "fecha": "02 Dec 2026, 18:53 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reducen cupos de exportación de carnes",
-      "resumen": "Para 2027, el Gobierno federal redujo los cupos de importación de carne de res y cerdo entre 10% y 20%.",
-      "link": "https://www.reforma.com/reducen-cupos-de-exportacion-de-carnes/ar3325394",
-      "fecha": "01 Dec 2026, 20:44 hrs"
+      "titulo": "Cierra dólar en $19.52",
+      "resumen": "El dolar cerró este miércoles con una cotización de $19.52; cifra casi 14 centavos menor a lo registrado el martes.",
+      "link": "https://www.reforma.com/cierra-dolar-en-19-52/ar3326152",
+      "fecha": "02 Dec 2026, 18:26 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Deja 4T pérdidas por 840 mil mdp por robo de combustibles",
-      "resumen": "Las pérdidas por robo y contrabando de combustibles durante los gobiernos de la 4T suman alrededor de 840 mil millones de pesos.",
-      "link": "https://www.reforma.com/deja-4t-perdidas-por-840-mil-mdp-por-robo-de-combustibles/ar3325148",
-      "fecha": "01 Dec 2026, 14:25 hrs"
+      "titulo": "Subiría AICM 6.5% operaciones con mejora en infraestructura",
+      "resumen": "El AICM subiría sus operaciones 6.5 por ciento, si se concretan mejoras en infraestructura; pasaría de 46 a 49 por hora, según SICT.",
+      "link": "https://www.reforma.com/subiria-aicm-6-5-operaciones-con-mejora-en-infraestructura/ar3326087",
+      "fecha": "02 Dec 2026, 18:26 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte AMIS alza en seguros médicos por reforma",
-      "resumen": "Reforma en materia de seguros de gastos médicos podría encarecer las pólizas y reducir las alternativas de aseguramiento, advierte AMIS.",
-      "link": "https://www.reforma.com/advierte-amis-alza-en-seguros-medicos-por-reforma/ar3325156",
-      "fecha": "01 Dec 2026, 14:30 hrs"
+      "titulo": "Planea SICT eliminar efectivo en casetas a fines de 2027",
+      "resumen": "SICT eliminará el efectivo en casetas en cuatro etapas hasta fines de 2027 y permitirá pagar con código QR si el tag no es detectado.",
+      "link": "https://www.reforma.com/planea-sict-eliminar-efectivo-en-casetas-a-fines-de-2027/ar3326035",
+      "fecha": "02 Dec 2026, 18:26 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Propone Coparmex aplazar meta de salario mínimo",
-      "resumen": "El sector patronal propuso aplazar la meta de alcanzar 2.5 canastas básicas del 2030 para el 2032.",
-      "link": "https://www.reforma.com/propone-coparmex-aplazar-meta-de-salario-minimo/ar3325120",
-      "fecha": "01 Dec 2026, 14:14 hrs"
+      "titulo": "La receta de Buffett para 96 años: Coca-Cola y McDonald's",
+      "resumen": "Warren Buffett bebía al menos cinco latas de Coca-Cola al día y compraba su desayuno en McDonald's.",
+      "link": "https://www.reforma.com/la-receta-de-buffett-para-96-anos-coca-cola-y-mcdonalds/ar3325797",
+      "fecha": "02 Dec 2026, 11:59 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reprocha IP alto costo de la formalidad e inseguridad",
-      "resumen": "El sector privado reprochó al Gobierno el alto costo de la formalidad en el País, la inseguridad y la incertidumbre para invertir.",
-      "link": "https://www.reforma.com/reprocha-ip-alto-costo-de-la-formalidad-e-inseguridad/ar3325119",
-      "fecha": "01 Dec 2026, 14:14 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Elevan a 1.9% expectativa de PIB y a 4% la de inflación",
-      "resumen": "Especialistas elevaron a 1.9% las expectativas del crecimiento del PIB y a 4% las de la inflación.",
-      "link": "https://www.reforma.com/elevan-a-1-9-expectativa-de-pib-y-a-4-la-de-inflacion/ar3325004",
-      "fecha": "01 Dec 2026, 10:41 hrs"
+      "titulo": "Son comisiones principal obstáculo para pagos digitales",
+      "resumen": "Para 35% de negocios, las comisiones que cobran las instituciones financieras son el principal obstáculo para adoptar los pagos digitales.",
+      "link": "https://www.reforma.com/son-comisiones-principal-obstaculo-para-pagos-digitales/ar3326020",
+      "fecha": "02 Dec 2026, 15:54 hrs"
     }
   ]
 }
