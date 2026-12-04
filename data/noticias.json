@@ -1,7 +1,16 @@
 {
-  "actualizado": "03/12/2026 22:59 hrs",
+  "actualizado": "04/12/2026 07:59 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México, Chile, Colombia y Perú desaprovechan su relación comercial",
+      "resumen": "A 10 años de que la Alianza del Pacífico eliminó aranceles para la mayoría de productos que vende entre sí, apenas 2 de cada 100 dólares pasan por el acuerdo. Empresas mexicanas crecen presencia en la…",
+      "link": "https://expansion.mx/economia/2026/12/04/alianza-del-pacifico-comercio-entre-socios",
+      "fecha": "04 Dec 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -64,15 +73,6 @@
       "resumen": "La Canasta Digna en zonas urbanas tiene un costo de 11,956 pesos; mientras en zonas rurales el precio es de 18,269 pesos mensuales, montos que superan el ingreso básico del país.",
       "link": "https://expansion.mx/economia/2026/12/03/el-salario-minimo-cubre-44-de-los-alimentos-vivienda-y-ahorro-que-recomienda-la-conasami",
       "fecha": "03 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Aseguradoras reconocen “sensibilidad” de Sheinbaum a escuchar preocupaciones sobre reforma a gastos médicos",
-      "resumen": "La industria reiteró que la aprobación de la iniciativa en sus términos actuales encarecerá los seguros y hará difícil la contratación de esta protección financiera, particularmente a los adultos mayo…",
-      "link": "https://expansion.mx/economia/2026/12/02/aseguradoras-reconocen-sensibilidad-de-sheinbaum-a-escuchar-preocupaciones-sobre-reforma-a-gastos-medicos",
-      "fecha": "02 Dec 2026, 18:32 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,6 +150,33 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Enviamos mensaje equivocado.- Heath",
+      "resumen": "A un mes de salir de Banxico, Heath advierte que el banco central envía el mensaje equivocado y no puede presumir resultados en inflación.",
+      "link": "https://www.reforma.com/enviamos-mensaje-equivocado-heath/ar3327040",
+      "fecha": "04 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Reutilizan asiáticas plantas ya instaladas",
+      "resumen": "Compra del complejo COMPAS por parte de VinFast confirma el atractivo de México como hub de producción para las empresas asiática.",
+      "link": "https://www.reforma.com/reutilizan-asiaticas-plantas-ya-instaladas/ar3327029",
+      "fecha": "04 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cuesta más endeudarse y reduce margen fiscal",
+      "resumen": "El crecimiento de la deuda pública y el encarecimiento de su financiamiento han aumentado la presión sobre las finanzas del País.",
+      "link": "https://www.reforma.com/cuesta-mas-endeudarse-y-reduce-margen-fiscal/ar3327032",
+      "fecha": "04 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Impulsa CCE adopción de la IA",
       "resumen": "CCE aseguró que la IA es una oportunidad para que los trabajadores puedan mejorar su calidad de vida.",
       "link": "https://www.reforma.com/impulsa-cce-adopcion-de-la-ia/ar3326984",
@@ -159,64 +186,37 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierten de multas millonarias por incumplimiento ambiental",
-      "resumen": "Con la reforma a la ley ambiental, empresas sin permiso de impacto ambiental pagarían entre 6 y 234 millones de pesos, estimó Grupo CIITA.",
-      "link": "https://www.reforma.com/advierten-de-multas-millonarias-por-incumplimiento-ambiental/ar3326934",
-      "fecha": "03 Dec 2026, 19:09 hrs"
+      "titulo": "Pierde EU 6 mil empleos en noviembre",
+      "resumen": "El Departamento de Trabajo de EU dijo que en noviembre se perdieron  6 mil empleos netos, mientras que la tasa de desempleo cayó al 4%.",
+      "link": "https://www.reforma.com/pierde-eu-6-mil-empleos-en-noviembre/ar3327213",
+      "fecha": "04 Dec 2026, 07:50 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Rebota dólar a $19.69; borra peso apreciación de 2 sesiones",
-      "resumen": "El dólar cerró el jueves con una cotización de $19.69; cifra 16.17 centavos mayor a lo registrado el míércoles.",
-      "link": "https://www.reforma.com/rebota-dolar-a-19-69-borra-peso-apreciacion-de-2-sesiones/ar3326906",
-      "fecha": "03 Dec 2026, 18:05 hrs"
+      "titulo": "Sacude amenaza de hackeo de IA a criptomonedas",
+      "resumen": "¿Están preparados bancos, Gobiernos y empresas para enfrentar la nueva generación de amenazas digitales?",
+      "link": "https://www.reforma.com/sacude-amenaza-de-hackeo-de-ia-a-criptomonedas/ar3327065",
+      "fecha": "04 Dec 2026, 07:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Encarece auge tecnológico deuda de gobiernos",
-      "resumen": "La creciente escasez de capital a nivel mundial amenaza con encarecer el costo de la deuda de los gobiernos, advirtió BlackRock.",
-      "link": "https://www.reforma.com/encarece-auge-tecnologico-deuda-de-gobiernos/ar3326827",
-      "fecha": "03 Dec 2026, 18:01 hrs"
+      "titulo": "Cae bitcoin más de 6% y roza los 50,000 dólares",
+      "resumen": "El bitcoin llegó a caer un 6.8%, hasta los 50 mil 039 dólares, su nivel más bajo en más de dos años.",
+      "link": "https://www.reforma.com/cae-bitcoin-mas-de-6-y-roza-los-50-000-dolares/ar3327204",
+      "fecha": "04 Dec 2026, 07:28 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierran precios del crudo con baja de hasta 3%",
-      "resumen": "Los precios del petróleo cerraron a la baja, tras el repunte impulsado en los últimos días por la escalada de tensiones en Medio Oriente.",
-      "link": "https://www.reforma.com/cierran-precios-del-crudo-con-baja-de-hasta-3/ar3326797",
-      "fecha": "03 Dec 2026, 15:53 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Declara Coinbase 'código rojo' ante riesgos para el sector",
-      "resumen": "El CEO de Coinbase declaró un \"Código Rojo\" interno para acelerar la transición hacia la criptografía poscuántica ante los avances en IA.",
-      "link": "https://www.reforma.com/declara-coinbase-codigo-rojo-ante-riesgos-para-el-sector/ar3326780",
-      "fecha": "03 Dec 2026, 15:35 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Prevén pilotos migrar tras holding de Viva y Volaris",
-      "resumen": "ASPA alertó que 15 a 17 pilotos buscan irse a Aeroméxico por el posible holding Viva-Volaris, que reuniría a unos 2 mil 700 pilotos.",
-      "link": "https://www.reforma.com/preven-pilotos-migrar-tras-holding-de-viva-y-volaris/ar3326760",
-      "fecha": "03 Dec 2026, 15:07 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "¿Qué sucederá con la fortuna de 158 mmdd de Warren Buffett?",
-      "resumen": "Antes de su muerte, Warren Buffett elaboró un detallado testamento que legaba su fortuna a organizaciones benéficas dirigidas por sus hijos.",
-      "link": "https://www.reforma.com/que-sucedera-con-la-fortuna-de-158-mmdd-de-warren-buffett/ar3326736",
-      "fecha": "03 Dec 2026, 14:38 hrs"
+      "titulo": "Incumple OpenAI objetivos internos de ingresos trimestrales",
+      "resumen": "OpenAI cerró el mes de noviembre con 50 mmdd en ingresos anualizados, casi un 20% por debajo de sus previsiones internas para el trimestre.",
+      "link": "https://www.reforma.com/incumple-openai-objetivos-internos-de-ingresos-trimestrales/ar3327209",
+      "fecha": "04 Dec 2026, 07:34 hrs"
     }
   ]
 }
