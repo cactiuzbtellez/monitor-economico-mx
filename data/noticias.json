@@ -1,5 +1,5 @@
 {
-  "actualizado": "05/12/2026 06:57 hrs",
+  "actualizado": "05/12/2026 15:13 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,15 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "ADO obtuvo permiso para vender internet y telefonía móvil durante los próximos 10 años",
+      "resumen": "ADO podrá ampliar sus negocios con la venta de servicios de telecomunicaciones, luego de que dos de sus empresas obtuvieron autorizaciones de la CRT.",
+      "link": "https://expansion.mx/empresas/2026/12/05/ado-permiso-ctr-vender-internet-telefonia-movil",
+      "fecha": "05 Dec 2026, 14:22 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "El gobierno puso nuevos cupos a la carne importada, pero ¿qué son y cómo pueden afectar su precio?",
       "resumen": "El nuevo esquema cambia las reglas para acceder a productos del exterior y genera preocupación en la industria por sus posibles efectos en el abasto y los precios al consumidor.",
       "link": "https://expansion.mx/empresas/2026/12/04/que-son-los-cupos-carne-como-impactan-precio",
@@ -136,15 +145,6 @@
       "resumen": "En sus primeras tiendas, la cadena permitió el uso de carritos de compra, de ahí que la primera versión de su logo reflejara la experiencia en tiendas.",
       "link": "https://expansion.mx/empresas/2026/12/02/logo-oxxo-significado-carritos-de-supermercado",
       "fecha": "02 Dec 2026, 15:44 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La TUA del AICM sube a partir de enero de 2027 y esto costará el nuevo aumento en los vuelos",
-      "resumen": "El aeropuerto Benito Juárez confirmó el aumento en la tarifa por uso del AICM.",
-      "link": "https://expansion.mx/empresas/2026/12/02/tua-aicm-aumenta-enero-2027",
-      "fecha": "02 Dec 2026, 13:25 hrs"
     },
     {
       "fuente": "Reforma",
