@@ -1,7 +1,25 @@
 {
-  "actualizado": "04/12/2026 21:24 hrs",
+  "actualizado": "05/12/2026 06:57 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Reforma a seguros de gastos médicos implica una triple regulación y elevará costos, advierte la AMIS",
+      "resumen": "Las aseguradoras insisten en un fuerte golpe al usuario con el encarecimiento de pólizas; advierten falta de enfoque técnico si entra Profeco a regularlas",
+      "link": "https://expansion.mx/economia/2026/12/04/reforma-a-seguros-de-gastos-medicos-implica-una-triple-regulacion-y-elevara-costos-advierte-la-amis",
+      "fecha": "04 Dec 2026, 19:22 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Gasolinas pagarán el 100% de IEPS; Hacienda confirma subsidio cero y sube la cuota para diésel",
+      "resumen": "Por cuarta semana consecutiva, la gasolina Premium no tendrá estímulo fiscal. Mientras, al diésel se le cobrará un IEPS mayor, en la semana del 5 al 11 de diciembre.",
+      "link": "https://expansion.mx/economia/2026/12/04/impuestos-gasolina-diesel-diciembre-shcp",
+      "fecha": "04 Dec 2026, 18:19 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -58,21 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La OCDE eleva de 1.5% a 2% su previsión de crecimiento para México en 2026",
-      "resumen": "El organismo también mejoró su pronóstico para 2027, de 1.8% a 2%, y anticipa el mismo ritmo en 2028. No obstante, la incertidumbre por la revisión del T-MEC sigue limitando la inversión privada.",
-      "link": "https://expansion.mx/economia/2026/12/04/la-ocde-eleva-prevision-de-crecimiento-mexico-2026",
-      "fecha": "04 Dec 2026, 08:24 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México, Chile, Colombia y Perú desaprovechan su relación comercial",
-      "resumen": "A 10 años de que la Alianza del Pacífico eliminó aranceles para la mayoría de productos que vende entre sí, apenas 2 de cada 100 dólares pasan por el acuerdo. Empresas mexicanas crecen presencia en la…",
-      "link": "https://expansion.mx/economia/2026/12/04/alianza-del-pacifico-comercio-entre-socios",
-      "fecha": "04 Dec 2026, 05:55 hrs"
+      "titulo": "El gobierno puso nuevos cupos a la carne importada, pero ¿qué son y cómo pueden afectar su precio?",
+      "resumen": "El nuevo esquema cambia las reglas para acceder a productos del exterior y genera preocupación en la industria por sus posibles efectos en el abasto y los precios al consumidor.",
+      "link": "https://expansion.mx/empresas/2026/12/04/que-son-los-cupos-carne-como-impactan-precio",
+      "fecha": "04 Dec 2026, 16:46 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,13 +147,40 @@
       "fecha": "02 Dec 2026, 13:25 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Estas aerolíneas todavía vuelan a Tulum en diciembre pese a la crisis turística y ofrecen descuentos",
-      "resumen": "Si bien durante diciembre aún estarán operando nueve aerolíneas, a partir de enero solo quedará una parte de ellas con vuelos disponibles al aeropuerto Felipe Carrillo Puerto.",
-      "link": "https://expansion.mx/empresas/2026/12/02/tulum-aerolineas-con-vuelos-en-diciembre-2026",
-      "fecha": "02 Dec 2026, 12:49 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "La próxima gran apuesta en IA: robots",
+      "resumen": "Situational Awareness visualiza un futuro en el que los robots construyan fábricas y centros de datos e incluso extraigan oro de asteroides.",
+      "link": "https://www.reforma.com/la-proxima-gran-apuesta-en-ia-robots/ar3327686",
+      "fecha": "05 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Prevén por megafusión vuelos y autobuses caros",
+      "resumen": "Grupo Senda pidió al Gobierno federal frenar los bloqueos de IAMSA en centrales de autobuses y no autorizar el holding de Viva y Volaris.",
+      "link": "https://www.reforma.com/preven-por-megafusion-vuelos-y-autobuses-caros/ar3327647",
+      "fecha": "05 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Impulsa sector tecnología fusiones y adquisiciones",
+      "resumen": "Noviembre fue el mejor mes para fusiones y adquisiciones desde 1999, con 341 mil mdd en operaciones anunciadas, según Bloomberg.",
+      "link": "https://www.reforma.com/impulsa-sector-tecnologia-fusiones-y-adquisiciones/ar3327675",
+      "fecha": "05 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Decepciona 2026 al 75% de restaurantes regios",
+      "resumen": "Canirac señaló que el Mundial no dejó bonanza a 3 de cada 4 restaurantes de NL y pide corredores gastronómicos para repartir la derrama.",
+      "link": "https://www.reforma.com/decepciona-2026-al-75-de-restaurantes-regios/ar3327664",
+      "fecha": "05 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
@@ -181,42 +217,6 @@
       "resumen": "Socios de la AMGN prevén invertir 7 mil 500 mdd en gas natural al 2030; 40% será para licuefacción y exportar a Asia por el Pacífico.",
       "link": "https://www.reforma.com/invertiran-socios-de-amgn-en-gnl-3-mil-mdd/ar3327481",
       "fecha": "04 Dec 2026, 17:35 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Reparte Nvidia acciones entre empleados para que no se vayan",
-      "resumen": "Nvidia ha estado repartiendo acciones entre sus empleados en un intento desesperado por evitar una fuga masiva de talento.",
-      "link": "https://www.reforma.com/reparte-nvidia-acciones-entre-empleados-para-que-no-se-vayan/ar3327454",
-      "fecha": "04 Dec 2026, 15:04 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Niegan despidos en Viva y Volaris",
-      "resumen": "El STIA negó que haya despidos de pilotos en Viva y Volaris derivado de la posible integración entre ambas aerolíneas.",
-      "link": "https://www.reforma.com/niegan-despidos-en-viva-y-volaris/ar3327426",
-      "fecha": "04 Dec 2026, 14:22 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Confía IP en cambios a reforma de seguros",
-      "resumen": "El CCE confía en que la revisión de la reforma en materia de seguros tendría cambios para nuevamente ser revisada en el Congreso.",
-      "link": "https://www.reforma.com/confia-ip-en-cambios-a-reforma-de-seguros/ar3327373",
-      "fecha": "04 Dec 2026, 12:57 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cae bitcoin por debajo de los 50,000 dólares",
-      "resumen": "La criptomoneda más grande del mundo cotizaba con una caída del 7.12%, a 49 mil 851 dólares, su nivel más bajo desde agosto de 2024.",
-      "link": "https://www.reforma.com/cae-bitcoin-por-debajo-de-los-50-000-dolares/ar3327360",
-      "fecha": "04 Dec 2026, 12:43 hrs"
     }
   ]
 }
