@@ -1,7 +1,16 @@
 {
-  "actualizado": "05/12/2026 15:13 hrs",
+  "actualizado": "05/12/2026 20:59 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El boom de las pizzas y hamburguesas en México acelera las compras de queso a EU",
+      "resumen": "El USDA prevé que México importe 290,000 toneladas de queso en 2027, 16% más que en 2026. EU ya aporta nueve de cada 10 toneladas importadas.",
+      "link": "https://expansion.mx/economia/2026/12/05/mexico-importa-mas-queso-de-eu-pizzas-hamburguesas",
+      "fecha": "05 Dec 2026, 07:00 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -64,15 +73,6 @@
       "resumen": "De acuerdo con el organismo, asumirá el cargo en 2027. Larry Fink y André Hoffmann seguirán como copresidentes  durante la transición.",
       "link": "https://expansion.mx/economia/2026/12/04/christine-lagarde-es-nombrada-presidenta-del-foro-economico-mundial",
       "fecha": "04 Dec 2026, 12:08 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México plantea elevar cinco veces el comercio entre socios de la Alianza del Pacífico",
-      "resumen": "Luis Rosendo Gutiérrez, subsecretario de Comercio Exterior de México, puso a Asia como ejemplo de cómo México, Chile, Colombia y Perú pueden fortalecer sus industrias con más compras entre socios.",
-      "link": "https://expansion.mx/economia/2026/12/04/mexico-propone-quintuplicar-comercio-alianza-del-pacifico",
-      "fecha": "04 Dec 2026, 10:35 hrs"
     },
     {
       "fuente": "Expansión",
