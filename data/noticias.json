@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 05:41 hrs",
+  "actualizado": "06/12/2026 13:54 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,15 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
+      "resumen": "La empresa mexicana nació en la década de 1950 con chocolates inspirados en la tradición confitera europea y amplió su catálogo hasta incluir mazapanes, caramelos y productos para repostería.",
+      "link": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
+      "fecha": "06 Dec 2026, 13:06 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "ADO obtuvo permiso para vender internet y telefonía móvil durante los próximos 10 años",
       "resumen": "ADO podrá ampliar sus negocios con la venta de servicios de telecomunicaciones, luego de que dos de sus empresas obtuvieron autorizaciones de la CRT.",
       "link": "https://expansion.mx/empresas/2026/12/05/ado-permiso-ctr-vender-internet-telefonia-movil",
@@ -136,15 +145,6 @@
       "resumen": "La compañía mexicana inauguró una instalación en Augusta que tendrá capacidad para fabricar componentes de aluminio de alta complejidad y generará alrededor de 250 empleos.",
       "link": "https://expansion.mx/empresas/2026/12/02/nemak-inaugura-planta-georgia-estados-unidos-giga-castings",
       "fecha": "02 Dec 2026, 18:33 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El secreto del logo de OXXO que pocos vieron y explica qué significan las “X”",
-      "resumen": "En sus primeras tiendas, la cadena permitió el uso de carritos de compra, de ahí que la primera versión de su logo reflejara la experiencia en tiendas.",
-      "link": "https://expansion.mx/empresas/2026/12/02/logo-oxxo-significado-carritos-de-supermercado",
-      "fecha": "02 Dec 2026, 15:44 hrs"
     },
     {
       "fuente": "Reforma",
