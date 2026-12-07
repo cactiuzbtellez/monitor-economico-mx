@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 13:54 hrs",
+  "actualizado": "06/12/2026 19:44 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,15 +78,6 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
-      "resumen": "La empresa mexicana nació en la década de 1950 con chocolates inspirados en la tradición confitera europea y amplió su catálogo hasta incluir mazapanes, caramelos y productos para repostería.",
-      "link": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
-      "fecha": "06 Dec 2026, 13:06 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
       "titulo": "ADO obtuvo permiso para vender internet y telefonía móvil durante los próximos 10 años",
       "resumen": "ADO podrá ampliar sus negocios con la venta de servicios de telecomunicaciones, luego de que dos de sus empresas obtuvieron autorizaciones de la CRT.",
       "link": "https://expansion.mx/empresas/2026/12/05/ado-permiso-ctr-vender-internet-telefonia-movil",
@@ -147,21 +138,39 @@
       "fecha": "02 Dec 2026, 18:33 hrs"
     },
     {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "El secreto del logo de OXXO que pocos vieron y explica qué significan las “X”",
+      "resumen": "En sus primeras tiendas, la cadena permitió el uso de carritos de compra, de ahí que la primera versión de su logo reflejara la experiencia en tiendas.",
+      "link": "https://expansion.mx/empresas/2026/12/02/logo-oxxo-significado-carritos-de-supermercado",
+      "fecha": "02 Dec 2026, 15:44 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Buscan crear isla autónoma y sin impuestos para mega-ricos",
+      "resumen": "El inversionista Olivier Janssens propone un enclave para ultrarricos en Nieves, con tribunales propios y residentes exentos de impuestos.",
+      "link": "https://www.reforma.com/buscan-crear-isla-autonoma-y-sin-impuestos-para-mega-ricos/ar3327981",
+      "fecha": "06 Dec 2026, 09:36 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Navidad divertida",
+      "resumen": "Da a tu casa un ambiente\nfestivo apoyándote\nde accesorios decorativos.",
+      "link": "https://www.reforma.com/navidad-divertida/ar3327101",
+      "fecha": "06 Dec 2026, 05:01 hrs"
+    },
+    {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
       "titulo": "La próxima gran apuesta en IA: robots",
       "resumen": "Situational Awareness visualiza un futuro en el que los robots construyan fábricas y centros de datos e incluso extraigan oro de asteroides.",
       "link": "https://www.reforma.com/la-proxima-gran-apuesta-en-ia-robots/ar3327686",
-      "fecha": "05 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Prevén por megafusión vuelos y autobuses caros",
-      "resumen": "Grupo Senda pidió al Gobierno federal frenar los bloqueos de IAMSA en centrales de autobuses y no autorizar el holding de Viva y Volaris.",
-      "link": "https://www.reforma.com/preven-por-megafusion-vuelos-y-autobuses-caros/ar3327647",
       "fecha": "05 Dec 2026, 05:01 hrs"
     },
     {
@@ -186,6 +195,15 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Prevén por megafusión vuelos y autobuses caros",
+      "resumen": "Grupo Senda pidió al Gobierno federal frenar los bloqueos de IAMSA en centrales de autobuses y no autorizar el holding de Viva y Volaris.",
+      "link": "https://www.reforma.com/preven-por-megafusion-vuelos-y-autobuses-caros/ar3327647",
+      "fecha": "05 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Cierra dólar $19.77 e hila peso 3 semanas con depreciación",
       "resumen": "Dólar cerró la semana con una ganancia acumulada de 11.83 centavos, con lo que el peso cumuló tres semanas con depreciación.",
       "link": "https://www.reforma.com/cierra-dolar-19-77-e-hila-peso-3-semanas-con-depreciacion/ar3327575",
@@ -198,24 +216,6 @@
       "titulo": "Insisten en trabajo conjunto entre IP y Gobierno",
       "resumen": "SHCP y SE pidieron más integración público-privada e inversión para que la Alianza del Pacífico aproveche la facilitación comercial.",
       "link": "https://www.reforma.com/insisten-en-trabajo-conjunto-entre-ip-y-gobierno/ar3327536",
-      "fecha": "04 Dec 2026, 17:35 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Pierde Carl Icahn su estatus de multimillonario",
-      "resumen": "La fortuna del veterano inversionista activista Carl Icahn se desplomó este viernes por debajo de los mil millones de dólares.",
-      "link": "https://www.reforma.com/pierde-carl-icahn-su-estatus-de-multimillonario/ar3327484",
-      "fecha": "04 Dec 2026, 16:00 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Invertirán socios de AMGN en GNL 3 mil mdd",
-      "resumen": "Socios de la AMGN prevén invertir 7 mil 500 mdd en gas natural al 2030; 40% será para licuefacción y exportar a Asia por el Pacífico.",
-      "link": "https://www.reforma.com/invertiran-socios-de-amgn-en-gnl-3-mil-mdd/ar3327481",
       "fecha": "04 Dec 2026, 17:35 hrs"
     }
   ]
