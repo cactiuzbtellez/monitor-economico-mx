@@ -1,5 +1,5 @@
 {
-  "actualizado": "06/12/2026 19:44 hrs",
+  "actualizado": "07/12/2026 05:01 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,15 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
+      "resumen": "La empresa mexicana nació en la década de 1950 con chocolates inspirados en la tradición confitera europea y amplió su catálogo hasta incluir mazapanes, caramelos y productos para repostería.",
+      "link": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
+      "fecha": "06 Dec 2026, 13:06 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "ADO obtuvo permiso para vender internet y telefonía móvil durante los próximos 10 años",
       "resumen": "ADO podrá ampliar sus negocios con la venta de servicios de telecomunicaciones, luego de que dos de sus empresas obtuvieron autorizaciones de la CRT.",
       "link": "https://expansion.mx/empresas/2026/12/05/ado-permiso-ctr-vender-internet-telefonia-movil",
@@ -138,13 +147,40 @@
       "fecha": "02 Dec 2026, 18:33 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El secreto del logo de OXXO que pocos vieron y explica qué significan las “X”",
-      "resumen": "En sus primeras tiendas, la cadena permitió el uso de carritos de compra, de ahí que la primera versión de su logo reflejara la experiencia en tiendas.",
-      "link": "https://expansion.mx/empresas/2026/12/02/logo-oxxo-significado-carritos-de-supermercado",
-      "fecha": "02 Dec 2026, 15:44 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Enciende alertas la deuda pública",
+      "resumen": "La deuda pública llegó a 21.5 billones de pesos en octubre. Analistas alertan que su nivel y costo limitan las finanzas públicas.",
+      "link": "https://www.reforma.com/enciende-alertas-la-deuda-publica/ar3328375",
+      "fecha": "07 Dec 2026, 04:59 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Preparan el primer parque eólico marino en México",
+      "resumen": "El Gobierno alista parque eólico marino en Yucatán, con inversión de 100 a 150 millones de dólares y generación de hasta 45 megawatts.",
+      "link": "https://www.reforma.com/preparan-el-primer-parque-eolico-marino-en-mexico/ar3328378",
+      "fecha": "07 Dec 2026, 04:57 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Encarecen prácticas médicas a los seguros",
+      "resumen": "La concentración hospitalaria, los cobros diferenciados y conflictos de interés médicos elevan costos de la atención privada y las pólizas.",
+      "link": "https://www.reforma.com/encarecen-practicas-medicas-a-los-seguros/ar3328388",
+      "fecha": "07 Dec 2026, 04:48 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Prevén presión en los salarios",
+      "resumen": "Un alza de 10% o más al salario mínimo para 2027 presionaría los tabuladores salariales y elevaría los costos laborales de las empresas.",
+      "link": "https://www.reforma.com/preven-presion-en-los-salarios/ar3328389",
+      "fecha": "07 Dec 2026, 04:48 hrs"
     },
     {
       "fuente": "Reforma",
@@ -181,42 +217,6 @@
       "resumen": "Noviembre fue el mejor mes para fusiones y adquisiciones desde 1999, con 341 mil mdd en operaciones anunciadas, según Bloomberg.",
       "link": "https://www.reforma.com/impulsa-sector-tecnologia-fusiones-y-adquisiciones/ar3327675",
       "fecha": "05 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Decepciona 2026 al 75% de restaurantes regios",
-      "resumen": "Canirac señaló que el Mundial no dejó bonanza a 3 de cada 4 restaurantes de NL y pide corredores gastronómicos para repartir la derrama.",
-      "link": "https://www.reforma.com/decepciona-2026-al-75-de-restaurantes-regios/ar3327664",
-      "fecha": "05 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Prevén por megafusión vuelos y autobuses caros",
-      "resumen": "Grupo Senda pidió al Gobierno federal frenar los bloqueos de IAMSA en centrales de autobuses y no autorizar el holding de Viva y Volaris.",
-      "link": "https://www.reforma.com/preven-por-megafusion-vuelos-y-autobuses-caros/ar3327647",
-      "fecha": "05 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cierra dólar $19.77 e hila peso 3 semanas con depreciación",
-      "resumen": "Dólar cerró la semana con una ganancia acumulada de 11.83 centavos, con lo que el peso cumuló tres semanas con depreciación.",
-      "link": "https://www.reforma.com/cierra-dolar-19-77-e-hila-peso-3-semanas-con-depreciacion/ar3327575",
-      "fecha": "04 Dec 2026, 18:32 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Insisten en trabajo conjunto entre IP y Gobierno",
-      "resumen": "SHCP y SE pidieron más integración público-privada e inversión para que la Alianza del Pacífico aproveche la facilitación comercial.",
-      "link": "https://www.reforma.com/insisten-en-trabajo-conjunto-entre-ip-y-gobierno/ar3327536",
-      "fecha": "04 Dec 2026, 17:35 hrs"
     }
   ]
 }
