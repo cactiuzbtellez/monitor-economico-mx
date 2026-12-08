@@ -1,7 +1,25 @@
 {
-  "actualizado": "08/12/2026 06:51 hrs",
+  "actualizado": "08/12/2026 17:55 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El relevo de Jonathan Heath pone a prueba el equilibrio en Banxico ante perfiles de Hacienda",
+      "resumen": "Un cuarto integrante en la Junta de Gobierno proveniente de la Secretaría de Hacienda inquietará más al mercado, que exige un perfil con un compromiso inquebrantable con la meta de 3% de inflación.",
+      "link": "https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda",
+      "fecha": "08 Dec 2026, 05:05 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Equifax concreta compra de Círculo de Crédito a Elektra, Coppel y Afirme",
+      "resumen": "La operación alcanzó un valor empresarial de 750 millones de dólares",
+      "link": "https://expansion.mx/economia/2026/12/07/equifax-concreta-compra-de-circulo-de-credito-a-elektra-coppel-y-afirme",
+      "fecha": "07 Dec 2026, 19:18 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -58,21 +76,39 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La confianza del consumidor cae pese a las ventas récord registradas en El Buen Fin",
-      "resumen": "La confianza bajó 1.1 puntos en noviembre. Los hogares vieron menos margen para ahorrar y fueron más pesimistas sobre el empleo.",
-      "link": "https://expansion.mx/economia/2026/12/07/confianza-del-consumidor-cae-pese-ventas-record-buen-fin",
-      "fecha": "07 Dec 2026, 09:38 hrs"
+      "titulo": "Azcárraga recibirá la final de Cruz Azul y Chivas en el Banorte, pero en 2027 comenzará a pagar la deuda por remodelarlo",
+      "resumen": "La remodelación del antiguo Estadio Azteca se convirtió en uno de los compromisos financieros más importantes para la empresa que administra el inmueble.",
+      "link": "https://expansion.mx/empresas/2026/12/08/estadio-banorte-final-cruz-azul-chivas-ollamani-azcarraga",
+      "fecha": "08 Dec 2026, 16:41 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Empresarios piden ajustar impuestos para que el alza al mínimo llegue íntegra al bolsillo",
-      "resumen": "Tras el acuerdo salarial para 2027, José Medina Mora, presidente del CCE, planteó revisar las retenciones y vincular los próximos incrementos con la productividad.",
-      "link": "https://expansion.mx/economia/2026/12/07/salario-minimo-2027-empresarios-piden-ajustar-impuestos",
-      "fecha": "07 Dec 2026, 08:54 hrs"
+      "titulo": "Alsea se perfila a un 2027 con mayores ventas tras un débil consumo",
+      "resumen": "La operadora de Starbucks y Domino’s Pizza recuperó ritmo en sus ventas durante el tercer trimestre de 2026, pero el aumento de los costos y la cautela del consumidor ponen a prueba su rentabilidad.",
+      "link": "https://expansion.mx/empresas/2026/12/08/alsea-retos-crecimiento-rentabilidad-2027",
+      "fecha": "08 Dec 2026, 16:07 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "General Motors vende tantos carros hechos en China en México que ni Geely y MG juntas logran alcanzarla",
+      "resumen": "Los registros del INEGI muestran cómo unos cuantos modelos concentran buena parte de las ventas de autos fabricados en China para el mercado mexicano.",
+      "link": "https://expansion.mx/empresas/2026/12/08/general-motors-ventas-autos-chinos-mexico-2026",
+      "fecha": "08 Dec 2026, 15:24 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Bait atrae a más usuarios de teléfonos de alta gama y aumenta la competencia con Telcel",
+      "resumen": "El OMV de Walmart elevó de 23% a 26.5% su participación entre los usuarios de teléfonos de gama alta y premium que cambiaron de compañía, de los cuales, más de la mitad provenían de Telcel.",
+      "link": "https://expansion.mx/empresas/2026/12/08/bait-atrae-usuarios-celulares-premium-telcel",
+      "fecha": "08 Dec 2026, 05:05 hrs"
     },
     {
       "fuente": "Expansión",
@@ -111,112 +147,76 @@
       "fecha": "07 Dec 2026, 05:55 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
-      "resumen": "La empresa mexicana nació en la década de 1950 con chocolates inspirados en la tradición confitera europea y amplió su catálogo hasta incluir mazapanes, caramelos y productos para repostería.",
-      "link": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
-      "fecha": "06 Dec 2026, 13:06 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "ADO obtuvo permiso para vender internet y telefonía móvil durante los próximos 10 años",
-      "resumen": "ADO podrá ampliar sus negocios con la venta de servicios de telecomunicaciones, luego de que dos de sus empresas obtuvieron autorizaciones de la CRT.",
-      "link": "https://expansion.mx/empresas/2026/12/05/ado-permiso-ctr-vender-internet-telefonia-movil",
-      "fecha": "05 Dec 2026, 14:22 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El gobierno puso nuevos cupos a la carne importada, pero ¿qué son y cómo pueden afectar su precio?",
-      "resumen": "El nuevo esquema cambia las reglas para acceder a productos del exterior y genera preocupación en la industria por sus posibles efectos en el abasto y los precios al consumidor.",
-      "link": "https://expansion.mx/empresas/2026/12/04/que-son-los-cupos-carne-como-impactan-precio",
-      "fecha": "04 Dec 2026, 16:46 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Issa Tafich, la familia detrás de la empresa HR Sol que comprará el negocio gasolinero de BP",
-      "resumen": "La historia de HR Sol no comienza con una operación de más de 220 gasolineras ni con una petrolera internacional. Empieza en la Comarca Lagunera, hace más de siete décadas.",
-      "link": "https://expansion.mx/empresas/2026/12/04/que-empresa-compra-gasolineras-bp-mexico-issa-tafich-hr-sol",
-      "fecha": "04 Dec 2026, 11:42 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Sube exportación de México a EU 22.6% e imponen valor récord",
+      "resumen": "México exportó sin precedentes en los primeros 10 meses, al ascender a 548 mil 630 millones de dólares; un alza de 22.6 por ciento anual.",
+      "link": "https://www.reforma.com/sube-exportacion-de-mexico-a-eu-22-6-e-imponen-valor-record/ar3329390",
+      "fecha": "08 Dec 2026, 14:38 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Pegará a inflación cambios eléctricos",
-      "resumen": "Los consumidores mexicanos podrían pagar más por los diversos productos que consumen debido a la nueva tarifa de interconexión .",
-      "link": "https://www.reforma.com/pegara-a-inflacion-cambios-electricos/ar3329039",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Analizan maquiladoras doble tributación",
+      "resumen": "Demanda Index confirmar que la operación habitual de las empresas IMMEX con sus proveedores no esté bajo el pago de impuesto doble.",
+      "link": "https://www.reforma.com/analizan-maquiladoras-doble-tributacion/ar3329290",
+      "fecha": "08 Dec 2026, 12:11 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Necesita México acciones para crecer arriba de 2%",
-      "resumen": "Para crecer más de 2%, México debe abatir la extorsión, reordenar el gasto y reestructurar Pemex y CFE, recomiendan especialistas.",
-      "link": "https://www.reforma.com/necesita-mexico-acciones-para-crecer-arriba-de-2/ar3329046",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Reduce avance tecnológico oportunidad de primer empleo",
+      "resumen": "Los cambios tecnológicos y la automatización reducen las oportunidades laborales de los jóvenes, advirtió el Imco.",
+      "link": "https://www.reforma.com/reduce-avance-tecnologico-oportunidad-de-primer-empleo/ar3329392",
+      "fecha": "08 Dec 2026, 14:38 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Elevan gasto hospitalario por estudios innecesarios",
-      "resumen": "Equipos costosos, concentración hospitalaria y cobros opacos encarecen la atención privada en México, advirtió González Block,",
-      "link": "https://www.reforma.com/elevan-gasto-hospitalario-por-estudios-innecesarios/ar3329055",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Presentan iniciativa para reducir emisiones de hogares",
+      "resumen": "El 10% de la población con ingresos de 546 mil mensuales son los que más contribuyen con las emisiones de dióxido de carbono en México.",
+      "link": "https://www.reforma.com/presentan-iniciativa-para-reducir-emisiones-de-hogares/ar3329370",
+      "fecha": "08 Dec 2026, 14:13 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Se hunde PIB de Campeche 15%",
-      "resumen": "La economía de Campeche pierde terreno desde hace años y en 2025 se contrajo 15.12%, una de sus mayores caídas.",
-      "link": "https://www.reforma.com/se-hunde-pib-de-campeche-15/ar3329042",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Sugiere ICM actualizar Hoy no Circula",
+      "resumen": "ICM propone que el Hoy No Circula premie el rendimiento de combustible y quite el engomado cero a camionetas que contaminan más.",
+      "link": "https://www.reforma.com/sugiere-icm-actualizar-hoy-no-circula/ar3329383",
+      "fecha": "08 Dec 2026, 15:11 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Ven futuro en parques eólicos marinos",
-      "resumen": "El Golfo de México concentra el mayor potencial del País para desarrollar parques eólicos marinos, reveló un estudio de la UNAM.",
-      "link": "https://www.reforma.com/ven-futuro-en-parques-eolicos-marinos/ar3329030",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Reanudará Sonora envíos de ganado el 10 de diciembre",
+      "resumen": "Unión Ganadera de Sonora dijo que, tras la cuarentena declarada en Agua Prieta, reanudarán exportaciones con normalidad el 10 de diciembre.",
+      "link": "https://www.reforma.com/reanudara-sonora-envios-de-ganado-el-10-de-diciembre/ar3329147",
+      "fecha": "08 Dec 2026, 07:33 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Pierden comercios ventas por fallas en pagos",
-      "resumen": "En recta final de compras navideñas, las cadenas comerciales pueden perder una venta incluso después de que el cliente eligió qué comprar.",
-      "link": "https://www.reforma.com/pierden-comercios-ventas-por-fallas-en-pagos/ar3329012",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Deja director ejecutivo de TelevisaUnivision su cargo",
+      "resumen": "Daniel Alegre, director ejecutivo de TelevisaUnivision, deja su cargo con efecto inmediato, debido al desempeño de la empresa, según fuente.",
+      "link": "https://www.reforma.com/deja-director-ejecutivo-de-televisaunivision-su-cargo/ar3329458",
+      "fecha": "08 Dec 2026, 15:56 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cae durante 2026 sector automotriz",
-      "resumen": "La producción de autos cayó 4.3% a noviembre y se encamina a su peor año desde 2022; la AMIA prevé que diciembre también sea complejo.",
-      "link": "https://www.reforma.com/cae-durante-2026-sector-automotriz/ar3329016",
-      "fecha": "08 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cambiarán habilidades laborales para 2032",
-      "resumen": "Transformación tecnológica obligará a actualizar 40% de las habilidades laborales hacia 2032; en México, la proporción llegará a 42%.",
-      "link": "https://www.reforma.com/cambiaran-habilidades-laborales-para-2032/ar3329051",
-      "fecha": "08 Dec 2026, 05:01 hrs"
+      "titulo": "Advierte Coparmex NL  sobre disminución de guarderías",
+      "resumen": "Coparmex Nuevo León manifestó su preocupación sobre la baja continua en el número de guarderías disponibles en la entidad y en el País.",
+      "link": "https://www.reforma.com/advierte-coparmex-nl-sobre-disminucion-de-guarderias/ar3329144",
+      "fecha": "08 Dec 2026, 07:16 hrs"
     }
   ]
 }
