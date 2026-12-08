@@ -1,7 +1,16 @@
 {
-  "actualizado": "07/12/2026 05:01 hrs",
+  "actualizado": "07/12/2026 19:22 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Jonathan Heath deja Banxico con una cuenta pendiente: la inflación en 3% nunca llegó",
+      "resumen": "Después de ocho años como subgobernador de la Junta de Gobierno, el economista se va con la misma duda con la que entró: ¿Por qué la inflación en México no alcanza su meta?",
+      "link": "https://expansion.mx/economia/2026/12/07/jonathan-heath-deja-banxico-cuenta-pendiente-inflacion-3",
+      "fecha": "07 Dec 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,39 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Christine Lagarde es nombrada presidenta del Foro Económico Mundial",
-      "resumen": "De acuerdo con el organismo, asumirá el cargo en 2027. Larry Fink y André Hoffmann seguirán como copresidentes  durante la transición.",
-      "link": "https://expansion.mx/economia/2026/12/04/christine-lagarde-es-nombrada-presidenta-del-foro-economico-mundial",
-      "fecha": "04 Dec 2026, 12:08 hrs"
+      "titulo": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
+      "resumen": "La petrolera ofrece condiciones de mercado que dejan en desventaja a los importadores privados, como descuentos en ventas al mayoreo, lo que atrae a los empresarios gasolineros a regresar a la marca P…",
+      "link": "https://expansion.mx/empresas/2026/12/07/competencia-reforma-energetica-pemex-recupera-terreno",
+      "fecha": "07 Dec 2026, 16:57 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Aeroméxico amplía su mapa internacional y abrirá nuevas rutas a Venezuela, EU, Europa y el Caribe en 2027",
+      "resumen": "La aerolínea solicitó a los usuarios a verificar la disponibilidad de los vuelos en su página oficial. Algunos de los nuevos destinos se estrenarán hasta Semana Santa.",
+      "link": "https://expansion.mx/empresas/2026/12/07/aeromexico-estrena-rutas-en-2027",
+      "fecha": "07 Dec 2026, 10:35 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Los empresarios esperan vender más, pero el ánimo para invertir cae a su nivel más bajo en tres años",
+      "resumen": "La construcción registró menos optimismo que la manufactura y creció la preocupación empresarial por la revisión del T-MEC, según el Ipade.",
+      "link": "https://expansion.mx/empresas/2026/12/07/animo-invertir-mexico-ipade-2026",
+      "fecha": "07 Dec 2026, 10:30 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "SpaceX acelera su carrera hacia Marte, pero sus cohetes dejan una huella ambiental en las costas de México",
+      "resumen": "La empresa de Elon Musk busca pasar de cinco a 25 lanzamientos anuales del Starship Super Heavy, mientras México todavía evalúa los daños ambientales que dejaron sus explosiones en el Golfo de México.",
+      "link": "https://expansion.mx/empresas/2026/12/07/space-x-basura-espacial-playa-bagdad-costo-ambiental-mexico",
+      "fecha": "07 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -111,112 +147,76 @@
       "fecha": "04 Dec 2026, 11:42 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "BP vende su negocio de gasolineras en México",
-      "resumen": "La venta contempla 222 estaciones de servicio y forma parte de la estrategia global de BP para simplificar su portafolio y concentrarse en otros negocios energéticos.",
-      "link": "https://expansion.mx/empresas/2026/12/03/bp-vende-negocio-de-gasolineras-en-mexico",
-      "fecha": "03 Dec 2026, 17:44 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "AIFA suma 8 nuevas rutas internacionales a partir de 2027 y estos son los destinos",
-      "resumen": "La meta es llegar a 15 vuelos internacionales que salgan desde el AIFA, que lleva cuatro años desde que inició operaciones. Ya se están vendiendo boletos en este cierre de año.",
-      "link": "https://expansion.mx/empresas/2026/12/03/aifa-suma-8-nuevas-rutas-internacionales-a-partir-de-2027",
-      "fecha": "03 Dec 2026, 08:00 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Atlas Renewable Energy construirá una central solar en Coahuila bajo el esquema mixto de CFE",
-      "resumen": "La compañía se adjudicó Concepción Mendizábal, una central solar de 858 MW con baterías en Coahuila, y firmó su primer contrato privado de suministro renovable en México con Peñoles.",
-      "link": "https://expansion.mx/empresas/2026/12/03/atlas-renewable-energy-contrato-mixto-cfe-almacenamiento",
-      "fecha": "03 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Nemak abre una nueva fábrica en Georgia para producir componentes para vehículos eléctricos",
-      "resumen": "La compañía mexicana inauguró una instalación en Augusta que tendrá capacidad para fabricar componentes de aluminio de alta complejidad y generará alrededor de 250 empleos.",
-      "link": "https://expansion.mx/empresas/2026/12/02/nemak-inaugura-planta-georgia-estados-unidos-giga-castings",
-      "fecha": "02 Dec 2026, 18:33 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Firman convenio para impulsar viviendas del Bienestar",
+      "resumen": "Infonavit firmó convenios con Conavi y Fovissste para construir viviendas que sus beneficiarios puedan comprarla.",
+      "link": "https://www.reforma.com/firman-convenio-para-impulsar-viviendas-del-bienestar/ar3328918",
+      "fecha": "07 Dec 2026, 18:15 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Enciende alertas la deuda pública",
-      "resumen": "La deuda pública llegó a 21.5 billones de pesos en octubre. Analistas alertan que su nivel y costo limitan las finanzas públicas.",
-      "link": "https://www.reforma.com/enciende-alertas-la-deuda-publica/ar3328375",
-      "fecha": "07 Dec 2026, 04:59 hrs"
+      "titulo": "Advierte CCE afectación a inversiones por doble pago de IVA",
+      "resumen": "CCE advirtió que el doble pago de IVA a maquiladoras afectará a inversiones y que el norte del País sería el más golpeado.",
+      "link": "https://www.reforma.com/advierte-cce-afectacion-a-inversiones-por-doble-pago-de-iva/ar3328907",
+      "fecha": "07 Dec 2026, 18:06 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Preparan el primer parque eólico marino en México",
-      "resumen": "El Gobierno alista parque eólico marino en Yucatán, con inversión de 100 a 150 millones de dólares y generación de hasta 45 megawatts.",
-      "link": "https://www.reforma.com/preparan-el-primer-parque-eolico-marino-en-mexico/ar3328378",
-      "fecha": "07 Dec 2026, 04:57 hrs"
+      "titulo": "Esperan crecimiento del PIB de 2% para 2027",
+      "resumen": "Analistas económicos del sector privado encuestados por Citi subieron de 1.8 a 1.9 por ciento su estimado de crecimiento del PIB para 2026.",
+      "link": "https://www.reforma.com/esperan-crecimiento-del-pib-de-2-para-2027/ar3328846",
+      "fecha": "07 Dec 2026, 18:06 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Encarecen prácticas médicas a los seguros",
-      "resumen": "La concentración hospitalaria, los cobros diferenciados y conflictos de interés médicos elevan costos de la atención privada y las pólizas.",
-      "link": "https://www.reforma.com/encarecen-practicas-medicas-a-los-seguros/ar3328388",
-      "fecha": "07 Dec 2026, 04:48 hrs"
+      "titulo": "Completa Equifax la adquisición de Círculo de Crédito",
+      "resumen": "Equifax adquirió Círculo de Crédito, compañía de servicios de información crediticia, por un valor empresarial de 750 millones de dólares.",
+      "link": "https://www.reforma.com/completa-equifax-la-adquisicion-de-circulo-de-credito/ar3328842",
+      "fecha": "07 Dec 2026, 18:06 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevén presión en los salarios",
-      "resumen": "Un alza de 10% o más al salario mínimo para 2027 presionaría los tabuladores salariales y elevaría los costos laborales de las empresas.",
-      "link": "https://www.reforma.com/preven-presion-en-los-salarios/ar3328389",
-      "fecha": "07 Dec 2026, 04:48 hrs"
+      "titulo": "Baja 2% precio del crudo pese a los ataques en Medio Oriente",
+      "resumen": "El barril de Brent cedió un 1.90% hasta los 89.89 dólares, mientras que el West Texas Intermediate disminuyó 1.88% a 81.59 dólares.",
+      "link": "https://www.reforma.com/baja-2-precio-del-crudo-pese-a-los-ataques-en-medio-oriente/ar3328779",
+      "fecha": "07 Dec 2026, 14:51 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Buscan crear isla autónoma y sin impuestos para mega-ricos",
-      "resumen": "El inversionista Olivier Janssens propone un enclave para ultrarricos en Nieves, con tribunales propios y residentes exentos de impuestos.",
-      "link": "https://www.reforma.com/buscan-crear-isla-autonoma-y-sin-impuestos-para-mega-ricos/ar3327981",
-      "fecha": "06 Dec 2026, 09:36 hrs"
+      "titulo": "Presiona aumento salarial a sector automotriz",
+      "resumen": "El aumento del salario mínimo para 2027 es un elemento más de presión para la industria automotriz mexicana, reconoció la AMDA.",
+      "link": "https://www.reforma.com/presiona-aumento-salarial-a-sector-automotriz/ar3328755",
+      "fecha": "07 Dec 2026, 14:24 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Navidad divertida",
-      "resumen": "Da a tu casa un ambiente\nfestivo apoyándote\nde accesorios decorativos.",
-      "link": "https://www.reforma.com/navidad-divertida/ar3327101",
-      "fecha": "06 Dec 2026, 05:01 hrs"
+      "titulo": "Inicia Alstom producción de Trenes del Norte",
+      "resumen": "Alstom inició la fabricación de los nuevos Trenes del Norte de pasajeros; formarán parte del programa impulsado por el Gobierno de México.",
+      "link": "https://www.reforma.com/inicia-alstom-produccion-de-trenes-del-norte/ar3328701",
+      "fecha": "07 Dec 2026, 14:10 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "La próxima gran apuesta en IA: robots",
-      "resumen": "Situational Awareness visualiza un futuro en el que los robots construyan fábricas y centros de datos e incluso extraigan oro de asteroides.",
-      "link": "https://www.reforma.com/la-proxima-gran-apuesta-en-ia-robots/ar3327686",
-      "fecha": "05 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Impulsa sector tecnología fusiones y adquisiciones",
-      "resumen": "Noviembre fue el mejor mes para fusiones y adquisiciones desde 1999, con 341 mil mdd en operaciones anunciadas, según Bloomberg.",
-      "link": "https://www.reforma.com/impulsa-sector-tecnologia-fusiones-y-adquisiciones/ar3327675",
-      "fecha": "05 Dec 2026, 05:01 hrs"
+      "titulo": "Baja confianza del consumidor 1.09 puntos en noviembre",
+      "resumen": "Durante noviembre, el Indicador de Confianza del Consumidor bajó 1.09 puntos a 43.54, con lo que sumó tres meses con descalabros.",
+      "link": "https://www.reforma.com/baja-confianza-del-consumidor-1-09-puntos-en-noviembre/ar3328666",
+      "fecha": "07 Dec 2026, 12:37 hrs"
     }
   ]
 }
