@@ -1,78 +1,78 @@
 {
-  "actualizado": "07/12/2026 19:22 hrs",
+  "actualizado": "08/12/2026 06:51 hrs",
   "total": 24,
   "noticias": [
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Jonathan Heath deja Banxico con una cuenta pendiente: la inflación en 3% nunca llegó",
-      "resumen": "Después de ocho años como subgobernador de la Junta de Gobierno, el economista se va con la misma duda con la que entró: ¿Por qué la inflación en México no alcanza su meta?",
-      "link": "https://expansion.mx/economia/2026/12/07/jonathan-heath-deja-banxico-cuenta-pendiente-inflacion-3",
-      "fecha": "07 Dec 2026, 05:55 hrs"
+      "titulo": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
+      "resumen": "La Corte determinó que los trámites para registrar el retorno de productos al extranjero no eliminan las obligaciones fiscales cuando la entrega de los bienes ocurre en territorio nacional.",
+      "link": "https://expansion.mx/economia/2026/12/07/scjn-doble-iva-maquiladoras-compras-retorno-virtual",
+      "fecha": "07 Dec 2026, 17:30 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "El boom de las pizzas y hamburguesas en México acelera las compras de queso a EU",
-      "resumen": "El USDA prevé que México importe 290,000 toneladas de queso en 2027, 16% más que en 2026. EU ya aporta nueve de cada 10 toneladas importadas.",
-      "link": "https://expansion.mx/economia/2026/12/05/mexico-importa-mas-queso-de-eu-pizzas-hamburguesas",
-      "fecha": "05 Dec 2026, 07:00 hrs"
+      "titulo": "Nuevo salario mínimo alcanzará para comprar 20% más de la canasta básica",
+      "resumen": "El nuevo salario mínimo será de 10,589 pesos al mes, el 52.4% del salario promedio registrado en el IMSS en octubre. El aumento equivale a una quinta parte de una canasta básica urbana.",
+      "link": "https://expansion.mx/economia/2026/12/07/nuevo-salario-minimo-alcanzara-comprar-20-mas-canasta-basica",
+      "fecha": "07 Dec 2026, 17:14 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Reforma a seguros de gastos médicos implica una triple regulación y elevará costos, advierte la AMIS",
-      "resumen": "Las aseguradoras insisten en un fuerte golpe al usuario con el encarecimiento de pólizas; advierten falta de enfoque técnico si entra Profeco a regularlas",
-      "link": "https://expansion.mx/economia/2026/12/04/reforma-a-seguros-de-gastos-medicos-implica-una-triple-regulacion-y-elevara-costos-advierte-la-amis",
-      "fecha": "04 Dec 2026, 19:22 hrs"
+      "titulo": "Tabulador de salarios mínimos 2027: Conoce los oficios mejor y peor pagados, según la Conasami",
+      "resumen": "Carpintería, pegado de azulejo, o despacho de gasolina, se encuentran entre las actividades que recibirán un salario menor a 400 pesos al día, de acuerdo con la actualización del salario mínimo para e…",
+      "link": "https://expansion.mx/economia/2026/12/07/tabulador-de-salarios-minimos-2027-conoce-los-oficios-mejor-y-peor-pagados-segun-la-conasami",
+      "fecha": "07 Dec 2026, 16:25 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Gasolinas pagarán el 100% de IEPS; Hacienda confirma subsidio cero y sube la cuota para diésel",
-      "resumen": "Por cuarta semana consecutiva, la gasolina Premium no tendrá estímulo fiscal. Mientras, al diésel se le cobrará un IEPS mayor, en la semana del 5 al 11 de diciembre.",
-      "link": "https://expansion.mx/economia/2026/12/04/impuestos-gasolina-diesel-diciembre-shcp",
-      "fecha": "04 Dec 2026, 18:19 hrs"
+      "titulo": "Ante aumento del salario mínimo en 2027, empresas elegirán entre informalidad o productividad",
+      "resumen": "Scotiabank advierte que, sin mejoras de productividad, algunas empresas podrían recortar personal o contratar en la informalidad. Empresas del IPC de la BMV ya alertan sobre las presiones salariales.",
+      "link": "https://expansion.mx/economia/2026/12/07/ante-aumento-del-salario-minimo-en-2027-empresas-elegiran-entre-informalidad-o-productividad",
+      "fecha": "07 Dec 2026, 14:10 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Barclays descarta que México pierda el grado de inversión, pero advierte baja de calificación por parte de S&P Ratings",
-      "resumen": "La firma financiera inglesa prevé que S&amp;P Ratings haga una revisión a la baja en el corto plazo, para colocar a México en el último peldaño del grado de inversión.",
-      "link": "https://expansion.mx/economia/2026/12/04/barclays-grado-inversion-mexico-calificadoras",
-      "fecha": "04 Dec 2026, 14:33 hrs"
+      "titulo": "Parque Industrial Alianza atrae inversión nacional y extranjera",
+      "resumen": "Situado en Saltillo, Coahuila, es considerado uno de los desarrollos industriales estratégicos del norte de México.",
+      "link": "https://expansion.mx/economia/2026/12/07/parque-industrial-alianza-atrae-inversion-nacional-y-extranjera",
+      "fecha": "07 Dec 2026, 12:40 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Las Fibras mexicanas se perfilan como opción para la Alianza del Pacífico",
-      "resumen": "La propuesta busca atraer capital de largo plazo para ampliar la infraestructura que necesitan las empresas de los socios del bloque para producir y exportar.",
-      "link": "https://expansion.mx/economia/2026/12/04/fibras-mexicanas-alianza-del-pacifico",
-      "fecha": "04 Dec 2026, 14:28 hrs"
+      "titulo": "7 de cada 10 empresas prevén un fuerte impacto por el alza al salario mínimo, dice Coparmex",
+      "resumen": "El salario mínimo general subirá 10.5% en 2027, el mismo año en que la jornada máxima bajará a 46 horas. El organismo patronal advierte que ambos cambios presionarán los costos de las pymes.",
+      "link": "https://expansion.mx/economia/2026/12/07/salario-minimo-2027-impacto-en-empresas",
+      "fecha": "07 Dec 2026, 11:27 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "Ya hay ganadores del Sorteo del Buen Fin 2026: así puedes saber si ganaste uno de los premios de hasta 260,000 pesos",
-      "resumen": "La lista con todos los ganadores será publicada a partir del 7 de diciembre en el sitio web oficial del SAT así como en sus redes sociales.",
-      "link": "https://expansion.mx/economia/2026/12/04/ganadores-del-sorteo-del-buen-fin-2026",
-      "fecha": "04 Dec 2026, 13:35 hrs"
+      "titulo": "La confianza del consumidor cae pese a las ventas récord registradas en El Buen Fin",
+      "resumen": "La confianza bajó 1.1 puntos en noviembre. Los hogares vieron menos margen para ahorrar y fueron más pesimistas sobre el empleo.",
+      "link": "https://expansion.mx/economia/2026/12/07/confianza-del-consumidor-cae-pese-ventas-record-buen-fin",
+      "fecha": "07 Dec 2026, 09:38 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "El Buen Fin 2026 rompe récord al alcanzar 241,500 mdp en ventas",
-      "resumen": "El secretario de Economía, Marcelo Ebrard, celebró este logro que se alcanzó en conjunto con las empresas participantes. Este año se llevó a cabo la edición número 16.",
-      "link": "https://expansion.mx/economia/2026/12/04/el-buen-fin-2026-rompe-record-al-alcanzar-la-cifra-de-241-500-mdp-en-ventas",
-      "fecha": "04 Dec 2026, 12:58 hrs"
+      "titulo": "Empresarios piden ajustar impuestos para que el alza al mínimo llegue íntegra al bolsillo",
+      "resumen": "Tras el acuerdo salarial para 2027, José Medina Mora, presidente del CCE, planteó revisar las retenciones y vincular los próximos incrementos con la productividad.",
+      "link": "https://expansion.mx/economia/2026/12/07/salario-minimo-2027-empresarios-piden-ajustar-impuestos",
+      "fecha": "07 Dec 2026, 08:54 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,73 +150,73 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Firman convenio para impulsar viviendas del Bienestar",
-      "resumen": "Infonavit firmó convenios con Conavi y Fovissste para construir viviendas que sus beneficiarios puedan comprarla.",
-      "link": "https://www.reforma.com/firman-convenio-para-impulsar-viviendas-del-bienestar/ar3328918",
-      "fecha": "07 Dec 2026, 18:15 hrs"
+      "titulo": "Pegará a inflación cambios eléctricos",
+      "resumen": "Los consumidores mexicanos podrían pagar más por los diversos productos que consumen debido a la nueva tarifa de interconexión .",
+      "link": "https://www.reforma.com/pegara-a-inflacion-cambios-electricos/ar3329039",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte CCE afectación a inversiones por doble pago de IVA",
-      "resumen": "CCE advirtió que el doble pago de IVA a maquiladoras afectará a inversiones y que el norte del País sería el más golpeado.",
-      "link": "https://www.reforma.com/advierte-cce-afectacion-a-inversiones-por-doble-pago-de-iva/ar3328907",
-      "fecha": "07 Dec 2026, 18:06 hrs"
+      "titulo": "Necesita México acciones para crecer arriba de 2%",
+      "resumen": "Para crecer más de 2%, México debe abatir la extorsión, reordenar el gasto y reestructurar Pemex y CFE, recomiendan especialistas.",
+      "link": "https://www.reforma.com/necesita-mexico-acciones-para-crecer-arriba-de-2/ar3329046",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Esperan crecimiento del PIB de 2% para 2027",
-      "resumen": "Analistas económicos del sector privado encuestados por Citi subieron de 1.8 a 1.9 por ciento su estimado de crecimiento del PIB para 2026.",
-      "link": "https://www.reforma.com/esperan-crecimiento-del-pib-de-2-para-2027/ar3328846",
-      "fecha": "07 Dec 2026, 18:06 hrs"
+      "titulo": "Elevan gasto hospitalario por estudios innecesarios",
+      "resumen": "Equipos costosos, concentración hospitalaria y cobros opacos encarecen la atención privada en México, advirtió González Block,",
+      "link": "https://www.reforma.com/elevan-gasto-hospitalario-por-estudios-innecesarios/ar3329055",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Completa Equifax la adquisición de Círculo de Crédito",
-      "resumen": "Equifax adquirió Círculo de Crédito, compañía de servicios de información crediticia, por un valor empresarial de 750 millones de dólares.",
-      "link": "https://www.reforma.com/completa-equifax-la-adquisicion-de-circulo-de-credito/ar3328842",
-      "fecha": "07 Dec 2026, 18:06 hrs"
+      "titulo": "Se hunde PIB de Campeche 15%",
+      "resumen": "La economía de Campeche pierde terreno desde hace años y en 2025 se contrajo 15.12%, una de sus mayores caídas.",
+      "link": "https://www.reforma.com/se-hunde-pib-de-campeche-15/ar3329042",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Baja 2% precio del crudo pese a los ataques en Medio Oriente",
-      "resumen": "El barril de Brent cedió un 1.90% hasta los 89.89 dólares, mientras que el West Texas Intermediate disminuyó 1.88% a 81.59 dólares.",
-      "link": "https://www.reforma.com/baja-2-precio-del-crudo-pese-a-los-ataques-en-medio-oriente/ar3328779",
-      "fecha": "07 Dec 2026, 14:51 hrs"
+      "titulo": "Ven futuro en parques eólicos marinos",
+      "resumen": "El Golfo de México concentra el mayor potencial del País para desarrollar parques eólicos marinos, reveló un estudio de la UNAM.",
+      "link": "https://www.reforma.com/ven-futuro-en-parques-eolicos-marinos/ar3329030",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Presiona aumento salarial a sector automotriz",
-      "resumen": "El aumento del salario mínimo para 2027 es un elemento más de presión para la industria automotriz mexicana, reconoció la AMDA.",
-      "link": "https://www.reforma.com/presiona-aumento-salarial-a-sector-automotriz/ar3328755",
-      "fecha": "07 Dec 2026, 14:24 hrs"
+      "titulo": "Pierden comercios ventas por fallas en pagos",
+      "resumen": "En recta final de compras navideñas, las cadenas comerciales pueden perder una venta incluso después de que el cliente eligió qué comprar.",
+      "link": "https://www.reforma.com/pierden-comercios-ventas-por-fallas-en-pagos/ar3329012",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Inicia Alstom producción de Trenes del Norte",
-      "resumen": "Alstom inició la fabricación de los nuevos Trenes del Norte de pasajeros; formarán parte del programa impulsado por el Gobierno de México.",
-      "link": "https://www.reforma.com/inicia-alstom-produccion-de-trenes-del-norte/ar3328701",
-      "fecha": "07 Dec 2026, 14:10 hrs"
+      "titulo": "Cae durante 2026 sector automotriz",
+      "resumen": "La producción de autos cayó 4.3% a noviembre y se encamina a su peor año desde 2022; la AMIA prevé que diciembre también sea complejo.",
+      "link": "https://www.reforma.com/cae-durante-2026-sector-automotriz/ar3329016",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Baja confianza del consumidor 1.09 puntos en noviembre",
-      "resumen": "Durante noviembre, el Indicador de Confianza del Consumidor bajó 1.09 puntos a 43.54, con lo que sumó tres meses con descalabros.",
-      "link": "https://www.reforma.com/baja-confianza-del-consumidor-1-09-puntos-en-noviembre/ar3328666",
-      "fecha": "07 Dec 2026, 12:37 hrs"
+      "titulo": "Cambiarán habilidades laborales para 2032",
+      "resumen": "Transformación tecnológica obligará a actualizar 40% de las habilidades laborales hacia 2032; en México, la proporción llegará a 42%.",
+      "link": "https://www.reforma.com/cambiaran-habilidades-laborales-para-2032/ar3329051",
+      "fecha": "08 Dec 2026, 05:01 hrs"
     }
   ]
 }
