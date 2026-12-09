@@ -1,7 +1,52 @@
 {
-  "actualizado": "08/12/2026 17:55 hrs",
+  "actualizado": "09/12/2026 03:58 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La creación de empleo formal sube 22% y Banamex prevé mayor expansión en 2027",
+      "resumen": "México sumó 729,841 puestos afiliados al IMSS en once meses. Noviembre explicó 84% de la ventaja frente al mismo periodo del año previo.",
+      "link": "https://expansion.mx/economia/2026/12/08/creacion-empleo-formal-imss-22-banamex-preve-expansion-2027",
+      "fecha": "08 Dec 2026, 19:38 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Empresas pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
+      "resumen": "Las empresas que se ampararon tendrán que ir preparando la cartera para pagar créditos al fisco, una vez que cada tribunal resuelva cada caso. Los deudores gozarán del programa que condona multas y re…",
+      "link": "https://expansion.mx/economia/2026/12/08/empresas-immex-oea-resolucion-corte-iva-samsung-credito",
+      "fecha": "08 Dec 2026, 17:26 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "EU vuelve a batir su récord de compras de bienes a México en octubre con 67,044 mdd",
+      "resumen": "Las importaciones estadounidenses de mercancías mexicanas crecieron 38.3% anual en octubre. En diez meses, EU ya compró a México más que en todo 2025.",
+      "link": "https://expansion.mx/economia/2026/12/08/eu-rompe-otro-record-compras-mexico-octubre-2026",
+      "fecha": "08 Dec 2026, 15:46 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Cáncer y otros padecimientos costosos dificultarán portabilidad de seguros",
+      "resumen": "La iniciativa esperará hasta febrero para posibles cambios por parte del Senado; hasta el momento, se descarta que ayude a reducir el precio de las pólizas",
+      "link": "https://expansion.mx/economia/2026/12/08/cancer-y-otros-padecimientos-costosos-dificultaran-portabilidad-de-seguros",
+      "fecha": "08 Dec 2026, 14:28 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Manufactureras de exportación acotan el alcance del fallo sobre el “doble IVA” de la SCJN",
+      "resumen": "Index apunta que las operaciones habituales con proveedores locales y filiales quedan fuera del fallo de la Suprema Corte. Aún evalúa qué efectos tendrá la decisión para las empresas.",
+      "link": "https://expansion.mx/economia/2026/12/08/doble-iva-maquiladoras-fallo-suprema-corte-index",
+      "fecha": "08 Dec 2026, 11:31 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -28,51 +73,6 @@
       "resumen": "La Corte determinó que los trámites para registrar el retorno de productos al extranjero no eliminan las obligaciones fiscales cuando la entrega de los bienes ocurre en territorio nacional.",
       "link": "https://expansion.mx/economia/2026/12/07/scjn-doble-iva-maquiladoras-compras-retorno-virtual",
       "fecha": "07 Dec 2026, 17:30 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Nuevo salario mínimo alcanzará para comprar 20% más de la canasta básica",
-      "resumen": "El nuevo salario mínimo será de 10,589 pesos al mes, el 52.4% del salario promedio registrado en el IMSS en octubre. El aumento equivale a una quinta parte de una canasta básica urbana.",
-      "link": "https://expansion.mx/economia/2026/12/07/nuevo-salario-minimo-alcanzara-comprar-20-mas-canasta-basica",
-      "fecha": "07 Dec 2026, 17:14 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Tabulador de salarios mínimos 2027: Conoce los oficios mejor y peor pagados, según la Conasami",
-      "resumen": "Carpintería, pegado de azulejo, o despacho de gasolina, se encuentran entre las actividades que recibirán un salario menor a 400 pesos al día, de acuerdo con la actualización del salario mínimo para e…",
-      "link": "https://expansion.mx/economia/2026/12/07/tabulador-de-salarios-minimos-2027-conoce-los-oficios-mejor-y-peor-pagados-segun-la-conasami",
-      "fecha": "07 Dec 2026, 16:25 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Ante aumento del salario mínimo en 2027, empresas elegirán entre informalidad o productividad",
-      "resumen": "Scotiabank advierte que, sin mejoras de productividad, algunas empresas podrían recortar personal o contratar en la informalidad. Empresas del IPC de la BMV ya alertan sobre las presiones salariales.",
-      "link": "https://expansion.mx/economia/2026/12/07/ante-aumento-del-salario-minimo-en-2027-empresas-elegiran-entre-informalidad-o-productividad",
-      "fecha": "07 Dec 2026, 14:10 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Parque Industrial Alianza atrae inversión nacional y extranjera",
-      "resumen": "Situado en Saltillo, Coahuila, es considerado uno de los desarrollos industriales estratégicos del norte de México.",
-      "link": "https://expansion.mx/economia/2026/12/07/parque-industrial-alianza-atrae-inversion-nacional-y-extranjera",
-      "fecha": "07 Dec 2026, 12:40 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "7 de cada 10 empresas prevén un fuerte impacto por el alza al salario mínimo, dice Coparmex",
-      "resumen": "El salario mínimo general subirá 10.5% en 2027, el mismo año en que la jornada máxima bajará a 46 horas. El organismo patronal advierte que ambos cambios presionarán los costos de las pymes.",
-      "link": "https://expansion.mx/economia/2026/12/07/salario-minimo-2027-impacto-en-empresas",
-      "fecha": "07 Dec 2026, 11:27 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,55 +150,37 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sube exportación de México a EU 22.6% e imponen valor récord",
-      "resumen": "México exportó sin precedentes en los primeros 10 meses, al ascender a 548 mil 630 millones de dólares; un alza de 22.6 por ciento anual.",
-      "link": "https://www.reforma.com/sube-exportacion-de-mexico-a-eu-22-6-e-imponen-valor-record/ar3329390",
-      "fecha": "08 Dec 2026, 14:38 hrs"
+      "titulo": "Aclaran SAT y CCE que resolución es favorable a empresas",
+      "resumen": "CCE y SAT señalaron que fallo de la SCJN no afecta a maquiladoras ni implica doble IVA y solo toca a menos de 30 empresas por 4,500 mdp.",
+      "link": "https://www.reforma.com/aclaran-sat-y-cce-que-resolucion-es-favorable-a-empresas/ar3329549",
+      "fecha": "08 Dec 2026, 19:45 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Analizan maquiladoras doble tributación",
-      "resumen": "Demanda Index confirmar que la operación habitual de las empresas IMMEX con sus proveedores no esté bajo el pago de impuesto doble.",
-      "link": "https://www.reforma.com/analizan-maquiladoras-doble-tributacion/ar3329290",
-      "fecha": "08 Dec 2026, 12:11 hrs"
+      "titulo": "Suma 4 meses alza de empleo formal",
+      "resumen": "En noviembre, el empleo formal tuvo un alza mensual de 158 mil 564 plazas a 23 millones 246 mil 917 puestos de trabajo afiliados al IMSS.",
+      "link": "https://www.reforma.com/suma-4-meses-alza-de-empleo-formal/ar3329530",
+      "fecha": "08 Dec 2026, 19:45 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reduce avance tecnológico oportunidad de primer empleo",
-      "resumen": "Los cambios tecnológicos y la automatización reducen las oportunidades laborales de los jóvenes, advirtió el Imco.",
-      "link": "https://www.reforma.com/reduce-avance-tecnologico-oportunidad-de-primer-empleo/ar3329392",
-      "fecha": "08 Dec 2026, 14:38 hrs"
+      "titulo": "Reporta País arancel promedio de 2.7% en exportaciones a EU",
+      "resumen": "Las exportaciones mexicanas reportaron un arancel promedio impuesto por EU de 2.7 por ciento, según la subsecretaría de Comercio Exterior.",
+      "link": "https://www.reforma.com/reporta-pais-arancel-promedio-de-2-7-en-exportaciones-a-eu/ar3329497",
+      "fecha": "08 Dec 2026, 19:04 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Presentan iniciativa para reducir emisiones de hogares",
-      "resumen": "El 10% de la población con ingresos de 546 mil mensuales son los que más contribuyen con las emisiones de dióxido de carbono en México.",
-      "link": "https://www.reforma.com/presentan-iniciativa-para-reducir-emisiones-de-hogares/ar3329370",
-      "fecha": "08 Dec 2026, 14:13 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Sugiere ICM actualizar Hoy no Circula",
-      "resumen": "ICM propone que el Hoy No Circula premie el rendimiento de combustible y quite el engomado cero a camionetas que contaminan más.",
-      "link": "https://www.reforma.com/sugiere-icm-actualizar-hoy-no-circula/ar3329383",
-      "fecha": "08 Dec 2026, 15:11 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Reanudará Sonora envíos de ganado el 10 de diciembre",
-      "resumen": "Unión Ganadera de Sonora dijo que, tras la cuarentena declarada en Agua Prieta, reanudarán exportaciones con normalidad el 10 de diciembre.",
-      "link": "https://www.reforma.com/reanudara-sonora-envios-de-ganado-el-10-de-diciembre/ar3329147",
-      "fecha": "08 Dec 2026, 07:33 hrs"
+      "titulo": "Planea 58% de jefes subir su plantilla laboral en 2027",
+      "resumen": "En el primer trimestre del siguiente año 58 por ciento de los empleadores planea subir su plantilla, según ManpowerGroup.",
+      "link": "https://www.reforma.com/planea-58-de-jefes-subir-su-plantilla-laboral-en-2027/ar3329485",
+      "fecha": "08 Dec 2026, 19:45 hrs"
     },
     {
       "fuente": "Reforma",
@@ -213,10 +195,28 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte Coparmex NL  sobre disminución de guarderías",
-      "resumen": "Coparmex Nuevo León manifestó su preocupación sobre la baja continua en el número de guarderías disponibles en la entidad y en el País.",
-      "link": "https://www.reforma.com/advierte-coparmex-nl-sobre-disminucion-de-guarderias/ar3329144",
-      "fecha": "08 Dec 2026, 07:16 hrs"
+      "titulo": "Anticipan repunte en producción de Nochebuena",
+      "resumen": "La Sader espera un aumento de la producción de flor de Nochebuena de 66 por ciento para este año.",
+      "link": "https://www.reforma.com/anticipan-repunte-en-produccion-de-nochebuena/ar3329459",
+      "fecha": "08 Dec 2026, 18:06 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Intensifican Nu y Plata su ofensiva bancaria",
+      "resumen": "La competencia bancaria se intensifica con Nu México y Banco Plata que van más allá de ofrecer sólo tarjetas de crédito, según UBS.",
+      "link": "https://www.reforma.com/intensifican-nu-y-plata-su-ofensiva-bancaria/ar3329453",
+      "fecha": "08 Dec 2026, 19:45 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cierra crudo con alza cercana al 1%",
+      "resumen": "El precio del barril de Brent subió 0.96% hasta los 90.75 dólares, mientras que el West Texas Intermediate avanzó 0.86% a 82.29 dólares.",
+      "link": "https://www.reforma.com/cierra-crudo-con-alza-cercana-al-1/ar3329412",
+      "fecha": "08 Dec 2026, 15:07 hrs"
     }
   ]
 }
