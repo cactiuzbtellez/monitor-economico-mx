@@ -1,7 +1,43 @@
 {
-  "actualizado": "09/12/2026 03:58 hrs",
+  "actualizado": "09/12/2026 18:44 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Si aumenta el salario mínimo, ¿suben todos los sueldos en 2027 en México?",
+      "resumen": "El aumento al salario mínimo para 2027 será de 10.5%, pero no todos los trabajadores verán reflejado este ajuste en su nómina. ¿Quiénes recibirán el incremento y por qué tu sueldo podría quedarse igua…",
+      "link": "https://expansion.mx/economia/2026/12/09/si-sube-salario-minimo-suena-todos-sueldos",
+      "fecha": "09 Dec 2026, 17:05 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Empresarios de EU alertan que el fallo sobre IVA de la SCJN puede apretar la caja de las maquilas",
+      "resumen": "La American Society of Mexico pide a Hacienda y al SAT revisar el tratamiento del IVA en los retornos virtuales y dar certeza sobre las operaciones ya realizadas.",
+      "link": "https://expansion.mx/economia/2026/12/09/fallo-iva-maquiladoras-liquidez-amsoc",
+      "fecha": "09 Dec 2026, 13:58 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La Fed se resiste a presiones de Trump y eleva la tasa de interés a 4.25%",
+      "resumen": "Kevin Warsh, presidente del banco central de Estados Unidos se enfoca en llevar la inflación a la meta de 2%, un nivel que no se ha logrado ante los incrementos de los energéticos.",
+      "link": "https://expansion.mx/economia/2026/12/09/fed-sube-tasa-interes-diciembre-2026-inflacion",
+      "fecha": "09 Dec 2026, 13:07 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El jitomate sube 41% y empuja la inflación a 3.88% en noviembre",
+      "resumen": "El kilo llega a 80 pesos en algunas tiendas de autoservicio. El jitomate aportó un tercio de la inflación mensual, que quedó ligeramente por debajo de lo previsto.",
+      "link": "https://expansion.mx/economia/2026/12/09/jitomate-sube-41-y-empuja-inflacion-3-88-enoviembre",
+      "fecha": "09 Dec 2026, 06:33 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -40,183 +76,147 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Manufactureras de exportación acotan el alcance del fallo sobre el “doble IVA” de la SCJN",
-      "resumen": "Index apunta que las operaciones habituales con proveedores locales y filiales quedan fuera del fallo de la Suprema Corte. Aún evalúa qué efectos tendrá la decisión para las empresas.",
-      "link": "https://expansion.mx/economia/2026/12/08/doble-iva-maquiladoras-fallo-suprema-corte-index",
-      "fecha": "08 Dec 2026, 11:31 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "El relevo de Jonathan Heath pone a prueba el equilibrio en Banxico ante perfiles de Hacienda",
-      "resumen": "Un cuarto integrante en la Junta de Gobierno proveniente de la Secretaría de Hacienda inquietará más al mercado, que exige un perfil con un compromiso inquebrantable con la meta de 3% de inflación.",
-      "link": "https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda",
-      "fecha": "08 Dec 2026, 05:05 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Equifax concreta compra de Círculo de Crédito a Elektra, Coppel y Afirme",
-      "resumen": "La operación alcanzó un valor empresarial de 750 millones de dólares",
-      "link": "https://expansion.mx/economia/2026/12/07/equifax-concreta-compra-de-circulo-de-credito-a-elektra-coppel-y-afirme",
-      "fecha": "07 Dec 2026, 19:18 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
-      "resumen": "La Corte determinó que los trámites para registrar el retorno de productos al extranjero no eliminan las obligaciones fiscales cuando la entrega de los bienes ocurre en territorio nacional.",
-      "link": "https://expansion.mx/economia/2026/12/07/scjn-doble-iva-maquiladoras-compras-retorno-virtual",
-      "fecha": "07 Dec 2026, 17:30 hrs"
+      "titulo": "Aerolíneas salen de Tulum, pero Mexicana apuesta con 24 vuelos extra en vacaciones decembrinas",
+      "resumen": "Mientras Aeroméxico y Volaris suspenden rutas al aeropuerto de Tulum que perdió más de 33% de pasajeros, Mexicana programó 24 vuelos adicionales.",
+      "link": "https://expansion.mx/empresas/2026/12/09/mexicana-apuesta-tulum-vuelos-extra-pierde-conectividad",
+      "fecha": "09 Dec 2026, 18:01 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Azcárraga recibirá la final de Cruz Azul y Chivas en el Banorte, pero en 2027 comenzará a pagar la deuda por remodelarlo",
-      "resumen": "La remodelación del antiguo Estadio Azteca se convirtió en uno de los compromisos financieros más importantes para la empresa que administra el inmueble.",
-      "link": "https://expansion.mx/empresas/2026/12/08/estadio-banorte-final-cruz-azul-chivas-ollamani-azcarraga",
-      "fecha": "08 Dec 2026, 16:41 hrs"
+      "titulo": "Volkswagen, Mercedes-Benz y BMW dejan de brillar en su propio país ante el poco impulso a la industria",
+      "resumen": "Las empresas registraron pérdidas operativas en el tercer trimestre del año ante un sector que ya no es visto como como un motor principal para generar empleos",
+      "link": "https://expansion.mx/empresas/2026/12/09/volkswagen-mercedes-bmw-pierden-poder-alemania",
+      "fecha": "09 Dec 2026, 17:25 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Alsea se perfila a un 2027 con mayores ventas tras un débil consumo",
-      "resumen": "La operadora de Starbucks y Domino’s Pizza recuperó ritmo en sus ventas durante el tercer trimestre de 2026, pero el aumento de los costos y la cautela del consumidor ponen a prueba su rentabilidad.",
-      "link": "https://expansion.mx/empresas/2026/12/08/alsea-retos-crecimiento-rentabilidad-2027",
-      "fecha": "08 Dec 2026, 16:07 hrs"
+      "titulo": "Nexans va por Viakable, de Xignux, por 4.4 millones de dólares",
+      "resumen": "La transacción se formalizará una vez que los reguladores mexicanos lo autoricen, lo que podría darse durante el primer semestre del próximo año.",
+      "link": "https://expansion.mx/empresas/2026/12/09/nexans-va-por-adquisicion-de-viakable-por-4-4-millones-de-dolares",
+      "fecha": "09 Dec 2026, 16:26 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "General Motors vende tantos carros hechos en China en México que ni Geely y MG juntas logran alcanzarla",
-      "resumen": "Los registros del INEGI muestran cómo unos cuantos modelos concentran buena parte de las ventas de autos fabricados en China para el mercado mexicano.",
-      "link": "https://expansion.mx/empresas/2026/12/08/general-motors-ventas-autos-chinos-mexico-2026",
-      "fecha": "08 Dec 2026, 15:24 hrs"
+      "titulo": "Ticketmaster perdió el negocio del Estadio Azteca: las razones detrás de la llegada de Fanki a la casa de Azcárraga",
+      "resumen": "La final de Cruz Azul y Chivas pondrá bajo la lupa a la nueva boletera, que tuvo problemas durante la preventa del partido de reapertura entre México y Portugal en marzo.",
+      "link": "https://expansion.mx/empresas/2026/12/09/el-negocio-de-fanki-en-el-estadio-azteca-de-azcarraga",
+      "fecha": "09 Dec 2026, 15:24 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Bait atrae a más usuarios de teléfonos de alta gama y aumenta la competencia con Telcel",
-      "resumen": "El OMV de Walmart elevó de 23% a 26.5% su participación entre los usuarios de teléfonos de gama alta y premium que cambiaron de compañía, de los cuales, más de la mitad provenían de Telcel.",
-      "link": "https://expansion.mx/empresas/2026/12/08/bait-atrae-usuarios-celulares-premium-telcel",
-      "fecha": "08 Dec 2026, 05:05 hrs"
+      "titulo": "OXXO llega a 25,000 tiendas mientras FEMSA ajusta su estrategia de expansión",
+      "resumen": "OXXO alcanza 25,000 tiendas en México, mientras FEMSA ajusta su expansión y acelera el crecimiento de Bara frente a las cadenas de descuento.",
+      "link": "https://expansion.mx/empresas/2026/12/09/oxxo-abre-sucursal-25000-pero-cierra-tiendas",
+      "fecha": "09 Dec 2026, 15:06 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
-      "resumen": "La petrolera ofrece condiciones de mercado que dejan en desventaja a los importadores privados, como descuentos en ventas al mayoreo, lo que atrae a los empresarios gasolineros a regresar a la marca P…",
-      "link": "https://expansion.mx/empresas/2026/12/07/competencia-reforma-energetica-pemex-recupera-terreno",
-      "fecha": "07 Dec 2026, 16:57 hrs"
+      "titulo": "Gasolineros ya resienten alza salarial e inflación; piden ajustar tope a precios de combustibles",
+      "resumen": "Proponen establecer un incremento promedio de 50 centavos para la Magna y 80 centavos para el Diésel, esto con el fin de obtener un mayor margen de ganancia en 2027",
+      "link": "https://expansion.mx/empresas/2026/12/09/gasolineros-piden-reconocer-inflacion-salarios-y-regulacion",
+      "fecha": "09 Dec 2026, 15:01 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Aeroméxico amplía su mapa internacional y abrirá nuevas rutas a Venezuela, EU, Europa y el Caribe en 2027",
-      "resumen": "La aerolínea solicitó a los usuarios a verificar la disponibilidad de los vuelos en su página oficial. Algunos de los nuevos destinos se estrenarán hasta Semana Santa.",
-      "link": "https://expansion.mx/empresas/2026/12/07/aeromexico-estrena-rutas-en-2027",
-      "fecha": "07 Dec 2026, 10:35 hrs"
+      "titulo": "OXXO descarta despidos y prevé más contrataciones por la jornada de 40 horas",
+      "resumen": "La cadena de FEMSA se prepara para la reducción gradual de las horas de trabajo con ajustes operativos y posibles nuevas contrataciones.",
+      "link": "https://expansion.mx/empresas/2026/12/09/jornada-40-horas-cambia-cuentas-oxxo-contratar-trabajadores",
+      "fecha": "09 Dec 2026, 14:10 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Los empresarios esperan vender más, pero el ánimo para invertir cae a su nivel más bajo en tres años",
-      "resumen": "La construcción registró menos optimismo que la manufactura y creció la preocupación empresarial por la revisión del T-MEC, según el Ipade.",
-      "link": "https://expansion.mx/empresas/2026/12/07/animo-invertir-mexico-ipade-2026",
-      "fecha": "07 Dec 2026, 10:30 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "SpaceX acelera su carrera hacia Marte, pero sus cohetes dejan una huella ambiental en las costas de México",
-      "resumen": "La empresa de Elon Musk busca pasar de cinco a 25 lanzamientos anuales del Starship Super Heavy, mientras México todavía evalúa los daños ambientales que dejaron sus explosiones en el Golfo de México.",
-      "link": "https://expansion.mx/empresas/2026/12/07/space-x-basura-espacial-playa-bagdad-costo-ambiental-mexico",
-      "fecha": "07 Dec 2026, 05:55 hrs"
+      "titulo": "Starlink de Musk empezará las pruebas del servicio directo a celular en 15 entidades del país",
+      "resumen": "La empresa obtuvo autorización de la CRT para probar su tecnología Direct-to-Device en el país, cuyo avance acerca a Elon Musk al negocio de telefonía móvil.",
+      "link": "https://expansion.mx/empresas/2026/12/09/starlink-pruebas-d2d-pais-con-operadores-telefonia",
+      "fecha": "09 Dec 2026, 05:50 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Aclaran SAT y CCE que resolución es favorable a empresas",
-      "resumen": "CCE y SAT señalaron que fallo de la SCJN no afecta a maquiladoras ni implica doble IVA y solo toca a menos de 30 empresas por 4,500 mdp.",
-      "link": "https://www.reforma.com/aclaran-sat-y-cce-que-resolucion-es-favorable-a-empresas/ar3329549",
-      "fecha": "08 Dec 2026, 19:45 hrs"
+      "titulo": "Mantiene S&amp;P nota de México en BBB, pero advierte riesgos",
+      "resumen": "S&amp;P confirmó la calificación de México en BBB, pero mantuvo la perspectiva negativa ante la debilidad de las finanzas públicas.",
+      "link": "https://www.reforma.com/mantiene-s-p-nota-de-mexico-en-bbb-pero-advierte-riesgos/ar3330388",
+      "fecha": "09 Dec 2026, 18:43 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suma 4 meses alza de empleo formal",
-      "resumen": "En noviembre, el empleo formal tuvo un alza mensual de 158 mil 564 plazas a 23 millones 246 mil 917 puestos de trabajo afiliados al IMSS.",
-      "link": "https://www.reforma.com/suma-4-meses-alza-de-empleo-formal/ar3329530",
-      "fecha": "08 Dec 2026, 19:45 hrs"
+      "titulo": "Moderará Alsea alzas de precios pese a presión laboral",
+      "resumen": "Alsea prevé subir 1.5% a 2.5% sus precios en 2027, menos que la inflación, y compensará el alza laboral con IA y productividad.",
+      "link": "https://www.reforma.com/moderara-alsea-alzas-de-precios-pese-a-presion-laboral/ar3330368",
+      "fecha": "09 Dec 2026, 18:34 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reporta País arancel promedio de 2.7% en exportaciones a EU",
-      "resumen": "Las exportaciones mexicanas reportaron un arancel promedio impuesto por EU de 2.7 por ciento, según la subsecretaría de Comercio Exterior.",
-      "link": "https://www.reforma.com/reporta-pais-arancel-promedio-de-2-7-en-exportaciones-a-eu/ar3329497",
-      "fecha": "08 Dec 2026, 19:04 hrs"
+      "titulo": "Llaman a atender corrupción para mayor competitividad",
+      "resumen": "ICC urgió a fortalecer mecanismos de prevención y cumplimiento anticorrupción para aumentar la competitividad.",
+      "link": "https://www.reforma.com/llaman-a-atender-corrupcion-para-mayor-competitividad/ar3330334",
+      "fecha": "09 Dec 2026, 18:34 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Planea 58% de jefes subir su plantilla laboral en 2027",
-      "resumen": "En el primer trimestre del siguiente año 58 por ciento de los empleadores planea subir su plantilla, según ManpowerGroup.",
-      "link": "https://www.reforma.com/planea-58-de-jefes-subir-su-plantilla-laboral-en-2027/ar3329485",
-      "fecha": "08 Dec 2026, 19:45 hrs"
+      "titulo": "Defiende Banxico divergencia monetaria ante la Fed",
+      "resumen": "Tras el alza de tasas de la Fed, Banxico dijo que su postura es adecuada porque México y EU están en fases distintas del ciclo económico.",
+      "link": "https://www.reforma.com/defiende-banxico-divergencia-monetaria-ante-la-fed/ar3330224",
+      "fecha": "09 Dec 2026, 15:37 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Deja director ejecutivo de TelevisaUnivision su cargo",
-      "resumen": "Daniel Alegre, director ejecutivo de TelevisaUnivision, deja su cargo con efecto inmediato, debido al desempeño de la empresa, según fuente.",
-      "link": "https://www.reforma.com/deja-director-ejecutivo-de-televisaunivision-su-cargo/ar3329458",
-      "fecha": "08 Dec 2026, 15:56 hrs"
+      "titulo": "Anticipan mejor 2027 para México por repunte en inversión",
+      "resumen": "Franklin Templeton México señaló que el País crecería cerca de 2% en 2027 por la inversión y alertó por la deuda de las tecnológicas de EU.",
+      "link": "https://www.reforma.com/anticipan-mejor-2027-para-mexico-por-repunte-en-inversion/ar3330222",
+      "fecha": "09 Dec 2026, 17:56 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Anticipan repunte en producción de Nochebuena",
-      "resumen": "La Sader espera un aumento de la producción de flor de Nochebuena de 66 por ciento para este año.",
-      "link": "https://www.reforma.com/anticipan-repunte-en-produccion-de-nochebuena/ar3329459",
-      "fecha": "08 Dec 2026, 18:06 hrs"
+      "titulo": "Pide AmCham cuidar sostenibilidad empresarial",
+      "resumen": "AmCham advirtió que el alza de 10.5% al salario mínimo debe ir con estrategias de productividad para cuidar las finanzas de las empresas",
+      "link": "https://www.reforma.com/pide-amcham-cuidar-sostenibilidad-empresarial/ar3330216",
+      "fecha": "09 Dec 2026, 18:34 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Intensifican Nu y Plata su ofensiva bancaria",
-      "resumen": "La competencia bancaria se intensifica con Nu México y Banco Plata que van más allá de ofrecer sólo tarjetas de crédito, según UBS.",
-      "link": "https://www.reforma.com/intensifican-nu-y-plata-su-ofensiva-bancaria/ar3329453",
-      "fecha": "08 Dec 2026, 19:45 hrs"
+      "titulo": "A esperar sentados",
+      "resumen": "Los patrones esperan las disposiciones del nuevo registro de la jornada y ahora se topan con las nuevas disposiciones de la Ley Silla.",
+      "link": "https://www.reforma.com/a-esperar-sentados/ar3329782",
+      "fecha": "09 Dec 2026, 07:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra crudo con alza cercana al 1%",
-      "resumen": "El precio del barril de Brent subió 0.96% hasta los 90.75 dólares, mientras que el West Texas Intermediate avanzó 0.86% a 82.29 dólares.",
-      "link": "https://www.reforma.com/cierra-crudo-con-alza-cercana-al-1/ar3329412",
-      "fecha": "08 Dec 2026, 15:07 hrs"
+      "titulo": "Cae crudo por expectativas de una sobreoferta en el mercado",
+      "resumen": "El precio del barril de Brent cayó un 1.16% hasta los 89.70 dólares, mientras que el de West Texas Intermediate cedió 0.34% a 82.01 dólares.",
+      "link": "https://www.reforma.com/cae-crudo-por-expectativas-de-una-sobreoferta-en-el-mercado/ar3330192",
+      "fecha": "09 Dec 2026, 15:03 hrs"
     }
   ]
 }
