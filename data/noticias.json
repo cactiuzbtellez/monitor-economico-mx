@@ -1,7 +1,25 @@
 {
-  "actualizado": "09/12/2026 18:44 hrs",
+  "actualizado": "10/12/2026 09:04 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "“Siempre he pagado en efectivo”: la resistencia a las gasolineras sin billetes y monedas",
+      "resumen": "Mientras el gobierno prepara el terreno para eliminar el efectivo en estaciones de servicio y casetas, conductores en la CDMX muestran reticencia al pago con tarjeta o aplicaciones.",
+      "link": "https://expansion.mx/economia/2026/12/10/siempre-uso-efectivo-automoviles-pagos-digitales-gasolineras",
+      "fecha": "10 Dec 2026, 05:50 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La calificadora S&P alerta sobre el nivel de deuda de México, pero mantiene la nota crediticia",
+      "resumen": "La agencia prevé que la deuda neta suba de 48% a cerca de 55% del PIB hacia 2029. En sus proyecciones, el gobierno cubre los vencimientos de Pemex hasta ese año.",
+      "link": "https://expansion.mx/economia/2026/12/09/sp-calificacion-mexico-perspectiva-negativa-deuda",
+      "fecha": "09 Dec 2026, 19:07 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -58,21 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "EU vuelve a batir su récord de compras de bienes a México en octubre con 67,044 mdd",
-      "resumen": "Las importaciones estadounidenses de mercancías mexicanas crecieron 38.3% anual en octubre. En diez meses, EU ya compró a México más que en todo 2025.",
-      "link": "https://expansion.mx/economia/2026/12/08/eu-rompe-otro-record-compras-mexico-octubre-2026",
-      "fecha": "08 Dec 2026, 15:46 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Cáncer y otros padecimientos costosos dificultarán portabilidad de seguros",
-      "resumen": "La iniciativa esperará hasta febrero para posibles cambios por parte del Senado; hasta el momento, se descarta que ayude a reducir el precio de las pólizas",
-      "link": "https://expansion.mx/economia/2026/12/08/cancer-y-otros-padecimientos-costosos-dificultaran-portabilidad-de-seguros",
-      "fecha": "08 Dec 2026, 14:28 hrs"
+      "titulo": "Netflix, Disney y HBO Max buscan convertirse en las nuevas cableras con paquetes de entretenimiento",
+      "resumen": "Las plataformas de streaming apuestan por ampliar sus servicios y ofrecer suscripciones integrales para incrementar el gasto de los usuarios y reducir las cancelaciones.",
+      "link": "https://expansion.mx/empresas/2026/12/10/streaming-convertirse-cableras-paquetes-entretenimiento",
+      "fecha": "10 Dec 2026, 05:50 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,85 +147,76 @@
       "fecha": "09 Dec 2026, 14:10 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Starlink de Musk empezará las pruebas del servicio directo a celular en 15 entidades del país",
-      "resumen": "La empresa obtuvo autorización de la CRT para probar su tecnología Direct-to-Device en el país, cuyo avance acerca a Elon Musk al negocio de telefonía móvil.",
-      "link": "https://expansion.mx/empresas/2026/12/09/starlink-pruebas-d2d-pais-con-operadores-telefonia",
-      "fecha": "09 Dec 2026, 05:50 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Inhibe 'la tramititis' inversión gasolinera",
+      "resumen": "Estaciones de servicio enfrentan una cascada de trámites para operar, lo que ha elevado los costos regulatorios de las empresas.",
+      "link": "https://www.reforma.com/inhibe-la-tramititis-inversion-gasolinera/ar3330541",
+      "fecha": "10 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Mantiene S&amp;P nota de México en BBB, pero advierte riesgos",
-      "resumen": "S&amp;P confirmó la calificación de México en BBB, pero mantuvo la perspectiva negativa ante la debilidad de las finanzas públicas.",
-      "link": "https://www.reforma.com/mantiene-s-p-nota-de-mexico-en-bbb-pero-advierte-riesgos/ar3330388",
-      "fecha": "09 Dec 2026, 18:43 hrs"
+      "titulo": "'Vinieron a comprar... y Xignux aprovechó'",
+      "resumen": "Afirman que venta de Viakable a la francesa Nexans no fue porque Xignux haya salido a vender, sino porque recibió ofertas muy atractivas.",
+      "link": "https://www.reforma.com/vinieron-a-comprar-y-xignux-aprovecho/ar3330532",
+      "fecha": "10 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Moderará Alsea alzas de precios pese a presión laboral",
-      "resumen": "Alsea prevé subir 1.5% a 2.5% sus precios en 2027, menos que la inflación, y compensará el alza laboral con IA y productividad.",
-      "link": "https://www.reforma.com/moderara-alsea-alzas-de-precios-pese-a-presion-laboral/ar3330368",
-      "fecha": "09 Dec 2026, 18:34 hrs"
+      "titulo": "Prevén un nulo avance en consolidación fiscal",
+      "resumen": "BBVA Research anticipa un déficit de 4.0% del PIB en 2027, peor que el 3.9% de Hacienda, y una consolidación fiscal muy gradual.",
+      "link": "https://www.reforma.com/preven-un-nulo-avance-en-consolidacion-fiscal/ar3330405",
+      "fecha": "10 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Llaman a atender corrupción para mayor competitividad",
-      "resumen": "ICC urgió a fortalecer mecanismos de prevención y cumplimiento anticorrupción para aumentar la competitividad.",
-      "link": "https://www.reforma.com/llaman-a-atender-corrupcion-para-mayor-competitividad/ar3330334",
-      "fecha": "09 Dec 2026, 18:34 hrs"
+      "titulo": "Sube producción de vehículos pesados",
+      "resumen": "Vehículos pesados: producción y exportaciones suben más de 17% de enero a noviembre, pero las ventas al menudeo cayeron 12.9%, según el Ineg",
+      "link": "https://www.reforma.com/sube-produccion-de-vehiculos-pesados/ar3330419",
+      "fecha": "10 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Defiende Banxico divergencia monetaria ante la Fed",
-      "resumen": "Tras el alza de tasas de la Fed, Banxico dijo que su postura es adecuada porque México y EU están en fases distintas del ciclo económico.",
-      "link": "https://www.reforma.com/defiende-banxico-divergencia-monetaria-ante-la-fed/ar3330224",
-      "fecha": "09 Dec 2026, 15:37 hrs"
+      "titulo": "Analiza Femsa próxima generación de Oxxo",
+      "resumen": "A 48 años de la apertura de su primera tienda Oxxo en NL, Femsa ya analiza cómo deberán ser sus establecimientos en los próximos años.",
+      "link": "https://www.reforma.com/analiza-femsa-proxima-generacion-de-oxxo/ar3330522",
+      "fecha": "10 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Anticipan mejor 2027 para México por repunte en inversión",
-      "resumen": "Franklin Templeton México señaló que el País crecería cerca de 2% en 2027 por la inversión y alertó por la deuda de las tecnológicas de EU.",
-      "link": "https://www.reforma.com/anticipan-mejor-2027-para-mexico-por-repunte-en-inversion/ar3330222",
-      "fecha": "09 Dec 2026, 17:56 hrs"
+      "titulo": "Presionan industria e IA demanda de gas natural",
+      "resumen": "Demanda de energía que requerirán los Polos de Desarrollo, la IA y parques industriales disparará el consumo de gas natural, dijo la AMGN.",
+      "link": "https://www.reforma.com/presionan-industria-e-ia-demanda-de-gas-natural/ar3330469",
+      "fecha": "10 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Pide AmCham cuidar sostenibilidad empresarial",
-      "resumen": "AmCham advirtió que el alza de 10.5% al salario mínimo debe ir con estrategias de productividad para cuidar las finanzas de las empresas",
-      "link": "https://www.reforma.com/pide-amcham-cuidar-sostenibilidad-empresarial/ar3330216",
-      "fecha": "09 Dec 2026, 18:34 hrs"
+      "titulo": "Repunta empleo manufacturero en NL",
+      "resumen": "De enero a noviembre, el sector manufacturero de Nuevo León generó 46 mil 465 empleos formales.",
+      "link": "https://www.reforma.com/repunta-empleo-manufacturero-en-nl/ar3330520",
+      "fecha": "10 Dec 2026, 07:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "A esperar sentados",
-      "resumen": "Los patrones esperan las disposiciones del nuevo registro de la jornada y ahora se topan con las nuevas disposiciones de la Ley Silla.",
-      "link": "https://www.reforma.com/a-esperar-sentados/ar3329782",
-      "fecha": "09 Dec 2026, 07:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cae crudo por expectativas de una sobreoferta en el mercado",
-      "resumen": "El precio del barril de Brent cayó un 1.16% hasta los 89.70 dólares, mientras que el de West Texas Intermediate cedió 0.34% a 82.01 dólares.",
-      "link": "https://www.reforma.com/cae-crudo-por-expectativas-de-una-sobreoferta-en-el-mercado/ar3330192",
-      "fecha": "09 Dec 2026, 15:03 hrs"
+      "titulo": "Caen 0.1% en noviembre precios al consumidor de EU",
+      "resumen": "Los precios al consumidor en Estados Unidos registraron una baja mensual en noviembre debido al descenso de los precios de la gasolina.",
+      "link": "https://www.reforma.com/caen-0-1-en-noviembre-precios-al-consumidor-de-eu/ar3330656",
+      "fecha": "10 Dec 2026, 08:18 hrs"
     }
   ]
 }
