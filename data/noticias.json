@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026 09:04 hrs",
+  "actualizado": "11/12/2026 01:56 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,60 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "TelevisaUnivision nombra a Juan Pablo Newman como nuevo CEO para impulsar el crecimiento de ViX",
+      "resumen": "Newman llega a la dirección ejecutiva tras los dos años de gestión de Daniel Alegre. El cambio se da en un momento en que la empresa busca fortalecer su posición en los mercados de México y Estados Un…",
+      "link": "https://expansion.mx/empresas/2026/12/10/televisaunivision-juan-pablo-newman-nuevo-ceo",
+      "fecha": "10 Dec 2026, 20:25 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Cruz Azul vs. Chivas, ¿quién gana en los negocios? Así se comparan la cementera y el imperio Omnilife de los Vergara",
+      "resumen": "Detrás de la final hay dos modelos empresariales muy diferentes: una cooperativa con miles de trabajadores y un grupo de productos de nutrición y cuidado personal.",
+      "link": "https://expansion.mx/empresas/2026/12/10/cruz-azul-vs-chivas-fial-negocios-omnilife-y-cementera",
+      "fecha": "10 Dec 2026, 17:25 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "¿Bon o Bon es mexicano? Bimbo está detrás de sus chocolates, pero su historia comienza en el extranjero",
+      "resumen": "La marca pertenece Grupo Arcor, pero su expansión tomó fuerza tras un convenio con Grupo Bimbo, que incluyó distribución exclusiva y la construcción de una planta de confitería en Toluca.",
+      "link": "https://expansion.mx/empresas/2026/12/10/bon-o-bon-mexicano-chocolates-alianza-bimbo-argentina",
+      "fecha": "10 Dec 2026, 16:35 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Flō Networks eleva su oferta por Axtel con miras en la IA y complica la propuesta de Tomás Milmo",
+      "resumen": "La compañía presentó dos ofertas públicas de adquisición por 11,100 mdp que superan los montos propuestos por el vehículo de inversión de Milmo y buscan quedarse con la totalidad de los títulos de amb…",
+      "link": "https://expansion.mx/empresas/2026/12/10/flo-networks-eleva-oferta-axtel-complica-tomas-milmo",
+      "fecha": "10 Dec 2026, 12:20 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "La empresa de Azcárraga detrás del América y el Estadio Banorte devolverá 600 mdp y acepta renuncias de altos directivos",
+      "resumen": "Ollamani, que nació de una escisión de Grupo Televisa, también modificó la integración de su Consejo de Administración y de su Comité de Auditoría.",
+      "link": "https://expansion.mx/empresas/2026/12/10/azcarraga-ollamani-devolvera-600-mdp-y-cambia-directivos",
+      "fecha": "10 Dec 2026, 10:52 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Nestlé enfrenta una extorsión millonaria: hackers dicen tener 360,000 archivos y amenazan con exhibirlos",
+      "resumen": "Los delincuentes exigieron 80 millones de dólares en criptomonedas, mientras el gigante suizo afirma no tener afectaciones en sus operaciones comerciales.",
+      "link": "https://expansion.mx/empresas/2026/12/10/nestle-extorsion-millonaria-hackers-exigen-80-millones",
+      "fecha": "10 Dec 2026, 09:45 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "Netflix, Disney y HBO Max buscan convertirse en las nuevas cableras con paquetes de entretenimiento",
       "resumen": "Las plataformas de streaming apuestan por ampliar sus servicios y ofrecer suscripciones integrales para incrementar el gasto de los usuarios y reducir las cancelaciones.",
       "link": "https://expansion.mx/empresas/2026/12/10/streaming-convertirse-cableras-paquetes-entretenimiento",
@@ -93,130 +147,76 @@
       "fecha": "09 Dec 2026, 18:01 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Volkswagen, Mercedes-Benz y BMW dejan de brillar en su propio país ante el poco impulso a la industria",
-      "resumen": "Las empresas registraron pérdidas operativas en el tercer trimestre del año ante un sector que ya no es visto como como un motor principal para generar empleos",
-      "link": "https://expansion.mx/empresas/2026/12/09/volkswagen-mercedes-bmw-pierden-poder-alemania",
-      "fecha": "09 Dec 2026, 17:25 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Nexans va por Viakable, de Xignux, por 4.4 millones de dólares",
-      "resumen": "La transacción se formalizará una vez que los reguladores mexicanos lo autoricen, lo que podría darse durante el primer semestre del próximo año.",
-      "link": "https://expansion.mx/empresas/2026/12/09/nexans-va-por-adquisicion-de-viakable-por-4-4-millones-de-dolares",
-      "fecha": "09 Dec 2026, 16:26 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Ticketmaster perdió el negocio del Estadio Azteca: las razones detrás de la llegada de Fanki a la casa de Azcárraga",
-      "resumen": "La final de Cruz Azul y Chivas pondrá bajo la lupa a la nueva boletera, que tuvo problemas durante la preventa del partido de reapertura entre México y Portugal en marzo.",
-      "link": "https://expansion.mx/empresas/2026/12/09/el-negocio-de-fanki-en-el-estadio-azteca-de-azcarraga",
-      "fecha": "09 Dec 2026, 15:24 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "OXXO llega a 25,000 tiendas mientras FEMSA ajusta su estrategia de expansión",
-      "resumen": "OXXO alcanza 25,000 tiendas en México, mientras FEMSA ajusta su expansión y acelera el crecimiento de Bara frente a las cadenas de descuento.",
-      "link": "https://expansion.mx/empresas/2026/12/09/oxxo-abre-sucursal-25000-pero-cierra-tiendas",
-      "fecha": "09 Dec 2026, 15:06 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Gasolineros ya resienten alza salarial e inflación; piden ajustar tope a precios de combustibles",
-      "resumen": "Proponen establecer un incremento promedio de 50 centavos para la Magna y 80 centavos para el Diésel, esto con el fin de obtener un mayor margen de ganancia en 2027",
-      "link": "https://expansion.mx/empresas/2026/12/09/gasolineros-piden-reconocer-inflacion-salarios-y-regulacion",
-      "fecha": "09 Dec 2026, 15:01 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "OXXO descarta despidos y prevé más contrataciones por la jornada de 40 horas",
-      "resumen": "La cadena de FEMSA se prepara para la reducción gradual de las horas de trabajo con ajustes operativos y posibles nuevas contrataciones.",
-      "link": "https://expansion.mx/empresas/2026/12/09/jornada-40-horas-cambia-cuentas-oxxo-contratar-trabajadores",
-      "fecha": "09 Dec 2026, 14:10 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cruzarán información Aduanas y Pemex para combatir huachicol",
+      "resumen": "Pemex y la ANAM firmaron un convenio para intercambiar información y verificar volúmenes de hidrocarburos contra el huachicol fiscal.",
+      "link": "https://www.reforma.com/cruzaran-informacion-aduanas-y-pemex-para-combatir-huachicol/ar3331323",
+      "fecha": "10 Dec 2026, 22:31 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Inhibe 'la tramititis' inversión gasolinera",
-      "resumen": "Estaciones de servicio enfrentan una cascada de trámites para operar, lo que ha elevado los costos regulatorios de las empresas.",
-      "link": "https://www.reforma.com/inhibe-la-tramititis-inversion-gasolinera/ar3330541",
-      "fecha": "10 Dec 2026, 05:02 hrs"
+      "titulo": "Busca AMIS seguir colaborando en nueva regulación",
+      "resumen": "Tras aprobación de reforma a seguros de gastos médicos, la AMIS señaló estar lista para colaborar con el Gobierno federal.",
+      "link": "https://www.reforma.com/busca-amis-seguir-colaborando-en-nueva-regulacion/ar3331226",
+      "fecha": "10 Dec 2026, 20:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "'Vinieron a comprar... y Xignux aprovechó'",
-      "resumen": "Afirman que venta de Viakable a la francesa Nexans no fue porque Xignux haya salido a vender, sino porque recibió ofertas muy atractivas.",
-      "link": "https://www.reforma.com/vinieron-a-comprar-y-xignux-aprovecho/ar3330532",
-      "fecha": "10 Dec 2026, 05:02 hrs"
+      "titulo": "Reeligen a Juan José Sierra como líder de Coparmex",
+      "resumen": "Coparmex anunció que Juan José Sierra Álvarez fue reelegido por unanimidad como su presidente.",
+      "link": "https://www.reforma.com/reeligen-a-juan-jose-sierra-como-lider-de-coparmex/ar3331181",
+      "fecha": "10 Dec 2026, 19:13 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevén un nulo avance en consolidación fiscal",
-      "resumen": "BBVA Research anticipa un déficit de 4.0% del PIB en 2027, peor que el 3.9% de Hacienda, y una consolidación fiscal muy gradual.",
-      "link": "https://www.reforma.com/preven-un-nulo-avance-en-consolidacion-fiscal/ar3330405",
-      "fecha": "10 Dec 2026, 05:02 hrs"
+      "titulo": "Crece 33% financiamiento bursátil de largo plazo",
+      "resumen": "Financiamiento de largo plazo a través de la BMV cerrará 2026 con un crecimiento de 33% anual pese a la contracción del monto de recursos.",
+      "link": "https://www.reforma.com/crece-33-financiamiento-bursatil-de-largo-plazo/ar3331164",
+      "fecha": "10 Dec 2026, 18:48 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sube producción de vehículos pesados",
-      "resumen": "Vehículos pesados: producción y exportaciones suben más de 17% de enero a noviembre, pero las ventas al menudeo cayeron 12.9%, según el Ineg",
-      "link": "https://www.reforma.com/sube-produccion-de-vehiculos-pesados/ar3330419",
-      "fecha": "10 Dec 2026, 05:02 hrs"
+      "titulo": "Prevé Sectur 5.3 millones de turistas por temporada navideña",
+      "resumen": "Sectur prevé la llegada de 5.35 millones de turistas durante la temporada navideña; cifra 3.5% mayor respecto a mismo periodo de 2025.",
+      "link": "https://www.reforma.com/preve-sectur-5-3-millones-de-turistas-por-temporada-navidena/ar3331137",
+      "fecha": "10 Dec 2026, 18:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Analiza Femsa próxima generación de Oxxo",
-      "resumen": "A 48 años de la apertura de su primera tienda Oxxo en NL, Femsa ya analiza cómo deberán ser sus establecimientos en los próximos años.",
-      "link": "https://www.reforma.com/analiza-femsa-proxima-generacion-de-oxxo/ar3330522",
-      "fecha": "10 Dec 2026, 05:02 hrs"
+      "titulo": "Piden empresarios a CSP condiciones para seguir invirtiendo",
+      "resumen": "El Consejo Mexicano de Negocios planteó en una reunión con CSP la necesidad de generar mejores condiciones para impulsar las inversiones.",
+      "link": "https://www.reforma.com/piden-empresarios-a-csp-condiciones-para-seguir-invirtiendo/ar3331065",
+      "fecha": "10 Dec 2026, 16:50 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Presionan industria e IA demanda de gas natural",
-      "resumen": "Demanda de energía que requerirán los Polos de Desarrollo, la IA y parques industriales disparará el consumo de gas natural, dijo la AMGN.",
-      "link": "https://www.reforma.com/presionan-industria-e-ia-demanda-de-gas-natural/ar3330469",
-      "fecha": "10 Dec 2026, 05:01 hrs"
+      "titulo": "Presume IMPI \"acelerador\" en patentes",
+      "resumen": "Obtener una patente en México tarda en promedio 3.5 años, menos que los 4 del mundo; el IMPI buscará bajarlo a 2 años.",
+      "link": "https://www.reforma.com/presume-impi-acelerador-en-patentes/ar3331006",
+      "fecha": "10 Dec 2026, 17:27 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Repunta empleo manufacturero en NL",
-      "resumen": "De enero a noviembre, el sector manufacturero de Nuevo León generó 46 mil 465 empleos formales.",
-      "link": "https://www.reforma.com/repunta-empleo-manufacturero-en-nl/ar3330520",
-      "fecha": "10 Dec 2026, 07:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Caen 0.1% en noviembre precios al consumidor de EU",
-      "resumen": "Los precios al consumidor en Estados Unidos registraron una baja mensual en noviembre debido al descenso de los precios de la gasolina.",
-      "link": "https://www.reforma.com/caen-0-1-en-noviembre-precios-al-consumidor-de-eu/ar3330656",
-      "fecha": "10 Dec 2026, 08:18 hrs"
+      "titulo": "Eleva inseguridad las primas de seguros",
+      "resumen": "La inseguridad elevó costos de transporte y primas de seguros en algunas zonas de minería no petrolera, reportó Banxico.",
+      "link": "https://www.reforma.com/eleva-inseguridad-las-primas-de-seguros/ar3330999",
+      "fecha": "10 Dec 2026, 15:54 hrs"
     }
   ]
 }
