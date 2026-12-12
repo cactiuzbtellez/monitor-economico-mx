@@ -1,7 +1,61 @@
 {
-  "actualizado": "11/12/2026 01:56 hrs",
+  "actualizado": "11/12/2026 19:16 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Hay preocupación por elevados costos de seguros de gastos médicos, dice AMIS; participará en mesas con gobierno federal",
+      "resumen": "Después de la aprobación en el Congreso de la reforma en gastos médicos, el organismo dijo estar dispuesto a construir una agenda que favorezca la sostenibilidad del seguro",
+      "link": "https://expansion.mx/economia/2026/12/10/hay-preocupacion-por-elevados-costos-de-seguros-de-gastos-medicos-dice-amis-participara-en-mesas-con-gobierno-federal",
+      "fecha": "10 Dec 2026, 18:27 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Mal clima y mayor demanda de EU elevaron los precios del jitomate, explica Banxico",
+      "resumen": "Según el banco central, en meses anteriores hubo lluvias intensas que afectaron algunas zonas productoras, lo que contribuyó a un menor rendimiento de la siembra.",
+      "link": "https://expansion.mx/economia/2026/12/10/banxico-jitomate-precio-mal-clima-demanda-eu",
+      "fecha": "10 Dec 2026, 16:41 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Seguros de gastos médicos seguirán caros a pesar de la reforma, dicen agentes del sector",
+      "resumen": "Para la AMASFAC, los cambios legislativos aún necesitan un debate técnico donde se involucre a toda la industria. La reforma se queda corta ante gravedad de la problemática en atención privada e infla…",
+      "link": "https://expansion.mx/economia/2026/12/10/seguros-de-gastos-medicos-seguiran-caros-a-pesar-de-la-reforma-dice-la-amasfac",
+      "fecha": "10 Dec 2026, 15:37 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El precio del jitomate sigue “por las nubes”; se vende hasta en 2,000 pesos la caja",
+      "resumen": "En la Central de Abastos de la CDMX, el fruto se elevó en más de 600% ante una oferta limitada por las heladas en el campo y las restricciones comerciales de EU a inicios de año.",
+      "link": "https://expansion.mx/economia/2026/12/10/precio-del-jitomate-por-las-nubes-se-vende-hasta-2000-pesos",
+      "fecha": "10 Dec 2026, 15:02 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México dispara 28.6% sus exportaciones a Europa y las empresas buscan ganar terreno",
+      "resumen": "Europa compra cada vez más productos mexicanos, pero su peso como destino de las exportaciones nacionales sigue lejos de los rangos alcanzados en 2012.",
+      "link": "https://expansion.mx/economia/2026/12/10/exportaciones-mexicanas-europa-empresas-crecimiento",
+      "fecha": "10 Dec 2026, 14:03 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Empresas esperan excepciones y detalles del SAT para tope a deducciones antes de que termine 2026",
+      "resumen": "Para la última semana del año, se espera la publicación de las reglas con las que aplicarán los cambios para 2027 en materia de ISR y hay esperanza de que se adhieran más sectores a los que no aplicar…",
+      "link": "https://expansion.mx/economia/2026/12/10/tope-deducciones-isr-2027-reglas-miscelaneas",
+      "fecha": "10 Dec 2026, 13:19 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -19,60 +73,6 @@
       "resumen": "La agencia prevé que la deuda neta suba de 48% a cerca de 55% del PIB hacia 2029. En sus proyecciones, el gobierno cubre los vencimientos de Pemex hasta ese año.",
       "link": "https://expansion.mx/economia/2026/12/09/sp-calificacion-mexico-perspectiva-negativa-deuda",
       "fecha": "09 Dec 2026, 19:07 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Si aumenta el salario mínimo, ¿suben todos los sueldos en 2027 en México?",
-      "resumen": "El aumento al salario mínimo para 2027 será de 10.5%, pero no todos los trabajadores verán reflejado este ajuste en su nómina. ¿Quiénes recibirán el incremento y por qué tu sueldo podría quedarse igua…",
-      "link": "https://expansion.mx/economia/2026/12/09/si-sube-salario-minimo-suena-todos-sueldos",
-      "fecha": "09 Dec 2026, 17:05 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Empresarios de EU alertan que el fallo sobre IVA de la SCJN puede apretar la caja de las maquilas",
-      "resumen": "La American Society of Mexico pide a Hacienda y al SAT revisar el tratamiento del IVA en los retornos virtuales y dar certeza sobre las operaciones ya realizadas.",
-      "link": "https://expansion.mx/economia/2026/12/09/fallo-iva-maquiladoras-liquidez-amsoc",
-      "fecha": "09 Dec 2026, 13:58 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "La Fed se resiste a presiones de Trump y eleva la tasa de interés a 4.25%",
-      "resumen": "Kevin Warsh, presidente del banco central de Estados Unidos se enfoca en llevar la inflación a la meta de 2%, un nivel que no se ha logrado ante los incrementos de los energéticos.",
-      "link": "https://expansion.mx/economia/2026/12/09/fed-sube-tasa-interes-diciembre-2026-inflacion",
-      "fecha": "09 Dec 2026, 13:07 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "El jitomate sube 41% y empuja la inflación a 3.88% en noviembre",
-      "resumen": "El kilo llega a 80 pesos en algunas tiendas de autoservicio. El jitomate aportó un tercio de la inflación mensual, que quedó ligeramente por debajo de lo previsto.",
-      "link": "https://expansion.mx/economia/2026/12/09/jitomate-sube-41-y-empuja-inflacion-3-88-enoviembre",
-      "fecha": "09 Dec 2026, 06:33 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "La creación de empleo formal sube 22% y Banamex prevé mayor expansión en 2027",
-      "resumen": "México sumó 729,841 puestos afiliados al IMSS en once meses. Noviembre explicó 84% de la ventaja frente al mismo periodo del año previo.",
-      "link": "https://expansion.mx/economia/2026/12/08/creacion-empleo-formal-imss-22-banamex-preve-expansion-2027",
-      "fecha": "08 Dec 2026, 19:38 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Empresas pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
-      "resumen": "Las empresas que se ampararon tendrán que ir preparando la cartera para pagar créditos al fisco, una vez que cada tribunal resuelva cada caso. Los deudores gozarán del programa que condona multas y re…",
-      "link": "https://expansion.mx/economia/2026/12/08/empresas-immex-oea-resolucion-corte-iva-samsung-credito",
-      "fecha": "08 Dec 2026, 17:26 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,73 +150,73 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cruzarán información Aduanas y Pemex para combatir huachicol",
-      "resumen": "Pemex y la ANAM firmaron un convenio para intercambiar información y verificar volúmenes de hidrocarburos contra el huachicol fiscal.",
-      "link": "https://www.reforma.com/cruzaran-informacion-aduanas-y-pemex-para-combatir-huachicol/ar3331323",
-      "fecha": "10 Dec 2026, 22:31 hrs"
+      "titulo": "Estima CCE baja probabilidad de acuerdo arancelario",
+      "resumen": "En vísperas de la próxima reunión del G20 en Florida, las posibilidades de alcanzar un acuerdo arancelario con EU son bajas, estimó el CCE.",
+      "link": "https://www.reforma.com/estima-cce-baja-probabilidad-de-acuerdo-arancelario/ar3331685",
+      "fecha": "11 Dec 2026, 14:26 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Busca AMIS seguir colaborando en nueva regulación",
-      "resumen": "Tras aprobación de reforma a seguros de gastos médicos, la AMIS señaló estar lista para colaborar con el Gobierno federal.",
-      "link": "https://www.reforma.com/busca-amis-seguir-colaborando-en-nueva-regulacion/ar3331226",
-      "fecha": "10 Dec 2026, 20:08 hrs"
+      "titulo": "Cierra dólar a la baja, en $19.84",
+      "resumen": "El tipo de cambio cerró en $19.8470 por dólar, con un avance del 0.79% para la moneda mexicana frente al jueves, cuando perdió más de un 1%.",
+      "link": "https://www.reforma.com/cierra-dolar-a-la-baja-en-19-84/ar3331743",
+      "fecha": "11 Dec 2026, 15:27 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reeligen a Juan José Sierra como líder de Coparmex",
-      "resumen": "Coparmex anunció que Juan José Sierra Álvarez fue reelegido por unanimidad como su presidente.",
-      "link": "https://www.reforma.com/reeligen-a-juan-jose-sierra-como-lider-de-coparmex/ar3331181",
-      "fecha": "10 Dec 2026, 19:13 hrs"
+      "titulo": "Repunta 1.3% en octubre la actividad industrial",
+      "resumen": "Después de la contracción mensual de 1.1% en septiembre, la actividad industrial de México aumentó 1.3% en octubre.",
+      "link": "https://www.reforma.com/repunta-1-3-en-octubre-la-actividad-industrial/ar3331569",
+      "fecha": "11 Dec 2026, 12:29 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Crece 33% financiamiento bursátil de largo plazo",
-      "resumen": "Financiamiento de largo plazo a través de la BMV cerrará 2026 con un crecimiento de 33% anual pese a la contracción del monto de recursos.",
-      "link": "https://www.reforma.com/crece-33-financiamiento-bursatil-de-largo-plazo/ar3331164",
-      "fecha": "10 Dec 2026, 18:48 hrs"
+      "titulo": "Avanza el sector servicios, pero pierde empleos",
+      "resumen": "Los servicios han aumentado sus inversiones e ingresos, pero han reducido su personal y enfrentan retos como la inseguridad, reportó Inegi.",
+      "link": "https://www.reforma.com/avanza-el-sector-servicios-pero-pierde-empleos/ar3331587",
+      "fecha": "11 Dec 2026, 12:54 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevé Sectur 5.3 millones de turistas por temporada navideña",
-      "resumen": "Sectur prevé la llegada de 5.35 millones de turistas durante la temporada navideña; cifra 3.5% mayor respecto a mismo periodo de 2025.",
-      "link": "https://www.reforma.com/preve-sectur-5-3-millones-de-turistas-por-temporada-navidena/ar3331137",
-      "fecha": "10 Dec 2026, 18:08 hrs"
+      "titulo": "Cae crudo a su nivel  más bajo desde agosto",
+      "resumen": "Los futuros del WTI)perdieron un 5.8%, cerrando cerca de los 77 dólares por barril, mientras que el Brent cedió 6% hasta los 84.77 dólares.",
+      "link": "https://www.reforma.com/cae-crudo-a-su-nivel-mas-bajo-desde-agosto/ar3331731",
+      "fecha": "11 Dec 2026, 15:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Piden empresarios a CSP condiciones para seguir invirtiendo",
-      "resumen": "El Consejo Mexicano de Negocios planteó en una reunión con CSP la necesidad de generar mejores condiciones para impulsar las inversiones.",
-      "link": "https://www.reforma.com/piden-empresarios-a-csp-condiciones-para-seguir-invirtiendo/ar3331065",
-      "fecha": "10 Dec 2026, 16:50 hrs"
+      "titulo": "Prevé Bill Gates ciberataques cada semana el próximo año",
+      "resumen": "Bill Gates prevé ciberataques semanales el próximo año, a medida que los hackers recurran a modelos de IA cada vez más sofisticados.",
+      "link": "https://www.reforma.com/preve-bill-gates-ciberataques-cada-semana-el-proximo-ano/ar3331433",
+      "fecha": "11 Dec 2026, 07:25 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Presume IMPI \"acelerador\" en patentes",
-      "resumen": "Obtener una patente en México tarda en promedio 3.5 años, menos que los 4 del mundo; el IMPI buscará bajarlo a 2 años.",
-      "link": "https://www.reforma.com/presume-impi-acelerador-en-patentes/ar3331006",
-      "fecha": "10 Dec 2026, 17:27 hrs"
+      "titulo": "Designa TelevisaUnivision nuevo director ejecutivo",
+      "resumen": "TelevisaUnivision nombró a su director financiero, Juan Pablo Newman, como su nuevo director ejecutivo, en sustitución de Daniel Alegre.",
+      "link": "https://www.reforma.com/designa-televisaunivision-nuevo-director-ejecutivo/ar3331458",
+      "fecha": "11 Dec 2026, 08:32 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Eleva inseguridad las primas de seguros",
-      "resumen": "La inseguridad elevó costos de transporte y primas de seguros en algunas zonas de minería no petrolera, reportó Banxico.",
-      "link": "https://www.reforma.com/eleva-inseguridad-las-primas-de-seguros/ar3330999",
-      "fecha": "10 Dec 2026, 15:54 hrs"
+      "titulo": "'Mexicanizan' en EU contenido de autos",
+      "resumen": "Un automóvil hecho en Estados Unidos tiene cada vez más componentes mexicanos.",
+      "link": "https://www.reforma.com/mexicanizan-en-eu-contenido-de-autos/ar3331342",
+      "fecha": "11 Dec 2026, 07:03 hrs"
     }
   ]
 }
