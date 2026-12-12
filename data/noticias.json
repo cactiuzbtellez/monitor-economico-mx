@@ -1,7 +1,52 @@
 {
-  "actualizado": "11/12/2026 19:16 hrs",
+  "actualizado": "12/12/2026 10:33 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Regresa el subsidio para la gasolina Magna, pero sólo será de 0.08 pesos por litro",
+      "resumen": "Para la semana del 12 al 18 de diciembre, la gasolina regular pagará una cuota IEPS de 6.62 pesos, por un estímulo fiscal de apenas 1.16%.",
+      "link": "https://expansion.mx/economia/2026/12/11/impuestos-gasolina-diesel-diciembre-12-18-shcp",
+      "fecha": "11 Dec 2026, 18:03 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El IEPS de 2027 amplía la brecha fiscal entre fumadores de cigarros y habanos",
+      "resumen": "En enero de 2027, el IEPS subirá 1.36 pesos por cajetilla de 20 cigarros, pero mantendrá sin cambio la de puros. El impacto para los consumidores dependerá de cuánto se traslade al consumidor.",
+      "link": "https://expansion.mx/economia/2026/12/11/ieps-de-2027-amplia-brecha-fiscal-fumadores-cigarros-habanos",
+      "fecha": "11 Dec 2026, 17:51 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "“Siempre he pagado en efectivo”: la resistencia a las gasolineras sin billetes y monedas",
+      "resumen": "Mientras el gobierno prepara el terreno para eliminar el efectivo en estaciones de servicio y casetas, conductores en la CDMX muestran reticencia al pago con tarjeta o aplicaciones.",
+      "link": "https://expansion.mx/economia/2026/12/11/siempre-he-pagado-efectivo-gasolineras-sin-billetes-y-monedas",
+      "fecha": "11 Dec 2026, 13:42 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "José Medina Mora es reelegido al frente del CCE por unanimidad",
+      "resumen": "La Asamblea de Asociados deberá ratificar en marzo la decisión de la Comisión Ejecutiva, que respaldó a Medina Mora para un segundo año al frente del organismo empresarial.",
+      "link": "https://expansion.mx/economia/2026/12/11/jose-medina-mora-es-reelegido-al-frente-del-cce-por-unanimidad",
+      "fecha": "11 Dec 2026, 11:48 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "China sextuplica su inversión en sistemas de cómputo en México",
+      "resumen": "El capital chino llegó a 384.5 millones de dólares a septiembre de 2026 en un negocio que abarca desde software a la medida hasta la integración de redes y equipos.",
+      "link": "https://expansion.mx/economia/2026/12/11/ied-china-diseno-sistemas-computo-mexico",
+      "fecha": "11 Dec 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -31,48 +76,48 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "El precio del jitomate sigue “por las nubes”; se vende hasta en 2,000 pesos la caja",
-      "resumen": "En la Central de Abastos de la CDMX, el fruto se elevó en más de 600% ante una oferta limitada por las heladas en el campo y las restricciones comerciales de EU a inicios de año.",
-      "link": "https://expansion.mx/economia/2026/12/10/precio-del-jitomate-por-las-nubes-se-vende-hasta-2000-pesos",
-      "fecha": "10 Dec 2026, 15:02 hrs"
+      "titulo": "Industria del plástico logra reducción a la cuota del PVC pero la industria aún enfrenta costos elevados",
+      "resumen": "Aunque Economía redujo 50% la cuota al PVC importado de Estados Unidos, el sector considera que los 300 dólares por tonelada que aún se aplican mantienen presionados sus costos.",
+      "link": "https://expansion.mx/empresas/2026/12/11/industria-del-plastico-logra-reduccion-a-la-cuota-del-pvc-pero-la-industria-aun-enfrenta-costos-elevados",
+      "fecha": "11 Dec 2026, 17:58 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México dispara 28.6% sus exportaciones a Europa y las empresas buscan ganar terreno",
-      "resumen": "Europa compra cada vez más productos mexicanos, pero su peso como destino de las exportaciones nacionales sigue lejos de los rangos alcanzados en 2012.",
-      "link": "https://expansion.mx/economia/2026/12/10/exportaciones-mexicanas-europa-empresas-crecimiento",
-      "fecha": "10 Dec 2026, 14:03 hrs"
+      "titulo": "Cuatro Soles enfrenta a los vinos importados con precios bajos y nuevos sabores",
+      "resumen": "La marca de Valle Redondo incorpora nuevos vinos afrutados y presentaciones listas para beber, mientras extiende su presencia a Estados Unidos y Japón.",
+      "link": "https://expansion.mx/empresas/2026/12/11/cuatro-soles-vinos-mexicanos-competencia-importados",
+      "fecha": "11 Dec 2026, 17:57 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Empresas esperan excepciones y detalles del SAT para tope a deducciones antes de que termine 2026",
-      "resumen": "Para la última semana del año, se espera la publicación de las reglas con las que aplicarán los cambios para 2027 en materia de ISR y hay esperanza de que se adhieran más sectores a los que no aplicar…",
-      "link": "https://expansion.mx/economia/2026/12/10/tope-deducciones-isr-2027-reglas-miscelaneas",
-      "fecha": "10 Dec 2026, 13:19 hrs"
+      "titulo": "Holcim México reconoció la trayectoria en la premiación de Obra del Año 2026",
+      "resumen": "En esta edición, la firma ganadora fue Legorreta, que a lo largo de su historia ha diseñado diversos proyectos icónicos de México.",
+      "link": "https://expansion.mx/empresas/holcim-mexico-reconocio-la-trayectoria-en-obra-del-ano",
+      "fecha": "11 Dec 2026, 13:21 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "“Siempre he pagado en efectivo”: la resistencia a las gasolineras sin billetes y monedas",
-      "resumen": "Mientras el gobierno prepara el terreno para eliminar el efectivo en estaciones de servicio y casetas, conductores en la CDMX muestran reticencia al pago con tarjeta o aplicaciones.",
-      "link": "https://expansion.mx/economia/2026/12/10/siempre-uso-efectivo-automoviles-pagos-digitales-gasolineras",
-      "fecha": "10 Dec 2026, 05:50 hrs"
+      "titulo": "Del mole con galletas a las nuevas bebidas: PepsiCo amplía las ocasiones de consumo",
+      "resumen": "PepsiCo incorpora Sabritas, Doritos y Mafer a otras recetas y trabaja en nuevos sabores, bebidas y ajustes a sus productos para llegar a más momentos del día.",
+      "link": "https://expansion.mx/empresas/2026/12/11/pepsico-nuevas-ocasiones-consumo-mexico",
+      "fecha": "11 Dec 2026, 09:34 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La calificadora S&P alerta sobre el nivel de deuda de México, pero mantiene la nota crediticia",
-      "resumen": "La agencia prevé que la deuda neta suba de 48% a cerca de 55% del PIB hacia 2029. En sus proyecciones, el gobierno cubre los vencimientos de Pemex hasta ese año.",
-      "link": "https://expansion.mx/economia/2026/12/09/sp-calificacion-mexico-perspectiva-negativa-deuda",
-      "fecha": "09 Dec 2026, 19:07 hrs"
+      "titulo": "Gasolineras evalúan migrar al autoservicio ante presiones de costos laborales",
+      "resumen": "El aumento de 10.5% al salario mínimo y la reducción de la jornada laboral elevarán los costos de las estaciones de servicio, por lo que exploran el autoservicio para optimizar sus recursos.",
+      "link": "https://expansion.mx/empresas/2026/12/11/gasolineras-evaluan-migrar-autoservicio-presiones-laborales",
+      "fecha": "11 Dec 2026, 05:50 hrs"
     },
     {
       "fuente": "Expansión",
@@ -102,65 +147,65 @@
       "fecha": "10 Dec 2026, 16:35 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Flō Networks eleva su oferta por Axtel con miras en la IA y complica la propuesta de Tomás Milmo",
-      "resumen": "La compañía presentó dos ofertas públicas de adquisición por 11,100 mdp que superan los montos propuestos por el vehículo de inversión de Milmo y buscan quedarse con la totalidad de los títulos de amb…",
-      "link": "https://expansion.mx/empresas/2026/12/10/flo-networks-eleva-oferta-axtel-complica-tomas-milmo",
-      "fecha": "10 Dec 2026, 12:20 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La empresa de Azcárraga detrás del América y el Estadio Banorte devolverá 600 mdp y acepta renuncias de altos directivos",
-      "resumen": "Ollamani, que nació de una escisión de Grupo Televisa, también modificó la integración de su Consejo de Administración y de su Comité de Auditoría.",
-      "link": "https://expansion.mx/empresas/2026/12/10/azcarraga-ollamani-devolvera-600-mdp-y-cambia-directivos",
-      "fecha": "10 Dec 2026, 10:52 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Nestlé enfrenta una extorsión millonaria: hackers dicen tener 360,000 archivos y amenazan con exhibirlos",
-      "resumen": "Los delincuentes exigieron 80 millones de dólares en criptomonedas, mientras el gigante suizo afirma no tener afectaciones en sus operaciones comerciales.",
-      "link": "https://expansion.mx/empresas/2026/12/10/nestle-extorsion-millonaria-hackers-exigen-80-millones",
-      "fecha": "10 Dec 2026, 09:45 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Netflix, Disney y HBO Max buscan convertirse en las nuevas cableras con paquetes de entretenimiento",
-      "resumen": "Las plataformas de streaming apuestan por ampliar sus servicios y ofrecer suscripciones integrales para incrementar el gasto de los usuarios y reducir las cancelaciones.",
-      "link": "https://expansion.mx/empresas/2026/12/10/streaming-convertirse-cableras-paquetes-entretenimiento",
-      "fecha": "10 Dec 2026, 05:50 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Aerolíneas salen de Tulum, pero Mexicana apuesta con 24 vuelos extra en vacaciones decembrinas",
-      "resumen": "Mientras Aeroméxico y Volaris suspenden rutas al aeropuerto de Tulum que perdió más de 33% de pasajeros, Mexicana programó 24 vuelos adicionales.",
-      "link": "https://expansion.mx/empresas/2026/12/09/mexicana-apuesta-tulum-vuelos-extra-pierde-conectividad",
-      "fecha": "09 Dec 2026, 18:01 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Alega Afirme ser 'chivo expiatorio' del caso Next Energy",
+      "resumen": "Dos delegados fiduciarios de Banca Afirme, sin facultad de ejecución en la planta fotovoltaica, llevan nueve meses presos.",
+      "link": "https://www.reforma.com/alega-afirme-ser-chivo-expiatorio-del-caso-next-energy/ar3331983",
+      "fecha": "12 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Estima CCE baja probabilidad de acuerdo arancelario",
-      "resumen": "En vísperas de la próxima reunión del G20 en Florida, las posibilidades de alcanzar un acuerdo arancelario con EU son bajas, estimó el CCE.",
-      "link": "https://www.reforma.com/estima-cce-baja-probabilidad-de-acuerdo-arancelario/ar3331685",
-      "fecha": "11 Dec 2026, 14:26 hrs"
+      "titulo": "Impone Brasil impuesto a las 'big techs'",
+      "resumen": "El Congreso de Brasil aprobó un impuesto de 5 por ciento a las grandes multinacionales de tecnología propuesto por el Gobierno de Lula.",
+      "link": "https://www.reforma.com/impone-brasil-impuesto-a-las-big-techs/ar3331970",
+      "fecha": "12 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Alcanzaría Dls. 1.9 billones deuda para financiar auge de IA",
+      "resumen": "La emisión de deuda ligada a la IA subirá cerca de 15% en 2027, a 550 mil mdd, y sumará 1.9 billones de dólares en tres años, prevé KBRA.",
+      "link": "https://www.reforma.com/alcanzaria-dls-1-9-billones-deuda-para-financiar-auge-de-ia/ar3331978",
+      "fecha": "12 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Impondrá EU controles a exportación de tecnología cuántica",
+      "resumen": "Departamento de Comercio de EU propuso nuevas restricciones a exportaciones sobre programas y relacionados con la informática cuántica.",
+      "link": "https://www.reforma.com/impondra-eu-controles-a-exportacion-de-tecnologia-cuantica/ar3331973",
+      "fecha": "12 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Sufren empresas ola de ciberataques",
+      "resumen": "Ciberataques golpean a Nestlé, Woolworths, Munich Re, LG Energy y Binance en la era de la IA, con millones de datos de clientes expuestos.",
+      "link": "https://www.reforma.com/sufren-empresas-ola-de-ciberataques/ar3331968",
+      "fecha": "12 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cierra peso $19.83 y logra su máximo nivel del año",
+      "resumen": "El peso cerró el viernes con una depreciación semanal de 0.32%, concluyendo con una cotización de $19.83 frente al dólar.",
+      "link": "https://www.reforma.com/cierra-peso-19-83-y-logra-su-maximo-nivel-del-ano/ar3331895",
+      "fecha": "11 Dec 2026, 19:41 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
       "titulo": "Cierra dólar a la baja, en $19.84",
-      "resumen": "El tipo de cambio cerró en $19.8470 por dólar, con un avance del 0.79% para la moneda mexicana frente al jueves, cuando perdió más de un 1%.",
+      "resumen": "El tipo de cambio cerró en $19.84 por dólar, con un avance del 0.79% para la moneda mexicana frente al jueves.",
       "link": "https://www.reforma.com/cierra-dolar-a-la-baja-en-19-84/ar3331743",
       "fecha": "11 Dec 2026, 15:27 hrs"
     },
@@ -168,55 +213,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Repunta 1.3% en octubre la actividad industrial",
-      "resumen": "Después de la contracción mensual de 1.1% en septiembre, la actividad industrial de México aumentó 1.3% en octubre.",
-      "link": "https://www.reforma.com/repunta-1-3-en-octubre-la-actividad-industrial/ar3331569",
-      "fecha": "11 Dec 2026, 12:29 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Avanza el sector servicios, pero pierde empleos",
-      "resumen": "Los servicios han aumentado sus inversiones e ingresos, pero han reducido su personal y enfrentan retos como la inseguridad, reportó Inegi.",
-      "link": "https://www.reforma.com/avanza-el-sector-servicios-pero-pierde-empleos/ar3331587",
-      "fecha": "11 Dec 2026, 12:54 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cae crudo a su nivel  más bajo desde agosto",
+      "titulo": "Cierran precios del crudo en su nivel más bajo desde agosto",
       "resumen": "Los futuros del WTI)perdieron un 5.8%, cerrando cerca de los 77 dólares por barril, mientras que el Brent cedió 6% hasta los 84.77 dólares.",
-      "link": "https://www.reforma.com/cae-crudo-a-su-nivel-mas-bajo-desde-agosto/ar3331731",
+      "link": "https://www.reforma.com/cierran-precios-del-crudo-en-su-nivel-mas-bajo-desde-agosto/ar3331731",
       "fecha": "11 Dec 2026, 15:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Prevé Bill Gates ciberataques cada semana el próximo año",
-      "resumen": "Bill Gates prevé ciberataques semanales el próximo año, a medida que los hackers recurran a modelos de IA cada vez más sofisticados.",
-      "link": "https://www.reforma.com/preve-bill-gates-ciberataques-cada-semana-el-proximo-ano/ar3331433",
-      "fecha": "11 Dec 2026, 07:25 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Designa TelevisaUnivision nuevo director ejecutivo",
-      "resumen": "TelevisaUnivision nombró a su director financiero, Juan Pablo Newman, como su nuevo director ejecutivo, en sustitución de Daniel Alegre.",
-      "link": "https://www.reforma.com/designa-televisaunivision-nuevo-director-ejecutivo/ar3331458",
-      "fecha": "11 Dec 2026, 08:32 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "'Mexicanizan' en EU contenido de autos",
-      "resumen": "Un automóvil hecho en Estados Unidos tiene cada vez más componentes mexicanos.",
-      "link": "https://www.reforma.com/mexicanizan-en-eu-contenido-de-autos/ar3331342",
-      "fecha": "11 Dec 2026, 07:03 hrs"
     }
   ]
 }
