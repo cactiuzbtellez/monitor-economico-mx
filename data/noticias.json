@@ -1,5 +1,5 @@
 {
-  "actualizado": "13/12/2026 00:45 hrs",
+  "actualizado": "13/12/2026 16:37 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,15 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "Starlink de Elon Musk llega a los autobuses de ADO para mantener la conexión en carretera",
+      "resumen": "ADO ya ofrece internet satelital en algunas de sus unidades de mayor categoría y también prepara el terreno para participar en el negocio de las telecomunicaciones.",
+      "link": "https://expansion.mx/empresas/2026/12/13/starlink-elon-musk-autobuses-ado-conexion-carretera",
+      "fecha": "13 Dec 2026, 14:18 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "Jeff Bezoss se adueña de la final Chivas-Cruz Azul y pone a prueba el negocio del futbol en la era del streaming",
       "resumen": "La exclusividad de Prime Video deja fuera a la televisión abierta de uno de los encuentros de mayor interés para los aficionados y reabre el debate sobre el acceso público a los eventos deportivos en …",
       "link": "https://expansion.mx/empresas/2026/12/12/jeff-bezos-final-chivas-cruz-azul-prueba-acceso-futbol",
@@ -136,15 +145,6 @@
       "resumen": "El aumento de 10.5% al salario mínimo y la reducción de la jornada laboral elevarán los costos de las estaciones de servicio, por lo que exploran el autoservicio para optimizar sus recursos.",
       "link": "https://expansion.mx/empresas/2026/12/11/gasolineras-evaluan-migrar-autoservicio-presiones-laborales",
       "fecha": "11 Dec 2026, 05:50 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "TelevisaUnivision nombra a Juan Pablo Newman como nuevo CEO para impulsar el crecimiento de ViX",
-      "resumen": "Newman llega a la dirección ejecutiva tras los dos años de gestión de Daniel Alegre. El cambio se da en un momento en que la empresa busca fortalecer su posición en los mercados de México y Estados Un…",
-      "link": "https://expansion.mx/empresas/2026/12/10/televisaunivision-juan-pablo-newman-nuevo-ceo",
-      "fecha": "10 Dec 2026, 20:25 hrs"
     },
     {
       "fuente": "Reforma",
