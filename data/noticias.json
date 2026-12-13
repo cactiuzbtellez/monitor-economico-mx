@@ -1,7 +1,34 @@
 {
-  "actualizado": "12/12/2026 10:33 hrs",
+  "actualizado": "13/12/2026 00:45 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México rechaza los señalamientos de EU por sobrecapacidad industrial y confía en un acuerdo",
+      "resumen": "La Secretaría de Economía rechazó las conclusiones de la investigación de EU sobre sobrecapacidad manufacturera y defendió los salarios, la política industrial y la integración productiva.",
+      "link": "https://expansion.mx/economia/2026/12/12/mexico-rechaza-senalamientos-de-eu-sobre-sobrecapacidad",
+      "fecha": "12 Dec 2026, 13:30 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "EU resuelve contra México por sobrecapacidad industrial en plena negociación arancelaria",
+      "resumen": "Los salarios mexicanos, los incentivos a las maquiladoras y las importaciones de China están entre los argumentos de Estados Unidos para señalar una sobrecapacidad industrial en México.",
+      "link": "https://expansion.mx/economia/2026/12/12/eu-resuelve-contra-mexico-por-sobrecapacidad-industrial",
+      "fecha": "12 Dec 2026, 11:18 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Vence plazo para que bancos faciliten el uso de CoDi en sus apps",
+      "resumen": "Como parte de los esfuerzos conjuntos para impulsar la ley de Economía Digital, a partir del 14 de diciembre se busca simplificar la forma en que la población realiza transferencias desde las aplicaci…",
+      "link": "https://expansion.mx/economia/2026/12/12/vence-plazo-para-que-bancos-faciliten-el-uso-de-codi-en-sus-apps",
+      "fecha": "12 Dec 2026, 05:50 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -49,30 +76,21 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Hay preocupación por elevados costos de seguros de gastos médicos, dice AMIS; participará en mesas con gobierno federal",
-      "resumen": "Después de la aprobación en el Congreso de la reforma en gastos médicos, el organismo dijo estar dispuesto a construir una agenda que favorezca la sostenibilidad del seguro",
-      "link": "https://expansion.mx/economia/2026/12/10/hay-preocupacion-por-elevados-costos-de-seguros-de-gastos-medicos-dice-amis-participara-en-mesas-con-gobierno-federal",
-      "fecha": "10 Dec 2026, 18:27 hrs"
+      "titulo": "Jeff Bezoss se adueña de la final Chivas-Cruz Azul y pone a prueba el negocio del futbol en la era del streaming",
+      "resumen": "La exclusividad de Prime Video deja fuera a la televisión abierta de uno de los encuentros de mayor interés para los aficionados y reabre el debate sobre el acceso público a los eventos deportivos en …",
+      "link": "https://expansion.mx/empresas/2026/12/12/jeff-bezos-final-chivas-cruz-azul-prueba-acceso-futbol",
+      "fecha": "12 Dec 2026, 12:00 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Mal clima y mayor demanda de EU elevaron los precios del jitomate, explica Banxico",
-      "resumen": "Según el banco central, en meses anteriores hubo lluvias intensas que afectaron algunas zonas productoras, lo que contribuyó a un menor rendimiento de la siembra.",
-      "link": "https://expansion.mx/economia/2026/12/10/banxico-jitomate-precio-mal-clima-demanda-eu",
-      "fecha": "10 Dec 2026, 16:41 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Seguros de gastos médicos seguirán caros a pesar de la reforma, dicen agentes del sector",
-      "resumen": "Para la AMASFAC, los cambios legislativos aún necesitan un debate técnico donde se involucre a toda la industria. La reforma se queda corta ante gravedad de la problemática en atención privada e infla…",
-      "link": "https://expansion.mx/economia/2026/12/10/seguros-de-gastos-medicos-seguiran-caros-a-pesar-de-la-reforma-dice-la-amasfac",
-      "fecha": "10 Dec 2026, 15:37 hrs"
+      "titulo": "Televisa abrió el futbol mexicano de paga con Sky y 28 años después Amazon se queda con la final de Chivas vs. Cruz Azul",
+      "resumen": "Los clubes encontraron nuevas formas de monetizar sus derechos, pero los aficionados ahora necesitan contratar distintas plataformas para seguir a sus equipos.",
+      "link": "https://expansion.mx/empresas/2026/12/11/televisa-sky-y-la-final-chivas-cruz-azul-por-amazon",
+      "fecha": "11 Dec 2026, 19:24 hrs"
     },
     {
       "fuente": "Expansión",
@@ -127,24 +145,6 @@
       "resumen": "Newman llega a la dirección ejecutiva tras los dos años de gestión de Daniel Alegre. El cambio se da en un momento en que la empresa busca fortalecer su posición en los mercados de México y Estados Un…",
       "link": "https://expansion.mx/empresas/2026/12/10/televisaunivision-juan-pablo-newman-nuevo-ceo",
       "fecha": "10 Dec 2026, 20:25 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Cruz Azul vs. Chivas, ¿quién gana en los negocios? Así se comparan la cementera y el imperio Omnilife de los Vergara",
-      "resumen": "Detrás de la final hay dos modelos empresariales muy diferentes: una cooperativa con miles de trabajadores y un grupo de productos de nutrición y cuidado personal.",
-      "link": "https://expansion.mx/empresas/2026/12/10/cruz-azul-vs-chivas-fial-negocios-omnilife-y-cementera",
-      "fecha": "10 Dec 2026, 17:25 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "¿Bon o Bon es mexicano? Bimbo está detrás de sus chocolates, pero su historia comienza en el extranjero",
-      "resumen": "La marca pertenece Grupo Arcor, pero su expansión tomó fuerza tras un convenio con Grupo Bimbo, que incluyó distribución exclusiva y la construcción de una planta de confitería en Toluca.",
-      "link": "https://expansion.mx/empresas/2026/12/10/bon-o-bon-mexicano-chocolates-alianza-bimbo-argentina",
-      "fecha": "10 Dec 2026, 16:35 hrs"
     },
     {
       "fuente": "Reforma",
