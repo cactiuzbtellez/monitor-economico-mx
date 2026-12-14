@@ -1,5 +1,5 @@
 {
-  "actualizado": "13/12/2026 16:37 hrs",
+  "actualizado": "14/12/2026 04:29 hrs",
   "total": 24,
   "noticias": [
     {
@@ -150,18 +150,36 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Alega Afirme ser 'chivo expiatorio' del caso Next Energy",
-      "resumen": "Dos delegados fiduciarios de Banca Afirme, sin facultad de ejecución en la planta fotovoltaica, llevan nueve meses presos.",
-      "link": "https://www.reforma.com/alega-afirme-ser-chivo-expiatorio-del-caso-next-energy/ar3331983",
-      "fecha": "12 Dec 2026, 05:01 hrs"
+      "titulo": "Alerta a industrias señalamiento y amague de EU",
+      "resumen": "Dicen organismos empresariales que decisión de EU de revisar aranceles a México puede afectar competitividad e integración de Norteamérica.",
+      "link": "https://www.reforma.com/alerta-a-industrias-senalamiento-y-amague-de-eu/ar3332637",
+      "fecha": "13 Dec 2026, 18:13 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Impone Brasil impuesto a las 'big techs'",
-      "resumen": "El Congreso de Brasil aprobó un impuesto de 5 por ciento a las grandes multinacionales de tecnología propuesto por el Gobierno de Lula.",
-      "link": "https://www.reforma.com/impone-brasil-impuesto-a-las-big-techs/ar3331970",
+      "titulo": "Dale un regalo a tu casa esta Navidad",
+      "resumen": "Toma en cuenta a tu vivienda en tu lista de regalos navideños. En línea encuentras artículos que harán tu vida más cómoda y eficiente.",
+      "link": "https://www.reforma.com/dale-un-regalo-a-tu-casa-esta-navidad/ar3330935",
+      "fecha": "13 Dec 2026, 05:01 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Se defiende México ante acusación de EU por sobreproducción",
+      "resumen": "México rechazó las acusaciones de EU de que políticas nacionales fomentan un exceso estructural de capacidad y producción en manufactura.",
+      "link": "https://www.reforma.com/se-defiende-mexico-ante-acusacion-de-eu-por-sobreproduccion/ar3332182",
+      "fecha": "12 Dec 2026, 14:53 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Alega Afirme ser 'chivo expiatorio' del caso Next Energy",
+      "resumen": "Dos delegados fiduciarios de Banca Afirme, sin facultad de ejecución en la planta fotovoltaica, llevan nueve meses presos.",
+      "link": "https://www.reforma.com/alega-afirme-ser-chivo-expiatorio-del-caso-next-energy/ar3331983",
       "fecha": "12 Dec 2026, 05:01 hrs"
     },
     {
@@ -186,37 +204,19 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sufren empresas ola de ciberataques",
-      "resumen": "Ciberataques golpean a Nestlé, Woolworths, Munich Re, LG Energy y Binance en la era de la IA, con millones de datos de clientes expuestos.",
-      "link": "https://www.reforma.com/sufren-empresas-ola-de-ciberataques/ar3331968",
+      "titulo": "Impone Brasil impuesto a las 'big techs'",
+      "resumen": "El Congreso de Brasil aprobó un impuesto de 5 por ciento a las grandes multinacionales de tecnología propuesto por el Gobierno de Lula.",
+      "link": "https://www.reforma.com/impone-brasil-impuesto-a-las-big-techs/ar3331970",
       "fecha": "12 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra peso $19.83 y logra su máximo nivel del año",
-      "resumen": "El peso cerró el viernes con una depreciación semanal de 0.32%, concluyendo con una cotización de $19.83 frente al dólar.",
-      "link": "https://www.reforma.com/cierra-peso-19-83-y-logra-su-maximo-nivel-del-ano/ar3331895",
-      "fecha": "11 Dec 2026, 19:41 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cierra dólar a la baja, en $19.84",
-      "resumen": "El tipo de cambio cerró en $19.84 por dólar, con un avance del 0.79% para la moneda mexicana frente al jueves.",
-      "link": "https://www.reforma.com/cierra-dolar-a-la-baja-en-19-84/ar3331743",
-      "fecha": "11 Dec 2026, 15:27 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cierran precios del crudo en su nivel más bajo desde agosto",
-      "resumen": "Los futuros del WTI)perdieron un 5.8%, cerrando cerca de los 77 dólares por barril, mientras que el Brent cedió 6% hasta los 84.77 dólares.",
-      "link": "https://www.reforma.com/cierran-precios-del-crudo-en-su-nivel-mas-bajo-desde-agosto/ar3331731",
-      "fecha": "11 Dec 2026, 15:03 hrs"
+      "titulo": "Sufren empresas ola de ciberataques",
+      "resumen": "Ciberataques golpean a Nestlé, Woolworths, Munich Re, LG Energy y Binance en la era de la IA, con millones de datos de clientes expuestos.",
+      "link": "https://www.reforma.com/sufren-empresas-ola-de-ciberataques/ar3331968",
+      "fecha": "12 Dec 2026, 05:01 hrs"
     }
   ]
 }
