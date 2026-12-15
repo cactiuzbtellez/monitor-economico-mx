@@ -1,7 +1,16 @@
 {
-  "actualizado": "14/12/2026 04:29 hrs",
+  "actualizado": "15/12/2026 02:18 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El Plan México de Sheinbaum incomoda al gobierno de Trump y da argumentos para más aranceles",
+      "resumen": "Estados Unidos cuestiona los estímulos fiscales y las metas de producción de México mientras ambos países negocian una reducción de aranceles.",
+      "link": "https://expansion.mx/economia/2026/12/14/plan-mexico-sheinbaum-trump-nuevos-aranceles",
+      "fecha": "14 Dec 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,18 +76,18 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "China sextuplica su inversión en sistemas de cómputo en México",
-      "resumen": "El capital chino llegó a 384.5 millones de dólares a septiembre de 2026 en un negocio que abarca desde software a la medida hasta la integración de redes y equipos.",
-      "link": "https://expansion.mx/economia/2026/12/11/ied-china-diseno-sistemas-computo-mexico",
-      "fecha": "11 Dec 2026, 05:55 hrs"
+      "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
+      "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
+      "link": "https://expansion.mx/empresas/2026/12/14/omv-alertan-riesgos-de-bait-y-cfe-en-altan",
+      "fecha": "14 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Starlink de Elon Musk llega a los autobuses de ADO para mantener la conexión en carretera",
+      "titulo": "Starlink llega a autobuses ADO desde $55: qué incluye y cómo activar la prueba gratis del servicio de Elon Musk",
       "resumen": "ADO ya ofrece internet satelital en algunas de sus unidades de mayor categoría y también prepara el terreno para participar en el negocio de las telecomunicaciones.",
       "link": "https://expansion.mx/empresas/2026/12/13/starlink-elon-musk-autobuses-ado-conexion-carretera",
       "fecha": "13 Dec 2026, 14:18 hrs"
@@ -138,85 +147,76 @@
       "fecha": "11 Dec 2026, 09:34 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Gasolineras evalúan migrar al autoservicio ante presiones de costos laborales",
-      "resumen": "El aumento de 10.5% al salario mínimo y la reducción de la jornada laboral elevarán los costos de las estaciones de servicio, por lo que exploran el autoservicio para optimizar sus recursos.",
-      "link": "https://expansion.mx/empresas/2026/12/11/gasolineras-evaluan-migrar-autoservicio-presiones-laborales",
-      "fecha": "11 Dec 2026, 05:50 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Explora Megacable adquisiciones en 2027 tras su fibra",
+      "resumen": "Directivos de Megacable señalaron que la empresa  explorará compras en 2027 con JPMorgan y su apertura a adquirir rivales o a ser comprada.",
+      "link": "https://www.reforma.com/explora-megacable-adquisiciones-en-2027-tras-su-fibra/ar3333309",
+      "fecha": "14 Dec 2026, 22:24 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Alerta a industrias señalamiento y amague de EU",
-      "resumen": "Dicen organismos empresariales que decisión de EU de revisar aranceles a México puede afectar competitividad e integración de Norteamérica.",
-      "link": "https://www.reforma.com/alerta-a-industrias-senalamiento-y-amague-de-eu/ar3332637",
-      "fecha": "13 Dec 2026, 18:13 hrs"
+      "titulo": "Dialogarán México y Canadá sobre comercio en el G20",
+      "resumen": "Enviados comerciales de Canadá y México se reunirán al margen del G20 mientras sus negociaciones con Trump siguen estancadas.",
+      "link": "https://www.reforma.com/dialogaran-mexico-y-canada-sobre-comercio-en-el-g20/ar3333267",
+      "fecha": "14 Dec 2026, 21:27 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Dale un regalo a tu casa esta Navidad",
-      "resumen": "Toma en cuenta a tu vivienda en tu lista de regalos navideños. En línea encuentras artículos que harán tu vida más cómoda y eficiente.",
-      "link": "https://www.reforma.com/dale-un-regalo-a-tu-casa-esta-navidad/ar3330935",
-      "fecha": "13 Dec 2026, 05:01 hrs"
+      "titulo": "Suben previsión en almacenamiento eléctrico en el mundo",
+      "resumen": "BloombergNEF elevó de 41% a 45% su previsión de crecimiento anual de las nuevas instalaciones de almacenamiento de energía en el mundo.",
+      "link": "https://www.reforma.com/suben-prevision-en-almacenamiento-electrico-en-el-mundo/ar3333217",
+      "fecha": "14 Dec 2026, 19:53 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Se defiende México ante acusación de EU por sobreproducción",
-      "resumen": "México rechazó las acusaciones de EU de que políticas nacionales fomentan un exceso estructural de capacidad y producción en manufactura.",
-      "link": "https://www.reforma.com/se-defiende-mexico-ante-acusacion-de-eu-por-sobreproduccion/ar3332182",
-      "fecha": "12 Dec 2026, 14:53 hrs"
+      "titulo": "Se estancan ventas de ANTAD pese al Buen Fin",
+      "resumen": "Pese al Buen Fin, las ventas de la ANTAD crecieron solamente 0.2% en noviembre, lo que representó una caída real de cerca de 3.5%.",
+      "link": "https://www.reforma.com/se-estancan-ventas-de-antad-pese-al-buen-fin/ar3333208",
+      "fecha": "14 Dec 2026, 19:41 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Alega Afirme ser 'chivo expiatorio' del caso Next Energy",
-      "resumen": "Dos delegados fiduciarios de Banca Afirme, sin facultad de ejecución en la planta fotovoltaica, llevan nueve meses presos.",
-      "link": "https://www.reforma.com/alega-afirme-ser-chivo-expiatorio-del-caso-next-energy/ar3331983",
-      "fecha": "12 Dec 2026, 05:01 hrs"
+      "titulo": "Firma EU pactos comerciales con India y Vietnam durante G20",
+      "resumen": "Estados Unidos firmó acuerdos pactos con India y Vietnam que incluyen reducción de aranceles, compras millonarias y cooperación económica.",
+      "link": "https://www.reforma.com/firma-eu-pactos-comerciales-con-india-y-vietnam-durante-g20/ar3333195",
+      "fecha": "14 Dec 2026, 19:19 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Alcanzaría Dls. 1.9 billones deuda para financiar auge de IA",
-      "resumen": "La emisión de deuda ligada a la IA subirá cerca de 15% en 2027, a 550 mil mdd, y sumará 1.9 billones de dólares en tres años, prevé KBRA.",
-      "link": "https://www.reforma.com/alcanzaria-dls-1-9-billones-deuda-para-financiar-auge-de-ia/ar3331978",
-      "fecha": "12 Dec 2026, 05:01 hrs"
+      "titulo": "Faltará Jensen Huang a cena de Trump con CEOs en G20",
+      "resumen": "Jensen Huang, CEO de Nvidia, no asistiría a la cena del G20 con el Presdiente Donald Trump y líderes tecnológicos.",
+      "link": "https://www.reforma.com/faltara-jensen-huang-a-cena-de-trump-con-ceos-en-g20/ar3333152",
+      "fecha": "14 Dec 2026, 18:23 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Impondrá EU controles a exportación de tecnología cuántica",
-      "resumen": "Departamento de Comercio de EU propuso nuevas restricciones a exportaciones sobre programas y relacionados con la informática cuántica.",
-      "link": "https://www.reforma.com/impondra-eu-controles-a-exportacion-de-tecnologia-cuantica/ar3331973",
-      "fecha": "12 Dec 2026, 05:01 hrs"
+      "titulo": "Venderá Alsea operaciones de Burger King en Chile",
+      "resumen": "Alsea anunció la celebración de un acuerdo de venta de sus restaurantes Burger King en Chile para \"simplificar\" su portafolio de marcas.",
+      "link": "https://www.reforma.com/vendera-alsea-operaciones-de-burger-king-en-chile/ar3333075",
+      "fecha": "14 Dec 2026, 15:59 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Impone Brasil impuesto a las 'big techs'",
-      "resumen": "El Congreso de Brasil aprobó un impuesto de 5 por ciento a las grandes multinacionales de tecnología propuesto por el Gobierno de Lula.",
-      "link": "https://www.reforma.com/impone-brasil-impuesto-a-las-big-techs/ar3331970",
-      "fecha": "12 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Sufren empresas ola de ciberataques",
-      "resumen": "Ciberataques golpean a Nestlé, Woolworths, Munich Re, LG Energy y Binance en la era de la IA, con millones de datos de clientes expuestos.",
-      "link": "https://www.reforma.com/sufren-empresas-ola-de-ciberataques/ar3331968",
-      "fecha": "12 Dec 2026, 05:01 hrs"
+      "titulo": "Cierran acciones de INCA con baja de 14%",
+      "resumen": "Los títulos de Inversiones de Capitales INCA cerraron en $15.32, un 14% por debajo del precio de apertura que fue fijado en una subasta.",
+      "link": "https://www.reforma.com/cierran-acciones-de-inca-con-baja-de-14/ar3333046",
+      "fecha": "14 Dec 2026, 15:41 hrs"
     }
   ]
 }
