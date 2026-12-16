@@ -1,7 +1,16 @@
 {
-  "actualizado": "16/12/2026 09:49 hrs",
+  "actualizado": "16/12/2026 16:54 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Con el dólar al alza, Hacienda pagará más por los intereses de la deuda en 2027",
+      "resumen": "Un peso más débil ante el dólar, deja mayores pagos por la deuda, y la necesidad de estímulos a la gasolina, pero también vislumbra remanentes de Banxico, que pueden dar un pequeño respiro a las finan…",
+      "link": "https://expansion.mx/economia/2026/12/16/dolar-caro-presion-finanzas-publicas-shcp-2027",
+      "fecha": "16 Dec 2026, 05:50 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,21 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México está llamado a ser protagonista en la reconfiguración de América del Norte, dice Banamex",
-      "resumen": "El Banco Nacional de México se mantiene optimista respecto a la revisión del T-MEC por la forma en que el equipo mexicano ha negociado con el gobierno de Donald Trump, el cual es “una contraparte impr…",
-      "link": "https://expansion.mx/economia/2026/12/14/mexico-esta-llamado-a-ser-protagonista-en-la-reconfiguracion-de-america-del-norte-dice-banamex",
-      "fecha": "14 Dec 2026, 20:36 hrs"
+      "titulo": "La STPS publica las reglas del registro electrónico de la jornada: hay plazos distintos según el tamaño de las empresas",
+      "resumen": "Las microempresas quedarán exentas del registro electrónico, al igual que algunos trabajadores de confianza, vendedores y empleados de sectores específicos.",
+      "link": "https://expansion.mx/empresas/2026/12/16/stps-lineamientos-jornada-laboral-2027-dof",
+      "fecha": "16 Dec 2026, 09:40 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ve una oportunidad para ganar distribuidores",
+      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales acelerará el cierre de concesionarias poco rentables y abrirá oportunidades para que otros fabricantes a…",
+      "link": "https://expansion.mx/empresas/2026/12/16/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
+      "fecha": "16 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -129,94 +147,76 @@
       "fecha": "15 Dec 2026, 12:52 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La inflación aprieta el presupuesto de las posadas y lleva a las empresas a cambiar la cena por el desayuno",
-      "resumen": "El encarecimiento de los alimentos y los servicios impulsa a las compañías a ajustar sus celebraciones de fin de año, desde el número de invitados hasta los regalos y las actividades para sus equipos.",
-      "link": "https://expansion.mx/empresas/2026/12/14/posada-oficina-costo-regalos-2026",
-      "fecha": "14 Dec 2026, 18:53 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Coppel inaugura la tienda 2,000 y traza su plan de expansión",
-      "resumen": "La apertura en San Andrés Cholula, Puebla, se suma al plan de inversión de 14,300 millones de pesos de 2026 y antecede la meta de abrir unas 100 tiendas nuevas el próximo año.",
-      "link": "https://expansion.mx/empresas/2026/12/14/coppel-inaugura-la-tienda-2-000-y-traza-su-plan-de-expansion",
-      "fecha": "14 Dec 2026, 15:03 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Advierte Concanaco: solo 1% de negocios resiste reformas",
+      "resumen": "Concanaco Servytur advirtió que solo 1.0% de los negocios tienen la capacidad de hacer frente a las reformas laborales del Gobierno.",
+      "link": "https://www.reforma.com/advierte-concanaco-solo-1-de-negocios-resiste-reformas/ar3334435",
+      "fecha": "16 Dec 2026, 15:19 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Aplicarán registro electrónico de jornada con excepciones",
-      "resumen": "Microempresas y empleados de confianza estará exentos del Registro Electrónico de la Jornada Laboral; grandes empresas empezarán en mayo.",
-      "link": "https://www.reforma.com/aplicaran-registro-electronico-de-jornada-con-excepciones/ar3334088",
-      "fecha": "16 Dec 2026, 07:12 hrs"
+      "titulo": "Investiga CNA competencia en hospitales y aseguradoras",
+      "resumen": "La Comisión Nacional Antimonopolio indaga barreras a la competencia en los servicios hospitalarios privados y seguros de gastos médicos.",
+      "link": "https://www.reforma.com/investiga-cna-competencia-en-hospitales-y-aseguradoras/ar3334209",
+      "fecha": "16 Dec 2026, 10:33 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sube Cepal pronósticos de PIB para México en 2026 y 2027",
-      "resumen": "La Cepal elevó su previsión de crecimiento para México de 1.6 a 1.9% en 2026 y de 2.2 a 2.3% en 2027.",
-      "link": "https://www.reforma.com/sube-cepal-pronosticos-de-pib-para-mexico-en-2026-y-2027/ar3334113",
-      "fecha": "16 Dec 2026, 08:36 hrs"
+      "titulo": "Disminuye cobertura de seguros médicos ante alza en costos",
+      "resumen": "Debido al alza de los seguros de gastos médicos mayores, se opta por reducir el nivel hospitalario para conservar pólizas, según la AMIS.",
+      "link": "https://www.reforma.com/disminuye-cobertura-de-seguros-medicos-ante-alza-en-costos/ar3334365",
+      "fecha": "16 Dec 2026, 14:15 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Crece 120% déficit de México con Asia",
-      "resumen": "Desde el primer trimestre de 2025 y hasta el tercero de 2026 el déficit comercial con Asia alcanzó 121 mil 258 millones de dólares.",
-      "link": "https://www.reforma.com/crece-120-deficit-de-mexico-con-asia/ar3333975",
-      "fecha": "16 Dec 2026, 05:02 hrs"
+      "titulo": "Negociamos con EU la reducción de aranceles.- Ebrard",
+      "resumen": "El Secretario de Economía, Marcelo Ebrard, afirmó que México negocia con EU para lograr la reducción de aranceles.",
+      "link": "https://www.reforma.com/negociamos-con-eu-la-reduccion-de-aranceles-ebrard/ar3334408",
+      "fecha": "16 Dec 2026, 15:14 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sufre 73% de maquila por devolución de IVA",
-      "resumen": "Los retrasos o rechazos en sus trámites de devolución del IVA ante el SAT tienen afectadas al 73% de las empresas con programa IMMEX.",
-      "link": "https://www.reforma.com/sufre-73-de-maquila-por-devolucion-de-iva/ar3333970",
-      "fecha": "16 Dec 2026, 05:02 hrs"
+      "titulo": "Prevé BBVA financiar 35% de obras de infraestructura",
+      "resumen": "BBVA México anunció que prevé cubrir 35% de las necesidades de financiamiento de los proyectos de infraestructura del Gobierno federal.",
+      "link": "https://www.reforma.com/preve-bbva-financiar-35-de-obras-de-infraestructura/ar3334501",
+      "fecha": "16 Dec 2026, 16:36 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Fortalecerá AmCham relación con Texas",
-      "resumen": "AmCham Noreste diseñó una estrategia para fortalecer las sinergias con empresariales, autoridades  y otros actores de Texas.",
-      "link": "https://www.reforma.com/fortalecera-amcham-relacion-con-texas/ar3333959",
-      "fecha": "16 Dec 2026, 05:02 hrs"
+      "titulo": "Roza dólar los $20 previo a la decisión de Banxico",
+      "resumen": "El tipo de cambio llegó a debilitarse hasta los $20.0009 por dólar, antes de recortar sus pérdidas y cotizar en $19.9870 al cierre.",
+      "link": "https://www.reforma.com/roza-dolar-los-20-previo-a-la-decision-de-banxico/ar3334447",
+      "fecha": "16 Dec 2026, 15:26 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Demandan en EU a Anthropic, OpenAI, Meta, SpaceX y Alphabet",
-      "resumen": "Fiscales de cuatro estados de EU demandaron a empresas de IA por desarrollar modelos cada vez más avanzados sin abordar riesgos existentes.",
-      "link": "https://www.reforma.com/demandan-en-eu-a-anthropic-openai-meta-spacex-y-alphabet/ar3334103",
-      "fecha": "16 Dec 2026, 08:09 hrs"
+      "titulo": "Llevarán a las empresas consultorios del IMSS",
+      "resumen": "IMSS informó que lanzará un programa piloto para que trabajadores puedan tener consultas médicas en sus centros de trabajo.",
+      "link": "https://www.reforma.com/llevaran-a-las-empresas-consultorios-del-imss/ar3334406",
+      "fecha": "16 Dec 2026, 15:05 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Superaría nómina 30% ventas de restarantes",
-      "resumen": "A partir del 2027, los costos de nómina restauranteros superarán el 30% sobre las ventas totales.",
-      "link": "https://www.reforma.com/superaria-nomina-30-ventas-de-restarantes/ar3333964",
-      "fecha": "16 Dec 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Registra producción manufacturera de EU caída inesperada",
-      "resumen": "La producción industrial de EU registró un descenso inesperado en noviembre, el primero en tres meses, frenando tendencia de recuperación.",
-      "link": "https://www.reforma.com/registra-produccion-manufacturera-de-eu-caida-inesperada/ar3334160",
-      "fecha": "16 Dec 2026, 09:34 hrs"
+      "titulo": "Aseguran consolidación de fibras, pero serán más selectivas",
+      "resumen": "Las Fibras industriales en México entra en una nueva etapa definida por la consolidación y el crecimiento selectivo, según Moody's Local.",
+      "link": "https://www.reforma.com/aseguran-consolidacion-de-fibras-pero-seran-mas-selectivas/ar3334388",
+      "fecha": "16 Dec 2026, 14:28 hrs"
     }
   ]
 }
