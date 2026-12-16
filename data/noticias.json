@@ -1,7 +1,61 @@
 {
-  "actualizado": "15/12/2026 22:08 hrs",
+  "actualizado": "16/12/2026 09:49 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Retiros por desempleo en Afores crecen 26% entre enero y noviembre, informó Consar",
+      "resumen": "Las plusvalías mantienen su buen desempeño al ubicarse en 718,349 millones de pesos, pese a la volatilidad de los mercados",
+      "link": "https://expansion.mx/economia/2026/12/15/retiros-por-desempleo-en-afores-crecen-26-entre-enero-y-noviembre-informo-consar",
+      "fecha": "15 Dec 2026, 16:52 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Greer ve cerca un pacto sobre acero y autos mientras perfila otro arancel a México",
+      "resumen": "El representante comercial de EU adelantó que habrá más reuniones con México esta semana, después de que el G20 cerrara sin un anuncio arancelario.",
+      "link": "https://expansion.mx/economia/2026/12/15/greer-acuerdo-arancelario-mexico-posible-nuevo-arancel",
+      "fecha": "15 Dec 2026, 15:12 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Aranceles de Trump a bienes del T-MEC afectan a 7 de cada 10 fabricantes de EU",
+      "resumen": "Los cobros adicionales a bienes de México y Canadá que cumplen el tratado encarecen insumos para manufactureras de EU y pesan sobre sus decisiones de inversión.",
+      "link": "https://expansion.mx/economia/2026/12/15/aranceles-trump-t-mec-impacto-fabricantes-eu",
+      "fecha": "15 Dec 2026, 15:10 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Reforma a gastos médicos puede provocar cierre de aseguradoras en México, advierte el IMEF",
+      "resumen": "Según el instituto, los legisladores no han analizado el impacto financiero en las compañías, en medio de elevada inflación médica y el \"deplorable\" estado del sistema de salud público",
+      "link": "https://expansion.mx/economia/2026/12/15/reforma-a-gastos-medicos-puede-provocar-cierre-de-aseguradoras-en-mexico-advierte-el-imef",
+      "fecha": "15 Dec 2026, 14:27 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "COMCE descarta un revés en el G20 y señala que el arancel a los autos sigue sobre la mesa",
+      "resumen": "Sergio Contreras, presidente del organismo empresarial de comercio exterior, citó una brecha de 10 puntos entre el arancel a los autos hechos en México y el que pagan algunos competidores asiáticos pa…",
+      "link": "https://expansion.mx/economia/2026/12/15/comce-g20-negociacion-arancelaria-mexico-eu",
+      "fecha": "15 Dec 2026, 13:19 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México, Canadá y Brasil anuncian alianza sobre comercio y combate al crimen organizado",
+      "resumen": "Lula dijo el lunes en el G20 que aplicar aranceles equivale a \"usar el comercio como arma\", después de que Estados Unidos anunciara que evalúa imponer nuevas tasas aduaneras a productos brasileños.",
+      "link": "https://expansion.mx/economia/2026/12/15/mexico-canada-y-brasil-anuncian-alianza-sobre-comercio-y-combate-al-crimen-organizado",
+      "fecha": "15 Dec 2026, 10:04 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -22,57 +76,57 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La ley de rentas de CDMX pone bajo presión a 68,000 viviendas con hipoteca, advierte la banca",
-      "resumen": "La ABM considera que el acceso a una vivienda digna y asequible debe ser un objetivo compartido entre autoridades, sociedad y sector privado.",
-      "link": "https://expansion.mx/economia/2026/12/14/ley-rentas-cdmx-presion-68-000-viviendas-hipoteca-banca",
-      "fecha": "14 Dec 2026, 16:19 hrs"
+      "titulo": "Toblerone, el chocolate suizo que conquistó a los pasajeros de aeropuertos y lleva más de 100 años en el mercado",
+      "resumen": "Toblerone encontró en los viajeros una oportunidad de negocio que Mondelez sigue explotando con exhibiciones, ediciones especiales e inversiones en aeropuertos.",
+      "link": "https://expansion.mx/empresas/2026/12/15/toblerone-chocolate-suizo-aeropuerto-lleva-mas-100-mercado",
+      "fecha": "15 Dec 2026, 19:26 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Salario mínimo y jornada laboral elevarán hasta 15% el costo laboral en 2027",
-      "resumen": "El aumento en los costos laborales coincidirá con el encarecimiento de los insumos importados por la depreciación del peso, dos factores que amenazan con reavivar la inflación.",
-      "link": "https://expansion.mx/economia/2026/12/14/salario-minimo-jornada-laboral-elevaran-costo-laboral-2027",
-      "fecha": "14 Dec 2026, 14:34 hrs"
+      "titulo": "Flō Networks aumenta 700 mdp a su oferta por Axtel a dos días del vencimiento de la OPA de Tomás Milmo",
+      "resumen": "Flō Networks elevó a 4.25 pesos el precio por CPO de Axtel, con lo que amplió a 10.1% su ventaja frente a la oferta de 4 TechPlus, de Tomás Milmo.",
+      "link": "https://expansion.mx/empresas/2026/12/15/flo-networks-aumenta-oferta-axtel-tomas-milmo",
+      "fecha": "15 Dec 2026, 15:39 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Warren Buffett deja en su testamento 100,000 dólares para cada empleado, pero otros recibirán millones",
-      "resumen": "La herencia de Warren Buffett no solo beneficiará a su esposa, hijos y nietos. El empresario también destinó millones de dólares a empleados, familiares y personas que formaron parte de su círculo cer…",
-      "link": "https://expansion.mx/economia/2026/12/14/warren-buffett-testamento-100-000-dolares-empleado",
-      "fecha": "14 Dec 2026, 14:23 hrs"
+      "titulo": "Economía aclara que los paros de Stellantis no afectarán el empleo en México",
+      "resumen": "Aunque el fabricante anticipó despidos temporales de sindicalizados por sus ajustes de producción en Norteamérica, en México no habrá pérdida de empleos, confirmó la Secretaría de Economía.",
+      "link": "https://expansion.mx/empresas/2026/12/15/stellantis-paros-tecnicos-sin-despidos-mexico",
+      "fecha": "15 Dec 2026, 14:27 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "AMIS llevó su \"artillería\" al Senado para descafeinar reforma a seguros médicos",
-      "resumen": "Desde representantes de aseguradoras como la extitular de la CNSF, Norma Alicia Rosas, sostuvieron reuniones con los morenistas Miguel Ángel Yunes Márquez, Ignacio Mier, así como líderes de otras banc…",
-      "link": "https://expansion.mx/economia/2026/12/14/amis-llevo-su-artilleria-al-senado-para-descafeinar-reforma-a-seguros-medicos",
-      "fecha": "14 Dec 2026, 13:02 hrs"
+      "titulo": "TelevisaUnivision apuesta por un exfinanciero de Pemex para sanear sus finanzas",
+      "resumen": "El nuevo director general hereda una compañía con una deuda neta cercana a 8,900 millones de dólares y el desafío de mejorar sus márgenes mientras fortalece a ViX frente a competidores como Netflix y …",
+      "link": "https://expansion.mx/empresas/2026/12/15/televisaunivision-exfinanciero-pemex-sanear-finanzas",
+      "fecha": "15 Dec 2026, 13:05 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "El Plan México de Sheinbaum incomoda al gobierno de Trump y da argumentos para más aranceles",
-      "resumen": "Estados Unidos cuestiona los estímulos fiscales y las metas de producción de México mientras ambos países negocian una reducción de aranceles.",
-      "link": "https://expansion.mx/economia/2026/12/14/plan-mexico-sheinbaum-trump-nuevos-aranceles",
-      "fecha": "14 Dec 2026, 05:55 hrs"
+      "titulo": "Pemex asegura que no ha iniciado perforación de pozos de fracking en Coahuila",
+      "resumen": "El pozo exploratorio que se contempla en una primera etapa para evaluar la producción de gas natural todavía espera las autorizaciones necesarias.",
+      "link": "https://expansion.mx/empresas/2026/12/15/pemex-asegura-no-ha-iniciado-perforacion-fracking-coahuila",
+      "fecha": "15 Dec 2026, 12:54 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México rechaza los señalamientos de EU por sobrecapacidad industrial y confía en un acuerdo",
-      "resumen": "La Secretaría de Economía rechazó las conclusiones de la investigación de EU sobre sobrecapacidad manufacturera y defendió los salarios, la política industrial y la integración productiva.",
-      "link": "https://expansion.mx/economia/2026/12/12/mexico-rechaza-senalamientos-de-eu-sobre-sobrecapacidad",
-      "fecha": "12 Dec 2026, 13:30 hrs"
+      "titulo": "Walmart cierra Cashi, pero Soriana quiere tu dinero: así amplía sus servicios financieros en más de 760 tiendas",
+      "resumen": "Soriana amplía los servicios que ofrece en sus tiendas con depósitos a cuentas digitales, una apuesta que contrasta con el cierre de Cuenta Cashi de Walmart.",
+      "link": "https://expansion.mx/empresas/2026/12/15/walmart-cierra-cashi-soriana-servicios-financieros-tapi",
+      "fecha": "15 Dec 2026, 12:52 hrs"
     },
     {
       "fuente": "Expansión",
@@ -93,130 +147,76 @@
       "fecha": "14 Dec 2026, 15:03 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "“Que no nos debiliten para conquistarnos”, México y Canadá defienden su industria automotriz de las exigencias de EU",
-      "resumen": "Las dos economías buscan preservar su industria automotriz frente a una política estadounidense que privilegia la producción nacional, aunque sus estrategias para enfrentar las presiones comerciales s…",
-      "link": "https://expansion.mx/empresas/2026/12/14/trump-proteccionismo-mexico-canada-industria-automotriz-tmec",
-      "fecha": "14 Dec 2026, 14:56 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Stellantis suspenderá por semanas actividades en fábricas de México, EU y Canadá",
-      "resumen": "La medida, que entrará en vigor en el tercer trimestre del próximo año, busca reducir los inventarios de la automotriz y contempla también la aplicación de despidos temporales.",
-      "link": "https://expansion.mx/empresas/2026/12/14/stellantis-suspendera-actividades-plantas-mexico-despidos",
-      "fecha": "14 Dec 2026, 13:49 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Los negocios de Cruz Azul que pocos conocen: tiene farmacias y hospitales además de cemento y futbol",
-      "resumen": "La Cooperativa La Cruz Azul busca consolidar sus negocios de salud, ampliar sus hospitales y explorar oportunidades en hotelería. Una inversión de 300 millones de pesos marca su siguiente apuesta.",
-      "link": "https://expansion.mx/empresas/2026/12/14/cruz-azul-negocios-hospitales-farmacias-hoteles",
-      "fecha": "14 Dec 2026, 11:29 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Sports World pierde clientes, pero apuesta a que quienes se quedan paguen más por hacer ejercicio",
-      "resumen": "La cadena redujo 7.1% su número de clientes activos, pero elevó sus ingresos 3.5%. Su estrategia consiste en atraer consumidores de mayor poder adquisitivo, ajustar tarifas y ampliar servicios para me…",
-      "link": "https://expansion.mx/empresas/2026/12/14/sports-world-pierde-clientes-apuesta-por-tarifas-mas-altas",
-      "fecha": "14 Dec 2026, 11:02 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
-      "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
-      "link": "https://expansion.mx/empresas/2026/12/14/omv-alertan-riesgos-de-bait-y-cfe-en-altan",
-      "fecha": "14 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Starlink llega a autobuses ADO desde $55: qué incluye y cómo activar la prueba gratis del servicio de Elon Musk",
-      "resumen": "ADO ya ofrece internet satelital en algunas de sus unidades de mayor categoría y también prepara el terreno para participar en el negocio de las telecomunicaciones.",
-      "link": "https://expansion.mx/empresas/2026/12/13/starlink-elon-musk-autobuses-ado-conexion-carretera",
-      "fecha": "13 Dec 2026, 14:18 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Aplicarán registro electrónico de jornada con excepciones",
+      "resumen": "Microempresas y empleados de confianza estará exentos del Registro Electrónico de la Jornada Laboral; grandes empresas empezarán en mayo.",
+      "link": "https://www.reforma.com/aplicaran-registro-electronico-de-jornada-con-excepciones/ar3334088",
+      "fecha": "16 Dec 2026, 07:12 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Urge CCE a fortalecer libre comercio",
-      "resumen": "José Medina Mora, presidente del CCE, urgió a fortalecer la agenda de libre comercio y la integración productiva regional.",
-      "link": "https://www.reforma.com/urge-cce-a-fortalecer-libre-comercio/ar3333926",
-      "fecha": "15 Dec 2026, 20:24 hrs"
+      "titulo": "Sube Cepal pronósticos de PIB para México en 2026 y 2027",
+      "resumen": "La Cepal elevó su previsión de crecimiento para México de 1.6 a 1.9% en 2026 y de 2.2 a 2.3% en 2027.",
+      "link": "https://www.reforma.com/sube-cepal-pronosticos-de-pib-para-mexico-en-2026-y-2027/ar3334113",
+      "fecha": "16 Dec 2026, 08:36 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevén 0% crecimiento al cierre de 2026 para autotransporte",
-      "resumen": "El autotransporte de carga cerrará 2026 con crecimiento de 0% por aranceles, extorsiones y deterioro carretero, informó Canacar.",
-      "link": "https://www.reforma.com/preven-0-crecimiento-al-cierre-de-2026-para-autotransporte/ar3333868",
-      "fecha": "15 Dec 2026, 18:50 hrs"
+      "titulo": "Crece 120% déficit de México con Asia",
+      "resumen": "Desde el primer trimestre de 2025 y hasta el tercero de 2026 el déficit comercial con Asia alcanzó 121 mil 258 millones de dólares.",
+      "link": "https://www.reforma.com/crece-120-deficit-de-mexico-con-asia/ar3333975",
+      "fecha": "16 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Esperan porcicultores recuperar 20% de precio",
-      "resumen": "Porcicultores prevén recuperar durante las fiestas decembrinas cerca de 20% en el precio que paga el productor, señaló Opormex.",
-      "link": "https://www.reforma.com/esperan-porcicultores-recuperar-20-de-precio/ar3333860",
-      "fecha": "15 Dec 2026, 18:45 hrs"
+      "titulo": "Sufre 73% de maquila por devolución de IVA",
+      "resumen": "Los retrasos o rechazos en sus trámites de devolución del IVA ante el SAT tienen afectadas al 73% de las empresas con programa IMMEX.",
+      "link": "https://www.reforma.com/sufre-73-de-maquila-por-devolucion-de-iva/ar3333970",
+      "fecha": "16 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte IMEF concentración de aseguradoras tras reforma",
-      "resumen": "Reforma a industria aseguradora provocaría la salida de empresas, menor competencia y concentración de hospitales privados, advirtió IMEF.",
-      "link": "https://www.reforma.com/advierte-imef-concentracion-de-aseguradoras-tras-reforma/ar3333852",
-      "fecha": "15 Dec 2026, 18:24 hrs"
+      "titulo": "Fortalecerá AmCham relación con Texas",
+      "resumen": "AmCham Noreste diseñó una estrategia para fortalecer las sinergias con empresariales, autoridades  y otros actores de Texas.",
+      "link": "https://www.reforma.com/fortalecera-amcham-relacion-con-texas/ar3333959",
+      "fecha": "16 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte industria vacíos en Ley de Inteligencia Artificial",
-      "resumen": "AIMX pidió corregir ocho fallas de la iniciativa de Ley General de IA para evitar incertidumbre jurídica y no frenar inversiones.",
-      "link": "https://www.reforma.com/advierte-industria-vacios-en-ley-de-inteligencia-artificial/ar3333834",
-      "fecha": "15 Dec 2026, 17:56 hrs"
+      "titulo": "Demandan en EU a Anthropic, OpenAI, Meta, SpaceX y Alphabet",
+      "resumen": "Fiscales de cuatro estados de EU demandaron a empresas de IA por desarrollar modelos cada vez más avanzados sin abordar riesgos existentes.",
+      "link": "https://www.reforma.com/demandan-en-eu-a-anthropic-openai-meta-spacex-y-alphabet/ar3334103",
+      "fecha": "16 Dec 2026, 08:09 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Concluye Cenagas restricción operativa en Tamaulipas",
-      "resumen": "El Cenegas declaró ayer concluido el Estado de Restricción Operativa en\nel sistema Gasoductos de Tamaulipas.",
-      "link": "https://www.reforma.com/concluye-cenagas-restriccion-operativa-en-tamaulipas/ar3333805",
-      "fecha": "15 Dec 2026, 17:56 hrs"
+      "titulo": "Superaría nómina 30% ventas de restarantes",
+      "resumen": "A partir del 2027, los costos de nómina restauranteros superarán el 30% sobre las ventas totales.",
+      "link": "https://www.reforma.com/superaria-nomina-30-ventas-de-restarantes/ar3333964",
+      "fecha": "16 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Pierde acción de Nvidia 50% de valor desde máximo histórico",
-      "resumen": "Las acciones de Nvidia cerraron con una caída del 3.6% a 119.18 dólares, tras haber alcanzado un máximo de 239.24 dólares el 6 de octubre.",
-      "link": "https://www.reforma.com/pierde-accion-de-nvidia-50-de-valor-desde-maximo-historico/ar3333747",
-      "fecha": "15 Dec 2026, 15:55 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Afirma OpenAI que resolvió otro problema matemático de 1 mdd",
-      "resumen": "OpenAI anunció que demostró la conjetura de Beal, que generaliza una igualdad entre tres términos, cada uno con un exponente diferente.",
-      "link": "https://www.reforma.com/afirma-openai-que-resolvio-otro-problema-matematico-de-1-mdd/ar3333698",
-      "fecha": "15 Dec 2026, 14:57 hrs"
+      "titulo": "Registra producción manufacturera de EU caída inesperada",
+      "resumen": "La producción industrial de EU registró un descenso inesperado en noviembre, el primero en tres meses, frenando tendencia de recuperación.",
+      "link": "https://www.reforma.com/registra-produccion-manufacturera-de-eu-caida-inesperada/ar3334160",
+      "fecha": "16 Dec 2026, 09:34 hrs"
     }
   ]
 }
