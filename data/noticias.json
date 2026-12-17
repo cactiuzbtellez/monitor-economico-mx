@@ -1,52 +1,7 @@
 {
-  "actualizado": "16/12/2026 21:01 hrs",
+  "actualizado": "17/12/2026 04:47 hrs",
   "total": 24,
   "noticias": [
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "La productividad en industria electrónica en México sube 55% desde 2020",
-      "resumen": "El empleo en cómputo y electrónica creció 3.93% anual en octubre. En el conjunto de las manufacturas cayó 0.62% y sumó 44 meses por debajo del nivel de un año antes.",
-      "link": "https://expansion.mx/economia/2026/12/16/productividad-electronica-sube-productividad-mexico",
-      "fecha": "16 Dec 2026, 16:48 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "AMIS rechaza investigación de Comisión Nacional Antimonopolio; niega barreras de competencia en gastos médicos",
-      "resumen": "Norma Alicia Rosas, directora general de la AMIS, dijo que existen cerca de 40 compañías que ofrecen gastos médicos y salud",
-      "link": "https://expansion.mx/economia/2026/12/16/amis-rechaza-investigacion-de-comision-nacional-antimonopolio-niega-barreras-de-competencia-en-gastos-medicos",
-      "fecha": "16 Dec 2026, 14:14 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México va por una rebanada del negocio de los chips en Arizona",
-      "resumen": "Marcelo Ebrard encabezó en Phoenix la firma de un convenio que prevé identificar proveedores y formar técnicos para la industria de semiconductores.",
-      "link": "https://expansion.mx/economia/2026/12/16/mexico-negocio-chips-arizona",
-      "fecha": "16 Dec 2026, 12:44 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "CNA investiga mercado de seguros de gastos médicos y hospitales privados ante indicios de falta de competencia",
-      "resumen": "La investigación arranca días después de que el Congreso aprobó la reforma a los seguros de gastos médicos mayores.",
-      "link": "https://expansion.mx/economia/2026/12/16/cna-investiga-mercado-de-seguros-de-gastos-medicos-y-hospitales-privados-ante-indicios-de-falta-de-competencia",
-      "fecha": "16 Dec 2026, 11:42 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "La Cepal eleva a 2.3% su previsión de crecimiento para México en 2027",
-      "resumen": "México crecería al mismo ritmo que América Latina y el Caribe este año. La mejora, también prevista para 2026, se atribuye a una reactivación de la inversión, el consumo y las exportaciones.",
-      "link": "https://expansion.mx/economia/2026/12/16/la-cepal-eleva-a-2-3-su-prevision-de-crecimiento-para-mexico-en-2027",
-      "fecha": "16 Dec 2026, 10:12 hrs"
-    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -73,6 +28,60 @@
       "resumen": "El representante comercial de EU adelantó que habrá más reuniones con México esta semana, después de que el G20 cerrara sin un anuncio arancelario.",
       "link": "https://expansion.mx/economia/2026/12/15/greer-acuerdo-arancelario-mexico-posible-nuevo-arancel",
       "fecha": "15 Dec 2026, 15:12 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Aranceles de Trump a bienes del T-MEC afectan a 7 de cada 10 fabricantes de EU",
+      "resumen": "Los cobros adicionales a bienes de México y Canadá que cumplen el tratado encarecen insumos para manufactureras de EU y pesan sobre sus decisiones de inversión.",
+      "link": "https://expansion.mx/economia/2026/12/15/aranceles-trump-t-mec-impacto-fabricantes-eu",
+      "fecha": "15 Dec 2026, 15:10 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Reforma a gastos médicos puede provocar cierre de aseguradoras en México, advierte el IMEF",
+      "resumen": "Según el instituto, los legisladores no han analizado el impacto financiero en las compañías, en medio de elevada inflación médica y el \"deplorable\" estado del sistema de salud público",
+      "link": "https://expansion.mx/economia/2026/12/15/reforma-a-gastos-medicos-puede-provocar-cierre-de-aseguradoras-en-mexico-advierte-el-imef",
+      "fecha": "15 Dec 2026, 14:27 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "COMCE descarta un revés en el G20 y señala que el arancel a los autos sigue sobre la mesa",
+      "resumen": "Sergio Contreras, presidente del organismo empresarial de comercio exterior, citó una brecha de 10 puntos entre el arancel a los autos hechos en México y el que pagan algunos competidores asiáticos pa…",
+      "link": "https://expansion.mx/economia/2026/12/15/comce-g20-negociacion-arancelaria-mexico-eu",
+      "fecha": "15 Dec 2026, 13:19 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México, Canadá y Brasil anuncian alianza sobre comercio y combate al crimen organizado",
+      "resumen": "Lula dijo el lunes en el G20 que aplicar aranceles equivale a \"usar el comercio como arma\", después de que Estados Unidos anunciara que evalúa imponer nuevas tasas aduaneras a productos brasileños.",
+      "link": "https://expansion.mx/economia/2026/12/15/mexico-canada-y-brasil-anuncian-alianza-sobre-comercio-y-combate-al-crimen-organizado",
+      "fecha": "15 Dec 2026, 10:04 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México y Canadá desafían a Trump con un mayor déficit comercial que los aleja de un nuevo acuerdo",
+      "resumen": "La tecnología amplió el déficit con México mientras el saldo automotor bajó. Sin pacto en el G20 entre Sheinbaum y Trump, las empresas siguen a la espera de una rebaja arancelaria.",
+      "link": "https://expansion.mx/economia/2026/12/15/deficit-eu-mexico-complica-acuerdo-arancelario",
+      "fecha": "15 Dec 2026, 05:55 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
+      "resumen": "La matriz española recibirá 100 millones de dólares en efectivo y financiará los 309 millones restantes mediante un crédito puente con vencimiento máximo de 24 meses.",
+      "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
+      "fecha": "16 Dec 2026, 17:02 hrs"
     },
     {
       "fuente": "Expansión",
@@ -136,15 +145,6 @@
       "resumen": "Toblerone encontró en los viajeros una oportunidad de negocio que Mondelez sigue explotando con exhibiciones, ediciones especiales e inversiones en aeropuertos.",
       "link": "https://expansion.mx/empresas/2026/12/15/toblerone-chocolate-suizo-aeropuerto-lleva-mas-100-mercado",
       "fecha": "15 Dec 2026, 19:26 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Flō Networks aumenta 700 mdp a su oferta por Axtel a dos días del vencimiento de la OPA de Tomás Milmo",
-      "resumen": "Flō Networks elevó a 4.25 pesos el precio por CPO de Axtel, con lo que amplió a 10.1% su ventaja frente a la oferta de 4 TechPlus, de Tomás Milmo.",
-      "link": "https://expansion.mx/empresas/2026/12/15/flo-networks-aumenta-oferta-axtel-tomas-milmo",
-      "fecha": "15 Dec 2026, 15:39 hrs"
     },
     {
       "fuente": "Reforma",
