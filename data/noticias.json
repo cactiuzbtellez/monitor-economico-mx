@@ -1,7 +1,70 @@
 {
-  "actualizado": "17/12/2026 04:47 hrs",
+  "actualizado": "17/12/2026 11:04 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México desaprovecha trabajo de la UIF contra lavado de activos, advierte el GAFI",
+      "resumen": "En el Informe de Evaluación Mutua de México 2026, consideró que las investigaciones y condenas por lavado de activos siguen siendo limitados en relación con la magnitud de la delincuencia organizada y…",
+      "link": "https://expansion.mx/economia/2026/12/17/mexico-desaprovecha-trabajo-de-la-uif-contra-lavado-de-activos-advierte-el-gafi",
+      "fecha": "17 Dec 2026, 08:12 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Los mayores salarios y la depreciación del peso presionarán la inflación en 2027",
+      "resumen": "Incrementos en combustibles por tensiones geopolíticas y el fenómeno meteorológico del \"Súper Niño\" complicarán que el Banco de México alcance la meta de inflación de 3% al cierre del próximo año.",
+      "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
+      "fecha": "17 Dec 2026, 05:50 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La productividad en industria electrónica en México sube 55% desde 2020",
+      "resumen": "El empleo en cómputo y electrónica creció 3.93% anual en octubre. En el conjunto de las manufacturas cayó 0.62% y sumó 44 meses por debajo del nivel de un año antes.",
+      "link": "https://expansion.mx/economia/2026/12/16/productividad-electronica-sube-productividad-mexico",
+      "fecha": "16 Dec 2026, 16:48 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "AMIS rechaza investigación de Comisión Nacional Antimonopolio; niega barreras de competencia en gastos médicos",
+      "resumen": "Norma Alicia Rosas, directora general de la AMIS, dijo que existen cerca de 40 compañías que ofrecen gastos médicos y salud",
+      "link": "https://expansion.mx/economia/2026/12/16/amis-rechaza-investigacion-de-comision-nacional-antimonopolio-niega-barreras-de-competencia-en-gastos-medicos",
+      "fecha": "16 Dec 2026, 14:14 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México va por una rebanada del negocio de los chips en Arizona",
+      "resumen": "Marcelo Ebrard encabezó en Phoenix la firma de un convenio que prevé identificar proveedores y formar técnicos para la industria de semiconductores.",
+      "link": "https://expansion.mx/economia/2026/12/16/mexico-negocio-chips-arizona",
+      "fecha": "16 Dec 2026, 12:44 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "CNA investiga mercado de seguros de gastos médicos y hospitales privados ante indicios de falta de competencia",
+      "resumen": "La investigación arranca días después de que el Congreso aprobó la reforma a los seguros de gastos médicos mayores.",
+      "link": "https://expansion.mx/economia/2026/12/16/cna-investiga-mercado-de-seguros-de-gastos-medicos-y-hospitales-privados-ante-indicios-de-falta-de-competencia",
+      "fecha": "16 Dec 2026, 11:42 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La Cepal eleva a 2.3% su previsión de crecimiento para México en 2027",
+      "resumen": "México crecería al mismo ritmo que América Latina y el Caribe este año. La mejora, también prevista para 2026, se atribuye a una reactivación de la inversión, el consumo y las exportaciones.",
+      "link": "https://expansion.mx/economia/2026/12/16/la-cepal-eleva-a-2-3-su-prevision-de-crecimiento-para-mexico-en-2027",
+      "fecha": "16 Dec 2026, 10:12 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -10,69 +73,6 @@
       "resumen": "Un peso más débil ante el dólar, deja mayores pagos por la deuda, y la necesidad de estímulos a la gasolina, pero también vislumbra remanentes de Banxico, que pueden dar un pequeño respiro a las finan…",
       "link": "https://expansion.mx/economia/2026/12/16/dolar-caro-presion-finanzas-publicas-shcp-2027",
       "fecha": "16 Dec 2026, 05:50 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Retiros por desempleo en Afores crecen 26% entre enero y noviembre, informó Consar",
-      "resumen": "Las plusvalías mantienen su buen desempeño al ubicarse en 718,349 millones de pesos, pese a la volatilidad de los mercados",
-      "link": "https://expansion.mx/economia/2026/12/15/retiros-por-desempleo-en-afores-crecen-26-entre-enero-y-noviembre-informo-consar",
-      "fecha": "15 Dec 2026, 16:52 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Greer ve cerca un pacto sobre acero y autos mientras perfila otro arancel a México",
-      "resumen": "El representante comercial de EU adelantó que habrá más reuniones con México esta semana, después de que el G20 cerrara sin un anuncio arancelario.",
-      "link": "https://expansion.mx/economia/2026/12/15/greer-acuerdo-arancelario-mexico-posible-nuevo-arancel",
-      "fecha": "15 Dec 2026, 15:12 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Aranceles de Trump a bienes del T-MEC afectan a 7 de cada 10 fabricantes de EU",
-      "resumen": "Los cobros adicionales a bienes de México y Canadá que cumplen el tratado encarecen insumos para manufactureras de EU y pesan sobre sus decisiones de inversión.",
-      "link": "https://expansion.mx/economia/2026/12/15/aranceles-trump-t-mec-impacto-fabricantes-eu",
-      "fecha": "15 Dec 2026, 15:10 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Reforma a gastos médicos puede provocar cierre de aseguradoras en México, advierte el IMEF",
-      "resumen": "Según el instituto, los legisladores no han analizado el impacto financiero en las compañías, en medio de elevada inflación médica y el \"deplorable\" estado del sistema de salud público",
-      "link": "https://expansion.mx/economia/2026/12/15/reforma-a-gastos-medicos-puede-provocar-cierre-de-aseguradoras-en-mexico-advierte-el-imef",
-      "fecha": "15 Dec 2026, 14:27 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "COMCE descarta un revés en el G20 y señala que el arancel a los autos sigue sobre la mesa",
-      "resumen": "Sergio Contreras, presidente del organismo empresarial de comercio exterior, citó una brecha de 10 puntos entre el arancel a los autos hechos en México y el que pagan algunos competidores asiáticos pa…",
-      "link": "https://expansion.mx/economia/2026/12/15/comce-g20-negociacion-arancelaria-mexico-eu",
-      "fecha": "15 Dec 2026, 13:19 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México, Canadá y Brasil anuncian alianza sobre comercio y combate al crimen organizado",
-      "resumen": "Lula dijo el lunes en el G20 que aplicar aranceles equivale a \"usar el comercio como arma\", después de que Estados Unidos anunciara que evalúa imponer nuevas tasas aduaneras a productos brasileños.",
-      "link": "https://expansion.mx/economia/2026/12/15/mexico-canada-y-brasil-anuncian-alianza-sobre-comercio-y-combate-al-crimen-organizado",
-      "fecha": "15 Dec 2026, 10:04 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México y Canadá desafían a Trump con un mayor déficit comercial que los aleja de un nuevo acuerdo",
-      "resumen": "La tecnología amplió el déficit con México mientras el saldo automotor bajó. Sin pacto en el G20 entre Sheinbaum y Trump, las empresas siguen a la espera de una rebaja arancelaria.",
-      "link": "https://expansion.mx/economia/2026/12/15/deficit-eu-mexico-complica-acuerdo-arancelario",
-      "fecha": "15 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,73 +150,73 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Se despide Telefónica de México; concreta venta de Movistar",
-      "resumen": "Tras 25 años en el país, Telefónica concretó su salida y vendió Movistar al consorcio OXIO y Newfoundland Capital Management por 450 mdd.",
-      "link": "https://www.reforma.com/se-despide-telefonica-de-mexico-concreta-venta-de-movistar/ar3334603",
-      "fecha": "16 Dec 2026, 19:26 hrs"
+      "titulo": "Sugieren a México reforzar lucha contra lavado de dinero",
+      "resumen": "México debe redoblar esfuerzos frente a los riesgos de lavado de capitales del crimen organizado y la corrupción, sugirió el GAFI.",
+      "link": "https://www.reforma.com/sugieren-a-mexico-reforzar-lucha-contra-lavado-de-dinero/ar3334891",
+      "fecha": "17 Dec 2026, 09:58 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevé BBVA financiar 35% de obras de infraestructura",
-      "resumen": "BBVA México anunció que prevé cubrir 35% de las necesidades de financiamiento de los proyectos de infraestructura del Gobierno federal.",
-      "link": "https://www.reforma.com/preve-bbva-financiar-35-de-obras-de-infraestructura/ar3334501",
-      "fecha": "16 Dec 2026, 16:36 hrs"
+      "titulo": "Suspenderá SAT servicios el 25 de diciembre y el 1 de enero",
+      "resumen": "El SAT informó que el próximo 25 de diciembre de 2026 y el 1 de enero de 2027 no habrá servicio de atención presencial en sus oficinas.",
+      "link": "https://www.reforma.com/suspendera-sat-servicios-el-25-de-diciembre-y-el-1-de-enero/ar3334933",
+      "fecha": "17 Dec 2026, 11:00 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Roza dólar los $20 previo a la decisión de Banxico",
-      "resumen": "El tipo de cambio llegó a debilitarse hasta los $20.0009 por dólar, antes de recortar sus pérdidas y cotizar en $19.9870 al cierre.",
-      "link": "https://www.reforma.com/roza-dolar-los-20-previo-a-la-decision-de-banxico/ar3334447",
-      "fecha": "16 Dec 2026, 15:26 hrs"
+      "titulo": "Iguala Tomás Milmo Santos oferta de Flo Networks por Axtel",
+      "resumen": "4 Tech Plus, de Tomás Milmo Santos, ha igualado la oferta que su competidor Flo Networks lanzó hace apenas dos días por Axtel.",
+      "link": "https://www.reforma.com/iguala-tomas-milmo-santos-oferta-de-flo-networks-por-axtel/ar3334844",
+      "fecha": "17 Dec 2026, 08:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte Concanaco que solo 1% de negocios resiste reformas",
-      "resumen": "Concanaco Servytur advirtió que solo 1.0% de los negocios tienen la capacidad de hacer frente a las reformas laborales del Gobierno.",
-      "link": "https://www.reforma.com/advierte-concanaco-que-solo-1-de-negocios-resiste-reformas/ar3334435",
-      "fecha": "16 Dec 2026, 15:19 hrs"
+      "titulo": "Baja dólar a $19.86 antes de la decisión de Banxico",
+      "resumen": "El tipo de cambio cotiza en $19.86 por dólar, con un alza de 0.57% para el peso respecto al miércoles, cuando llegó a rebasar los $20.",
+      "link": "https://www.reforma.com/baja-dolar-a-19-86-antes-de-la-decision-de-banxico/ar3334848",
+      "fecha": "17 Dec 2026, 08:39 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierran precios del crudo con alza de 3%",
-      "resumen": "El precio del barril de Brent subió 3.62% hasta los 86.18 dólares, mientras que el de West Texas Intermediate subió 2.97% a 78.34 dólares.",
-      "link": "https://www.reforma.com/cierran-precios-del-crudo-con-alza-de-3/ar3334425",
-      "fecha": "16 Dec 2026, 15:08 hrs"
+      "titulo": "Anuncia Cemex a ganadores de competencia de construcción",
+      "resumen": "Cemex Ventures anuncia a las startups ganadoras de su competencia realizada en tres continentes.",
+      "link": "https://www.reforma.com/anuncia-cemex-a-ganadores-de-competencia-de-construccion/ar3334928",
+      "fecha": "17 Dec 2026, 10:53 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Negociamos con EU la reducción de aranceles.- Ebrard",
-      "resumen": "El Secretario de Economía, Marcelo Ebrard, afirmó que México negocia con EU para lograr la reducción de aranceles.",
-      "link": "https://www.reforma.com/negociamos-con-eu-la-reduccion-de-aranceles-ebrard/ar3334408",
-      "fecha": "16 Dec 2026, 15:14 hrs"
+      "titulo": "Alcanzan criptorrobos récord de 10 mil mdd en 2026",
+      "resumen": "El valor de los criptoactivos robados en ataques informáticos alcanzó los 10 mmdd este año, impulsado por el de Binance ocurrido en octubre.",
+      "link": "https://www.reforma.com/alcanzan-criptorrobos-record-de-10-mil-mdd-en-2026/ar3334867",
+      "fecha": "17 Dec 2026, 09:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Llevarán consultorios del IMSS a las empresas",
-      "resumen": "IMSS informó que lanzará un programa piloto para que trabajadores puedan tener consultas médicas en sus centros de trabajo.",
-      "link": "https://www.reforma.com/llevaran-consultorios-del-imss-a-las-empresas/ar3334406",
-      "fecha": "16 Dec 2026, 15:05 hrs"
+      "titulo": "Multa UE a TikTok con 2 mmdd  por su diseño adictivo",
+      "resumen": "La Unión Europea impusó a TikTok una cuantiosa multa de 2 mil mdd por perjudicar el bienestar de sus usuarios con sus funciones \"adictivas\".",
+      "link": "https://www.reforma.com/multa-ue-a-tiktok-con-2-mmdd-por-su-diseno-adictivo/ar3334831",
+      "fecha": "17 Dec 2026, 07:28 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Aseguran consolidación de fibras, pero serán más selectivas",
-      "resumen": "Las Fibras industriales en México entra en una nueva etapa definida por la consolidación y el crecimiento selectivo, según Moody s Local.",
-      "link": "https://www.reforma.com/aseguran-consolidacion-de-fibras-pero-seran-mas-selectivas/ar3334388",
-      "fecha": "16 Dec 2026, 14:28 hrs"
+      "titulo": "Amasa Daniela Amodei fortuna de 32 mmdd",
+      "resumen": "Con 32 mil mdd, la cofundadora y presidenta de Anthropic, Daniela Amodei, es ahora la mujer más rica de EU que ha amasado su propia fortuna.",
+      "link": "https://www.reforma.com/amasa-daniela-amodei-fortuna-de-32-mmdd/ar3334895",
+      "fecha": "17 Dec 2026, 09:58 hrs"
     }
   ]
 }
