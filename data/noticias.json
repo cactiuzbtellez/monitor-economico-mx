@@ -1,25 +1,7 @@
 {
-  "actualizado": "17/12/2026 11:04 hrs",
+  "actualizado": "17/12/2026 15:49 hrs",
   "total": 24,
   "noticias": [
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México desaprovecha trabajo de la UIF contra lavado de activos, advierte el GAFI",
-      "resumen": "En el Informe de Evaluación Mutua de México 2026, consideró que las investigaciones y condenas por lavado de activos siguen siendo limitados en relación con la magnitud de la delincuencia organizada y…",
-      "link": "https://expansion.mx/economia/2026/12/17/mexico-desaprovecha-trabajo-de-la-uif-contra-lavado-de-activos-advierte-el-gafi",
-      "fecha": "17 Dec 2026, 08:12 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Los mayores salarios y la depreciación del peso presionarán la inflación en 2027",
-      "resumen": "Incrementos en combustibles por tensiones geopolíticas y el fenómeno meteorológico del \"Súper Niño\" complicarán que el Banco de México alcance la meta de inflación de 3% al cierre del próximo año.",
-      "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
-      "fecha": "17 Dec 2026, 05:50 hrs"
-    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -73,6 +55,24 @@
       "resumen": "Un peso más débil ante el dólar, deja mayores pagos por la deuda, y la necesidad de estímulos a la gasolina, pero también vislumbra remanentes de Banxico, que pueden dar un pequeño respiro a las finan…",
       "link": "https://expansion.mx/economia/2026/12/16/dolar-caro-presion-finanzas-publicas-shcp-2027",
       "fecha": "16 Dec 2026, 05:50 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Retiros por desempleo en Afores crecen 26% entre enero y noviembre, informó Consar",
+      "resumen": "Las plusvalías mantienen su buen desempeño al ubicarse en 718,349 millones de pesos, pese a la volatilidad de los mercados",
+      "link": "https://expansion.mx/economia/2026/12/15/retiros-por-desempleo-en-afores-crecen-26-entre-enero-y-noviembre-informo-consar",
+      "fecha": "15 Dec 2026, 16:52 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Greer ve cerca un pacto sobre acero y autos mientras perfila otro arancel a México",
+      "resumen": "El representante comercial de EU adelantó que habrá más reuniones con México esta semana, después de que el G20 cerrara sin un anuncio arancelario.",
+      "link": "https://expansion.mx/economia/2026/12/15/greer-acuerdo-arancelario-mexico-posible-nuevo-arancel",
+      "fecha": "15 Dec 2026, 15:12 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,73 +150,73 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sugieren a México reforzar lucha contra lavado de dinero",
-      "resumen": "México debe redoblar esfuerzos frente a los riesgos de lavado de capitales del crimen organizado y la corrupción, sugirió el GAFI.",
-      "link": "https://www.reforma.com/sugieren-a-mexico-reforzar-lucha-contra-lavado-de-dinero/ar3334891",
-      "fecha": "17 Dec 2026, 09:58 hrs"
+      "titulo": "Dejan tasa en 6.25% y prevén mantenerla 'tiempo prolongado'",
+      "resumen": "En su última decisión de 2026, el Banco de México mantuvo su tasa de interés de referencia en 6.25 por ciento.",
+      "link": "https://www.reforma.com/dejan-tasa-en-6-25-y-preven-mantenerla-tiempo-prolongado/ar3335022",
+      "fecha": "17 Dec 2026, 13:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suspenderá SAT servicios el 25 de diciembre y el 1 de enero",
-      "resumen": "El SAT informó que el próximo 25 de diciembre de 2026 y el 1 de enero de 2027 no habrá servicio de atención presencial en sus oficinas.",
-      "link": "https://www.reforma.com/suspendera-sat-servicios-el-25-de-diciembre-y-el-1-de-enero/ar3334933",
-      "fecha": "17 Dec 2026, 11:00 hrs"
+      "titulo": "Marcó Heath cierre  en Banxico con disidencia en voto",
+      "resumen": "Jonathan Heath marcó una disidencia en el último voto de política monetaria de 2026, destacaron especialistas de Skandia y Bankaool.",
+      "link": "https://www.reforma.com/marco-heath-cierre-en-banxico-con-disidencia-en-voto/ar3335138",
+      "fecha": "17 Dec 2026, 15:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Iguala Tomás Milmo Santos oferta de Flo Networks por Axtel",
-      "resumen": "4 Tech Plus, de Tomás Milmo Santos, ha igualado la oferta que su competidor Flo Networks lanzó hace apenas dos días por Axtel.",
-      "link": "https://www.reforma.com/iguala-tomas-milmo-santos-oferta-de-flo-networks-por-axtel/ar3334844",
-      "fecha": "17 Dec 2026, 08:03 hrs"
+      "titulo": "Señala Concamin los grandes adeudos del Gobierno",
+      "resumen": "Concamin señaló que el Gobierno mantiene adeudos cuantiosos con farmacéuticas y con proveedores de Pemex.",
+      "link": "https://www.reforma.com/senala-concamin-los-grandes-adeudos-del-gobierno/ar3335081",
+      "fecha": "17 Dec 2026, 14:32 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Baja dólar a $19.86 antes de la decisión de Banxico",
-      "resumen": "El tipo de cambio cotiza en $19.86 por dólar, con un alza de 0.57% para el peso respecto al miércoles, cuando llegó a rebasar los $20.",
-      "link": "https://www.reforma.com/baja-dolar-a-19-86-antes-de-la-decision-de-banxico/ar3334848",
-      "fecha": "17 Dec 2026, 08:39 hrs"
+      "titulo": "Posibles aranceles a México responderían a presencia china",
+      "resumen": "Los posibles aranceles que EU le pondría a México por la Sección 301, responderían a la presencia china en manufactura, dijo la Amsoc.",
+      "link": "https://www.reforma.com/posibles-aranceles-a-mexico-responderian-a-presencia-china/ar3334988",
+      "fecha": "17 Dec 2026, 12:21 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Anuncia Cemex a ganadores de competencia de construcción",
-      "resumen": "Cemex Ventures anuncia a las startups ganadoras de su competencia realizada en tres continentes.",
-      "link": "https://www.reforma.com/anuncia-cemex-a-ganadores-de-competencia-de-construccion/ar3334928",
-      "fecha": "17 Dec 2026, 10:53 hrs"
+      "titulo": "Reafirman ABM y SHCP lucha contra el lavado de dinero",
+      "resumen": "La ABM y SHCP reafirmaron compromiso contra el lavado de dinero, después de que México obtuvo un resultado de 'seguimiento intensificado'.",
+      "link": "https://www.reforma.com/reafirman-abm-y-shcp-lucha-contra-el-lavado-de-dinero/ar3334945",
+      "fecha": "17 Dec 2026, 11:30 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Alcanzan criptorrobos récord de 10 mil mdd en 2026",
-      "resumen": "El valor de los criptoactivos robados en ataques informáticos alcanzó los 10 mmdd este año, impulsado por el de Binance ocurrido en octubre.",
-      "link": "https://www.reforma.com/alcanzan-criptorrobos-record-de-10-mil-mdd-en-2026/ar3334867",
-      "fecha": "17 Dec 2026, 09:08 hrs"
+      "titulo": "Celebra AC 25 años de cotizar en BMV",
+      "resumen": "Arca Continental conmemoró 25 años como empresa pública con un campanazo en la Bolsa Mexicana de Valores (BMV).",
+      "link": "https://www.reforma.com/celebra-ac-25-anos-de-cotizar-en-bmv/ar3335144",
+      "fecha": "17 Dec 2026, 15:36 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Multa UE a TikTok con 2 mmdd  por su diseño adictivo",
-      "resumen": "La Unión Europea impusó a TikTok una cuantiosa multa de 2 mil mdd por perjudicar el bienestar de sus usuarios con sus funciones \"adictivas\".",
-      "link": "https://www.reforma.com/multa-ue-a-tiktok-con-2-mmdd-por-su-diseno-adictivo/ar3334831",
-      "fecha": "17 Dec 2026, 07:28 hrs"
+      "titulo": "Analiza Petrobras datos sísmicos del Golfo de México",
+      "resumen": "Petrobras está analizando datos sísmicos del Golfo de México, como parte de una posible asociación con Pemex, dijo CEO de la petrolera.",
+      "link": "https://www.reforma.com/analiza-petrobras-datos-sismicos-del-golfo-de-mexico/ar3334958",
+      "fecha": "17 Dec 2026, 11:37 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Amasa Daniela Amodei fortuna de 32 mmdd",
-      "resumen": "Con 32 mil mdd, la cofundadora y presidenta de Anthropic, Daniela Amodei, es ahora la mujer más rica de EU que ha amasado su propia fortuna.",
-      "link": "https://www.reforma.com/amasa-daniela-amodei-fortuna-de-32-mmdd/ar3334895",
-      "fecha": "17 Dec 2026, 09:58 hrs"
+      "titulo": "Cierran mercados de EU con fuerte avance; Nasdaq sube 4.14%",
+      "resumen": "El Nasdaq ganaba alrededor del 4%, impulsado por Nvidia; el S&amp;P 500 subía un 3%, mientras que el Dow Jones sumaba mil 002 puntos, o 2.1%.",
+      "link": "https://www.reforma.com/cierran-mercados-de-eu-con-fuerte-avance-nasdaq-sube-4-14/ar3335009",
+      "fecha": "17 Dec 2026, 12:46 hrs"
     }
   ]
 }
