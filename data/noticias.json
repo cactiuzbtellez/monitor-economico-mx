@@ -1,5 +1,5 @@
 {
-  "actualizado": "18/12/2026 13:30 hrs",
+  "actualizado": "18/12/2026 17:21 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,24 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
+      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales presionará a concesionarias poco rentables, lo que podría dejar a algunas regiones sin puntos cercanos d…",
+      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
+      "fecha": "18 Dec 2026, 05:34 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
+      "resumen": "La aerolínea conectará al AICM con Atlanta, Newark, Phoenix, Seattle, Salt Lake City y Portland. Las nuevas operaciones comenzarán el próximo año.",
+      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
+      "fecha": "17 Dec 2026, 19:20 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "Farmacias Similares invertirá cerca de 1,000 mdp para triplicar la capacidad de producción de Laboratorios Best",
       "resumen": "La nueva planta estará ubicada en Chalco y abrirá la posibilidad de exportar medicamentos a Estados Unidos.",
       "link": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
@@ -129,40 +147,49 @@
       "fecha": "17 Dec 2026, 11:24 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
-      "resumen": "La matriz española recibirá 100 millones de dólares en efectivo y financiará los 309 millones restantes mediante un crédito puente con vencimiento máximo de 24 meses.",
-      "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
-      "fecha": "16 Dec 2026, 17:02 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
-      "resumen": "Las empresas de Carlos Slim reorientaron parte de sus inversiones hacia infraestructura, telecomunicaciones y energía, con operaciones que modificaron su portafolio de negocios.",
-      "link": "https://expansion.mx/empresas/2026/12/16/carlos-slim-compras-empresas-petroleo-mexico-2026",
-      "fecha": "16 Dec 2026, 16:47 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Refrendan SHCP y SAT certeza fiscal a inversionistas",
+      "resumen": "SHCP y el SAT reafirmar su compromiso de dar certeza fiscal a contribuyentes y fortalcer la confianza de los inversores.",
+      "link": "https://www.reforma.com/refrendan-shcp-y-sat-certeza-fiscal-a-inversionistas/ar3335782",
+      "fecha": "18 Dec 2026, 16:00 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Presenta SHCP el Plan Anual de Financiamiento 2027",
-      "resumen": "La SHCP presentó el Plan Anual de Financiamiento 2027; prioriza la emisión de deuda del Gobierno federal en el mercado interno a tasa fija.",
-      "link": "https://www.reforma.com/presenta-shcp-el-plan-anual-de-financiamiento-2027/ar3335620",
-      "fecha": "18 Dec 2026, 11:20 hrs"
+      "titulo": "Cierra dólar en $20.11; prevén que siga subiendo",
+      "resumen": "Al cierre de la jornada, el tipo de cambio cotizaba en $20.11 por dólar, con una pérdida de 1.08% para la moneda mexicana frente al jueves.",
+      "link": "https://www.reforma.com/cierra-dolar-en-20-11-preven-que-siga-subiendo/ar3335773",
+      "fecha": "18 Dec 2026, 15:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Concluye auditoría aérea, darán resultados en marzo de 2027",
-      "resumen": "La FAA de EU concluyó la auditoría del IASA, realizados en México del 16 al 18 de diciembre de 2026; los resultados estarán en marzo.",
-      "link": "https://www.reforma.com/concluye-auditoria-aerea-daran-resultados-en-marzo-de-2027/ar3335683",
+      "titulo": "Les alcanzan apenas sus ingresos a 6 de cada 10 mexicanos",
+      "resumen": "A seis de cada 10 adultos apenas les alcanza para cubrir sus necesidades y más de la mitad de los hogares tiene alguna deuda.",
+      "link": "https://www.reforma.com/les-alcanzan-apenas-sus-ingresos-a-6-de-cada-10-mexicanos/ar3335707",
+      "fecha": "18 Dec 2026, 14:12 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Concluye FAA auditoría a México; darán resultados en marzo",
+      "resumen": "La FAA de EU concluyó la auditoría del IASA, realizada en México del 16 al 18 de diciembre de 2026; los resultados estarán en marzo de 2027.",
+      "link": "https://www.reforma.com/concluye-faa-auditoria-a-mexico-daran-resultados-en-marzo/ar3335683",
       "fecha": "18 Dec 2026, 12:57 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Facilitan incorporación fiscal de migrantes y refugiados",
+      "resumen": "Con simplificación de trámites el SAT facilita la incorporación fiscal de migrantes para que puedan integrarse a la economía formal.",
+      "link": "https://www.reforma.com/facilitan-incorporacion-fiscal-de-migrantes-y-refugiados/ar3335690",
+      "fecha": "18 Dec 2026, 14:12 hrs"
     },
     {
       "fuente": "Reforma",
@@ -177,15 +204,6 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cotiza dólar en $20 tras pausa de Banxico",
-      "resumen": "El tipo de cambio se negocia en $20.00 por dólar, con una pérdida de un 0.49% para la moneda mexicana frente a los $19.90 del jueves.",
-      "link": "https://www.reforma.com/cotiza-dolar-en-20-tras-pausa-de-banxico/ar3335556",
-      "fecha": "18 Dec 2026, 08:46 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
       "titulo": "Regresa Palacio de Hierro al mercado de deuda tras 4 años",
       "resumen": "Con más de cuatro años sin emitir deuda bursátil, Grupo Palacio de Hierro regresó al mercado de valores mexicano.",
       "link": "https://www.reforma.com/regresa-palacio-de-hierro-al-mercado-de-deuda-tras-4-anos/ar3335675",
@@ -195,28 +213,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Crece 2.8% actividad económica de México en noviembre",
-      "resumen": "La actividad económica de México se expandió un 2.8% en noviembre en relación a igual mes del año anterior, según el Inegi.",
-      "link": "https://www.reforma.com/crece-2-8-actividad-economica-de-mexico-en-noviembre/ar3335544",
-      "fecha": "18 Dec 2026, 08:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Alta inflación exige más restricción monetaria.- Fed de NY",
-      "resumen": "El presidente de la Reserva Federal de Nueva York, Williams, dijo que la alta inflación probablemente requerirá tasas de interés más altas.",
-      "link": "https://www.reforma.com/alta-inflacion-exige-mas-restriccion-monetaria-fed-de-ny/ar3335588",
-      "fecha": "18 Dec 2026, 10:14 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Generaría NL 60 mil empleos en 2026",
-      "resumen": "Coparmex estimó que el Estado cierre el 2026 con la generación de alrededor de 60 mil empleos formales, en comparación con el año anterior.",
-      "link": "https://www.reforma.com/generaria-nl-60-mil-empleos-en-2026/ar3335437",
-      "fecha": "18 Dec 2026, 07:02 hrs"
+      "titulo": "Logra demanda mejor resultado en 5 años; crece 6.65%",
+      "resumen": "En el País, la demanda global de bienes y servicios aumentó 6.65% en los primeros nueve meses de 2026.",
+      "link": "https://www.reforma.com/logra-demanda-mejor-resultado-en-5-anos-crece-6-65/ar3335711",
+      "fecha": "18 Dec 2026, 14:12 hrs"
     }
   ]
 }
