@@ -1,7 +1,25 @@
 {
-  "actualizado": "18/12/2026 01:47 hrs",
+  "actualizado": "18/12/2026 08:42 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La crisis de precios en los seguros médicos obliga a las aseguradoras a reinventar sus pólizas",
+      "resumen": "Ante el aumento de las cancelaciones, aseguradoras buscan ofrecer alternativas que permitan a sus clientes conservar la protección médica, aunque esto implique modificar las condiciones bajo las cuale…",
+      "link": "https://expansion.mx/economia/2026/12/18/la-crisis-de-precios-en-los-seguros-medicos-obliga-a-las-aseguradoras-a-reinventar-sus-polizas",
+      "fecha": "18 Dec 2026, 05:50 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Fernando Chico Pardo será distinguido con un premio internacional por su apoyo al arte y la cultura",
+      "resumen": "El empresario mexicano recibirá el reconocimiento en Madrid por impulsar el acceso de más personas al patrimonio artístico y cultural de Banamex.",
+      "link": "https://expansion.mx/economia/2026/12/17/fernando-chico-pardo-reconocimiento-internacional-arte",
+      "fecha": "17 Dec 2026, 17:18 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -58,21 +76,39 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "AMIS rechaza investigación de Comisión Nacional Antimonopolio; niega barreras de competencia en gastos médicos",
-      "resumen": "Norma Alicia Rosas, directora general de la AMIS, dijo que existen cerca de 40 compañías que ofrecen gastos médicos y salud",
-      "link": "https://expansion.mx/economia/2026/12/16/amis-rechaza-investigacion-de-comision-nacional-antimonopolio-niega-barreras-de-competencia-en-gastos-medicos",
-      "fecha": "16 Dec 2026, 14:14 hrs"
+      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
+      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales presionará a concesionarias poco rentables, lo que podría dejar a algunas regiones sin puntos cercanos d…",
+      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
+      "fecha": "18 Dec 2026, 05:34 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México va por una rebanada del negocio de los chips en Arizona",
-      "resumen": "Marcelo Ebrard encabezó en Phoenix la firma de un convenio que prevé identificar proveedores y formar técnicos para la industria de semiconductores.",
-      "link": "https://expansion.mx/economia/2026/12/16/mexico-negocio-chips-arizona",
-      "fecha": "16 Dec 2026, 12:44 hrs"
+      "titulo": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
+      "resumen": "La aerolínea conectará al AICM con Atlanta, Newark, Phoenix, Seattle, Salt Lake City y Portland. Las nuevas operaciones comenzarán el próximo año.",
+      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
+      "fecha": "17 Dec 2026, 19:20 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Farmacias Similares invertirá cerca de 1,000 mdp para triplicar la capacidad de producción de Laboratorios Best",
+      "resumen": "La nueva planta estará ubicada en Chalco y abrirá la posibilidad de exportar medicamentos a Estados Unidos.",
+      "link": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
+      "fecha": "17 Dec 2026, 17:44 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Tomás Milmo iguala la oferta de Flō Networks para recuperar el control de Axtel",
+      "resumen": "A través de 4 Tech Plus, el empresario elevó su oferta a 4.25 pesos por CPO, con lo que igualó la propuesta de Flō Networks, que también busca tomar el control de la compañía.",
+      "link": "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel",
+      "fecha": "17 Dec 2026, 16:35 hrs"
     },
     {
       "fuente": "Expansión",
@@ -111,112 +147,76 @@
       "fecha": "17 Dec 2026, 11:24 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
-      "resumen": "La matriz española recibirá 100 millones de dólares en efectivo y financiará los 309 millones restantes mediante un crédito puente con vencimiento máximo de 24 meses.",
-      "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
-      "fecha": "16 Dec 2026, 17:02 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
-      "resumen": "Las empresas de Carlos Slim reorientaron parte de sus inversiones hacia infraestructura, telecomunicaciones y energía, con operaciones que modificaron su portafolio de negocios.",
-      "link": "https://expansion.mx/empresas/2026/12/16/carlos-slim-compras-empresas-petroleo-mexico-2026",
-      "fecha": "16 Dec 2026, 16:47 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Pemex podrá refinar más petróleo del que producirá en 2027 y tendrá que buscar crudo fuera de sus pozos",
-      "resumen": "Los esfuerzos por incrementar la capacidad de las refinerías del país para producir más combustibles no tendrá resultados si la producción de petróleo crudo del país no es suficiente para alimentar a …",
-      "link": "https://expansion.mx/empresas/2026/12/16/pemex-capacidad-refinar-mas-petroleo-del-que-producira-2027",
-      "fecha": "16 Dec 2026, 14:49 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "¿Haces home office? En 2027 tu empresa deberá registrar tus horarios de entrada y salida, incluso desde casa",
-      "resumen": "El registro de horarios arrancará en 2027 para las grandes empresas y se extenderá hasta 2030 para las empresas que tienen menos de 50 empleados",
-      "link": "https://expansion.mx/empresas/2026/12/16/registro-electronico-de-trabajadores-home-office",
-      "fecha": "16 Dec 2026, 11:03 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Está en 'veremos' 47% de la inversión",
+      "resumen": "De anuncios de inversión que se han hecho de enero de 2023 a septiembre de 2026, 46.7% se encuentra sin avance.",
+      "link": "https://www.reforma.com/esta-en-veremos-47-de-la-inversion/ar3335444",
+      "fecha": "18 Dec 2026, 07:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Dejan tasa en 6.25% y prevén mantenerla 'tiempo prolongado'",
-      "resumen": "En su última decisión de 2026, el Banco de México mantuvo su tasa de interés de referencia en 6.25 por ciento.",
-      "link": "https://www.reforma.com/dejan-tasa-en-6-25-y-preven-mantenerla-tiempo-prolongado/ar3335022",
-      "fecha": "17 Dec 2026, 13:02 hrs"
+      "titulo": "Aumenta Banxico expectativas de inflación",
+      "resumen": "Banxico dijo que el proceso desinflacionario ha continuado y aumentó las expectativas de la inflación general para el cierre de 2026 y 2027.",
+      "link": "https://www.reforma.com/aumenta-banxico-expectativas-de-inflacion/ar3335423",
+      "fecha": "18 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Marcó Heath cierre  en Banxico con disidencia en voto",
-      "resumen": "Jonathan Heath marcó una disidencia en el último voto de política monetaria de 2026, destacaron especialistas de Skandia y Bankaool.",
-      "link": "https://www.reforma.com/marco-heath-cierre-en-banxico-con-disidencia-en-voto/ar3335138",
-      "fecha": "17 Dec 2026, 15:40 hrs"
+      "titulo": "Crece 2.8% actividad económica de México en noviembre",
+      "resumen": "La actividad económica de México se expandió un 2.8% en noviembre en relación a igual mes del año anterior, según el Inegi.",
+      "link": "https://www.reforma.com/crece-2-8-actividad-economica-de-mexico-en-noviembre/ar3335544",
+      "fecha": "18 Dec 2026, 08:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Señala Concamin los grandes adeudos del Gobierno",
-      "resumen": "Concamin señaló que el Gobierno mantiene adeudos cuantiosos con farmacéuticas y con proveedores de Pemex.",
-      "link": "https://www.reforma.com/senala-concamin-los-grandes-adeudos-del-gobierno/ar3335081",
-      "fecha": "17 Dec 2026, 14:32 hrs"
+      "titulo": "Sigue puja por Axtel;  sube Flo Networks oferta",
+      "resumen": "Transtelco X, holding de Flo Networks, volvió a elevar su oferta por Axtel un día después de que su rival 4 Tech Plus igualara la anterior.",
+      "link": "https://www.reforma.com/sigue-puja-por-axtel-sube-flo-networks-oferta/ar3335549",
+      "fecha": "18 Dec 2026, 08:20 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Posibles aranceles a México responderían a presencia china",
-      "resumen": "Los posibles aranceles que EU le pondría a México por la Sección 301, responderían a la presencia china en manufactura, dijo la Amsoc.",
-      "link": "https://www.reforma.com/posibles-aranceles-a-mexico-responderian-a-presencia-china/ar3334988",
-      "fecha": "17 Dec 2026, 12:21 hrs"
+      "titulo": "Aplicaría EU arancel por deuda hídrica",
+      "resumen": "EU avanza en la creación de un grupo que tendrá como objetivo evaluar posibles sanciones comerciales contra México  deuda hídrica.",
+      "link": "https://www.reforma.com/aplicaria-eu-arancel-por-deuda-hidrica/ar3335446",
+      "fecha": "18 Dec 2026, 07:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reafirman ABM y SHCP lucha contra el lavado de dinero",
-      "resumen": "La ABM y SHCP reafirmaron compromiso contra el lavado de dinero, después de que México obtuvo un resultado de 'seguimiento intensificado'.",
-      "link": "https://www.reforma.com/reafirman-abm-y-shcp-lucha-contra-el-lavado-de-dinero/ar3334945",
-      "fecha": "17 Dec 2026, 11:30 hrs"
+      "titulo": "Registro digital no quita flexibilidad al empleo.- STPS",
+      "resumen": "Obligación de registrar la duración de la jornada laboral no le quita flexibilidad, aseguró STPS.",
+      "link": "https://www.reforma.com/registro-digital-no-quita-flexibilidad-al-empleo-stps/ar3335409",
+      "fecha": "18 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Celebra AC 25 años de cotizar en BMV",
-      "resumen": "Arca Continental conmemoró 25 años como empresa pública con un campanazo en la Bolsa Mexicana de Valores (BMV).",
-      "link": "https://www.reforma.com/celebra-ac-25-anos-de-cotizar-en-bmv/ar3335144",
-      "fecha": "17 Dec 2026, 15:36 hrs"
+      "titulo": "Reta acreditar vínculos el hospedaje en hoteles",
+      "resumen": "Hoteles deberán exigir papeles que acrediten parentesco o custodia de menores y negar el hospedaje si no se prueba, advierten abogados.",
+      "link": "https://www.reforma.com/reta-acreditar-vinculos-el-hospedaje-en-hoteles/ar3335389",
+      "fecha": "18 Dec 2026, 05:01 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Analiza Petrobras datos sísmicos del Golfo de México",
-      "resumen": "Petrobras está analizando datos sísmicos del Golfo de México, como parte de una posible asociación con Pemex, dijo CEO de la petrolera.",
-      "link": "https://www.reforma.com/analiza-petrobras-datos-sismicos-del-golfo-de-mexico/ar3334958",
-      "fecha": "17 Dec 2026, 11:37 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cierran mercados de EU con fuerte avance; Nasdaq sube 4.14%",
-      "resumen": "El Nasdaq ganaba alrededor del 4%, impulsado por Nvidia; el S&amp;P 500 subía un 3%, mientras que el Dow Jones sumaba mil 002 puntos, o 2.1%.",
-      "link": "https://www.reforma.com/cierran-mercados-de-eu-con-fuerte-avance-nasdaq-sube-4-14/ar3335009",
-      "fecha": "17 Dec 2026, 12:46 hrs"
+      "titulo": "Generaría NL 60 mil empleos en 2026",
+      "resumen": "Coparmex estimó que el Estado cierre el 2026 con la generación de alrededor de 60 mil empleos formales, en comparación con el año anterior.",
+      "link": "https://www.reforma.com/generaria-nl-60-mil-empleos-en-2026/ar3335437",
+      "fecha": "18 Dec 2026, 07:02 hrs"
     }
   ]
 }
