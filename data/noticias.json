@@ -1,5 +1,5 @@
 {
-  "actualizado": "18/12/2026 08:42 hrs",
+  "actualizado": "18/12/2026 13:30 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,24 +78,6 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
-      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales presionará a concesionarias poco rentables, lo que podría dejar a algunas regiones sin puntos cercanos d…",
-      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
-      "fecha": "18 Dec 2026, 05:34 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
-      "resumen": "La aerolínea conectará al AICM con Atlanta, Newark, Phoenix, Seattle, Salt Lake City y Portland. Las nuevas operaciones comenzarán el próximo año.",
-      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
-      "fecha": "17 Dec 2026, 19:20 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
       "titulo": "Farmacias Similares invertirá cerca de 1,000 mdp para triplicar la capacidad de producción de Laboratorios Best",
       "resumen": "La nueva planta estará ubicada en Chalco y abrirá la posibilidad de exportar medicamentos a Estados Unidos.",
       "link": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
@@ -147,22 +129,67 @@
       "fecha": "17 Dec 2026, 11:24 hrs"
     },
     {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Está en 'veremos' 47% de la inversión",
-      "resumen": "De anuncios de inversión que se han hecho de enero de 2023 a septiembre de 2026, 46.7% se encuentra sin avance.",
-      "link": "https://www.reforma.com/esta-en-veremos-47-de-la-inversion/ar3335444",
-      "fecha": "18 Dec 2026, 07:02 hrs"
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
+      "resumen": "La matriz española recibirá 100 millones de dólares en efectivo y financiará los 309 millones restantes mediante un crédito puente con vencimiento máximo de 24 meses.",
+      "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
+      "fecha": "16 Dec 2026, 17:02 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
+      "resumen": "Las empresas de Carlos Slim reorientaron parte de sus inversiones hacia infraestructura, telecomunicaciones y energía, con operaciones que modificaron su portafolio de negocios.",
+      "link": "https://expansion.mx/empresas/2026/12/16/carlos-slim-compras-empresas-petroleo-mexico-2026",
+      "fecha": "16 Dec 2026, 16:47 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Aumenta Banxico expectativas de inflación",
-      "resumen": "Banxico dijo que el proceso desinflacionario ha continuado y aumentó las expectativas de la inflación general para el cierre de 2026 y 2027.",
-      "link": "https://www.reforma.com/aumenta-banxico-expectativas-de-inflacion/ar3335423",
-      "fecha": "18 Dec 2026, 05:01 hrs"
+      "titulo": "Presenta SHCP el Plan Anual de Financiamiento 2027",
+      "resumen": "La SHCP presentó el Plan Anual de Financiamiento 2027; prioriza la emisión de deuda del Gobierno federal en el mercado interno a tasa fija.",
+      "link": "https://www.reforma.com/presenta-shcp-el-plan-anual-de-financiamiento-2027/ar3335620",
+      "fecha": "18 Dec 2026, 11:20 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Concluye auditoría aérea, darán resultados en marzo de 2027",
+      "resumen": "La FAA de EU concluyó la auditoría del IASA, realizados en México del 16 al 18 de diciembre de 2026; los resultados estarán en marzo.",
+      "link": "https://www.reforma.com/concluye-auditoria-aerea-daran-resultados-en-marzo-de-2027/ar3335683",
+      "fecha": "18 Dec 2026, 12:57 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Reitera 4 Tech Plus compromiso de largo plazo por Axtel",
+      "resumen": "4 Tech Plus, vehículo de inversión de Tomás Milmo Santos, dijo que su compromiso con Axtel es de largo plazo y su inversión es estratégica.",
+      "link": "https://www.reforma.com/reitera-4-tech-plus-compromiso-de-largo-plazo-por-axtel/ar3335665",
+      "fecha": "18 Dec 2026, 12:32 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cotiza dólar en $20 tras pausa de Banxico",
+      "resumen": "El tipo de cambio se negocia en $20.00 por dólar, con una pérdida de un 0.49% para la moneda mexicana frente a los $19.90 del jueves.",
+      "link": "https://www.reforma.com/cotiza-dolar-en-20-tras-pausa-de-banxico/ar3335556",
+      "fecha": "18 Dec 2026, 08:46 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Regresa Palacio de Hierro al mercado de deuda tras 4 años",
+      "resumen": "Con más de cuatro años sin emitir deuda bursátil, Grupo Palacio de Hierro regresó al mercado de valores mexicano.",
+      "link": "https://www.reforma.com/regresa-palacio-de-hierro-al-mercado-de-deuda-tras-4-anos/ar3335675",
+      "fecha": "18 Dec 2026, 12:41 hrs"
     },
     {
       "fuente": "Reforma",
@@ -177,37 +204,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sigue puja por Axtel;  sube Flo Networks oferta",
-      "resumen": "Transtelco X, holding de Flo Networks, volvió a elevar su oferta por Axtel un día después de que su rival 4 Tech Plus igualara la anterior.",
-      "link": "https://www.reforma.com/sigue-puja-por-axtel-sube-flo-networks-oferta/ar3335549",
-      "fecha": "18 Dec 2026, 08:20 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Aplicaría EU arancel por deuda hídrica",
-      "resumen": "EU avanza en la creación de un grupo que tendrá como objetivo evaluar posibles sanciones comerciales contra México  deuda hídrica.",
-      "link": "https://www.reforma.com/aplicaria-eu-arancel-por-deuda-hidrica/ar3335446",
-      "fecha": "18 Dec 2026, 07:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Registro digital no quita flexibilidad al empleo.- STPS",
-      "resumen": "Obligación de registrar la duración de la jornada laboral no le quita flexibilidad, aseguró STPS.",
-      "link": "https://www.reforma.com/registro-digital-no-quita-flexibilidad-al-empleo-stps/ar3335409",
-      "fecha": "18 Dec 2026, 05:01 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Reta acreditar vínculos el hospedaje en hoteles",
-      "resumen": "Hoteles deberán exigir papeles que acrediten parentesco o custodia de menores y negar el hospedaje si no se prueba, advierten abogados.",
-      "link": "https://www.reforma.com/reta-acreditar-vinculos-el-hospedaje-en-hoteles/ar3335389",
-      "fecha": "18 Dec 2026, 05:01 hrs"
+      "titulo": "Alta inflación exige más restricción monetaria.- Fed de NY",
+      "resumen": "El presidente de la Reserva Federal de Nueva York, Williams, dijo que la alta inflación probablemente requerirá tasas de interés más altas.",
+      "link": "https://www.reforma.com/alta-inflacion-exige-mas-restriccion-monetaria-fed-de-ny/ar3335588",
+      "fecha": "18 Dec 2026, 10:14 hrs"
     },
     {
       "fuente": "Reforma",
