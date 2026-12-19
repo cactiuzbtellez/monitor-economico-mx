@@ -1,7 +1,16 @@
 {
-  "actualizado": "19/12/2026 04:28 hrs",
+  "actualizado": "19/12/2026 09:41 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Hacienda tendrá su Navidad: cobrará 100% del IEPS a la gasolina Magna y Premium",
+      "resumen": "Durante la penúltima semana del año, la dependencia cobrará 6.70 pesos por cada litro de la regular y 5.65 pesos por litro de la roja",
+      "link": "https://expansion.mx/economia/2026/12/18/hacienda-tendra-su-navidad-cobrara-100-del-ieps-a-la-gasolina-magna-y-premium",
+      "fecha": "18 Dec 2026, 17:59 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México desaprovecha trabajo de la UIF contra lavado de activos, advierte el GAFI",
-      "resumen": "En el Informe de Evaluación Mutua de México 2026, consideró que las investigaciones y condenas por lavado de activos siguen siendo limitados en relación con la magnitud de la delincuencia organizada y…",
-      "link": "https://expansion.mx/economia/2026/12/17/mexico-desaprovecha-trabajo-de-la-uif-contra-lavado-de-activos-advierte-el-gafi",
-      "fecha": "17 Dec 2026, 08:12 hrs"
+      "titulo": "MAJA Sportswear comienza su internacionalización en Guatemala",
+      "resumen": "La marca mexicana abrió un establecimiento de 280 metros cuadrados en Ciudad de Guatemala y ya analiza nuevas ubicaciones para ampliar su presencia en el país.",
+      "link": "https://expansion.mx/empresas/2026/12/18/maja-sportswear-expansion-internacional-guatemala",
+      "fecha": "18 Dec 2026, 17:47 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,13 +147,31 @@
       "fecha": "17 Dec 2026, 17:44 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Tomás Milmo iguala la oferta de Flō Networks para recuperar el control de Axtel",
-      "resumen": "A través de 4 Tech Plus, el empresario elevó su oferta a 4.25 pesos por CPO, con lo que igualó la propuesta de Flō Networks, que también busca tomar el control de la compañía.",
-      "link": "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel",
-      "fecha": "17 Dec 2026, 16:35 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Ultima Congreso de EU prohibición a autos chinos",
+      "resumen": "El Congreso de EU aprobó prohibir por 15 años los autos chinos, como los de BYD y vetar a firmas con capital chino mayor a 25%.",
+      "link": "https://www.reforma.com/ultima-congreso-de-eu-prohibicion-a-autos-chinos/ar3335966",
+      "fecha": "19 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Avanza construcción frente a 2025, pero pierde impulso",
+      "resumen": "El valor de producción de las constructoras creció 9.6% anual en octubre, pero cayó 2.7% mensual, su mayor retroceso desde agosto de 2025",
+      "link": "https://www.reforma.com/avanza-construccion-frente-a-2025-pero-pierde-impulso/ar3335942",
+      "fecha": "19 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Adquirirá Xignux 5.5% de Nexans",
+      "resumen": "Nexans modificó la estructura de financiamiento para comprar Viakable y ahora Xignux invertirá 350 millones de euros en la empresa francesa.",
+      "link": "https://www.reforma.com/adquirira-xignux-5-5-de-nexans/ar3335757",
+      "fecha": "19 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
@@ -190,33 +217,6 @@
       "resumen": "En el País, la demanda global de bienes y servicios aumentó 6.65 por ciento en los primeros nueve meses de 2026.",
       "link": "https://www.reforma.com/logra-demanda-mejor-resultado-en-5-anos-crece-6-65/ar3335711",
       "fecha": "18 Dec 2026, 14:12 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Les alcanzan apenas sus ingresos a 6 de cada 10 mexicanos",
-      "resumen": "A seis de cada 10 adultos apenas les alcanza para cubrir sus necesidades y más de la mitad de los hogares tiene alguna deuda.",
-      "link": "https://www.reforma.com/les-alcanzan-apenas-sus-ingresos-a-6-de-cada-10-mexicanos/ar3335707",
-      "fecha": "18 Dec 2026, 14:12 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Facilitan incorporación fiscal de migrantes y refugiados",
-      "resumen": "Con simplificación de trámites el SAT facilita la incorporación fiscal de migrantes para que puedan integrarse a la economía formal.",
-      "link": "https://www.reforma.com/facilitan-incorporacion-fiscal-de-migrantes-y-refugiados/ar3335690",
-      "fecha": "18 Dec 2026, 14:12 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Concluye FAA auditoría a México; darán resultados en marzo",
-      "resumen": "La FAA de EU concluyó la auditoría del IASA, realizada en México del 16 al 18 de diciembre de 2026; los resultados estarán en marzo de 2027.",
-      "link": "https://www.reforma.com/concluye-faa-auditoria-a-mexico-daran-resultados-en-marzo/ar3335683",
-      "fecha": "18 Dec 2026, 12:57 hrs"
     }
   ]
 }
