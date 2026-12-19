@@ -1,7 +1,16 @@
 {
-  "actualizado": "18/12/2026 22:01 hrs",
+  "actualizado": "19/12/2026 04:28 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Hacienda apuesta por financiarse en casa y prevé menores necesidades de deuda en 2027",
+      "resumen": "El Plan Anual de Financiamiento del próximo año contempla que la deuda pública se ubique entre 54% y 55% del PIB.",
+      "link": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027",
+      "fecha": "18 Dec 2026, 14:42 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Los mayores salarios y la depreciación del peso presionarán la inflación en 2027",
-      "resumen": "Incrementos en combustibles por tensiones geopolíticas y el fenómeno meteorológico del \"Súper Niño\" complicarán que el Banco de México alcance la meta de inflación de 3% al cierre del próximo año.",
-      "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
-      "fecha": "17 Dec 2026, 05:50 hrs"
+      "titulo": "Flō Networks mejora oferta de Tomás Milmo por Axtel con un aumento de 1,100 mdp",
+      "resumen": "Transtelco Holding, el vehículo financiero de Flō Networks, elevó a 4.65 pesos el precio por CPO de Axtel, con lo que amplió a 9.4% su ventaja frente a la oferta de 4 TechPlus, de Tomás Milmo.",
+      "link": "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel",
+      "fecha": "18 Dec 2026, 15:52 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Pemex ocupa el último lugar en transición energética frente a otras petroleras estatales como PetroChina o Saudi Aramco",
+      "resumen": "México Evalúa coloca a la petrolera en el último lugar de ocho empresas evaluadas por sus avances en transición energética; sus emisiones de gases de efecto invernadero aumentaron 22.4% entre 2013 y 2…",
+      "link": "https://expansion.mx/empresas/2026/12/18/pemex-ultimo-lugar-transicion-energetica-ocho-petroleras",
+      "fecha": "18 Dec 2026, 14:23 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Así fue el 2026 de Ollamani de Azcárraga: cedió parte del América, perdió dinero con el Mundial, pero no todo fue mal",
+      "resumen": "El año dejó cambios en su estructura de negocios, nuevas inversiones y una factura millonaria por organizar cinco partidos de la Copa del Mundo.",
+      "link": "https://expansion.mx/empresas/2026/12/18/ollamani-2026-azcarraga-america-y-estadio-banorte",
+      "fecha": "18 Dec 2026, 13:49 hrs"
     },
     {
       "fuente": "Expansión",
@@ -118,33 +145,6 @@
       "resumen": "A través de 4 Tech Plus, el empresario elevó su oferta a 4.25 pesos por CPO, con lo que igualó la propuesta de Flō Networks, que también busca tomar el control de la compañía.",
       "link": "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel",
       "fecha": "17 Dec 2026, 16:35 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "First Majestic compra Endeavour por 2,600 mdd y busca convertirse en el mayor productor de plata de México",
-      "resumen": "La transacción incorporará las minas Terronera, Guanaceví y Kolpa, además del proyecto Pitarrilla, en Durango. Los accionistas de Endeavour tendrán alrededor de 31% de participación en la compañía res…",
-      "link": "https://expansion.mx/empresas/2026/12/17/first-majestic-compra-endeavour-mayor-productor-plata-mexico",
-      "fecha": "17 Dec 2026, 14:51 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "PACCAR y Dana forman una empresa conjunta con sede en Nuevo León para fabricar componentes para camiones",
-      "resumen": "La empresa conjunta fabricará y suministrará ejes motrices y sistemas de transmisión para vehículos comerciales Kenworth y Peterbilt ensamblados en Norteamérica.",
-      "link": "https://expansion.mx/empresas/2026/12/17/paccar-kenworth-y-dana-empresa-conjunta-sede-nuevo-leon",
-      "fecha": "17 Dec 2026, 13:51 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La CNE busca regular autoconsumos ligados al huachicol: se estiman 40,000 pero menos de 5,000 quieren regularizarse",
-      "resumen": "El programa de regularización de la Comisión Nacional de Energía busca cerrar espacios al huachicol y al contrabando fiscal, pero el registro suma menos de 5,000 solicitudes a dos semanas de que concl…",
-      "link": "https://expansion.mx/empresas/2026/12/17/autoconsumos-irregulares-combustibles-cne-regularizacion",
-      "fecha": "17 Dec 2026, 12:30 hrs"
     },
     {
       "fuente": "Reforma",
