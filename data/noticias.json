@@ -1,7 +1,16 @@
 {
-  "actualizado": "18/12/2026 17:21 hrs",
+  "actualizado": "18/12/2026 22:01 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El mercado mexicano acelera la transición hacia los pagos digitales",
+      "resumen": "De acuerdo con el Global Payments Report 2026 de Global Payments, México registra un 57% del valor del e-commerce en tarjetas de crédito, débito y prepago.",
+      "link": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales",
+      "fecha": "18 Dec 2026, 13:21 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La productividad en industria electrónica en México sube 55% desde 2020",
-      "resumen": "El empleo en cómputo y electrónica creció 3.93% anual en octubre. En el conjunto de las manufacturas cayó 0.62% y sumó 44 meses por debajo del nivel de un año antes.",
-      "link": "https://expansion.mx/economia/2026/12/16/productividad-electronica-sube-productividad-mexico",
-      "fecha": "16 Dec 2026, 16:48 hrs"
+      "titulo": "¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
+      "resumen": "El nuevo dueño de la operación de Telefónica continuará operando con la marca Movistar durante cuatro años, mientras conserva el acuerdo mayorista con AT&amp;T y suma otras redes para ampliar su cober…",
+      "link": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
+      "fecha": "18 Dec 2026, 11:00 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,15 +147,6 @@
       "fecha": "17 Dec 2026, 12:30 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Telmex, Megacable, Izzi y Totalplay retiran 2,462 km de cable aéreo en la CDMX",
-      "resumen": "Las cuatro principales jugadores de internet fijo realizaron 13,613 intervenciones para retirar infraestructura en desuso, pero el siguiente desafío será coordinar con las autoridades la migración de …",
-      "link": "https://expansion.mx/empresas/2026/12/17/telmex-megacable-izzi-totalplay-retiran-cable-aereo-cdmx",
-      "fecha": "17 Dec 2026, 11:24 hrs"
-    },
-    {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
@@ -159,10 +159,37 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra dólar en $20.11; prevén que siga subiendo",
-      "resumen": "Al cierre de la jornada, el tipo de cambio cotizaba en $20.11 por dólar, con una pérdida de 1.08% para la moneda mexicana frente al jueves.",
-      "link": "https://www.reforma.com/cierra-dolar-en-20-11-preven-que-siga-subiendo/ar3335773",
+      "titulo": "Repunta dólar a $20.11, su mayor nivel desde abril de 2025",
+      "resumen": "Al cierre de la jornada, el tipo de cambio cerró con una cotización de $20.11, marcando su mejor nivel de desde abril de 2025.",
+      "link": "https://www.reforma.com/repunta-dolar-a-20-11-su-mayor-nivel-desde-abril-de-2025/ar3335773",
       "fecha": "18 Dec 2026, 15:40 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Cierra crudo Brent al alza, en 90 dólares",
+      "resumen": "El precio del barril de Brent subió un 0.40% hasta los 90.02 dólares, mientras que el West Texas Intermediate cayó un 0.32% a 81.25 dólares.",
+      "link": "https://www.reforma.com/cierra-crudo-brent-al-alza-en-90-dolares/ar3335748",
+      "fecha": "18 Dec 2026, 14:58 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Superan 'pérdidas en papel' del bitcoin los 400 mil mdd",
+      "resumen": "Inversores en bitcoin acumulan más de 400 mmdd en pérdidas no realizadas, el doble del máximo registrado en último mercado bajista en 2022.",
+      "link": "https://www.reforma.com/superan-perdidas-en-papel-del-bitcoin-los-400-mil-mdd/ar3335737",
+      "fecha": "18 Dec 2026, 14:36 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Logra demanda mejor resultado en 5 años; crece 6.65%",
+      "resumen": "En el País, la demanda global de bienes y servicios aumentó 6.65 por ciento en los primeros nueve meses de 2026.",
+      "link": "https://www.reforma.com/logra-demanda-mejor-resultado-en-5-anos-crece-6-65/ar3335711",
+      "fecha": "18 Dec 2026, 14:12 hrs"
     },
     {
       "fuente": "Reforma",
@@ -177,15 +204,6 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Concluye FAA auditoría a México; darán resultados en marzo",
-      "resumen": "La FAA de EU concluyó la auditoría del IASA, realizada en México del 16 al 18 de diciembre de 2026; los resultados estarán en marzo de 2027.",
-      "link": "https://www.reforma.com/concluye-faa-auditoria-a-mexico-daran-resultados-en-marzo/ar3335683",
-      "fecha": "18 Dec 2026, 12:57 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
       "titulo": "Facilitan incorporación fiscal de migrantes y refugiados",
       "resumen": "Con simplificación de trámites el SAT facilita la incorporación fiscal de migrantes para que puedan integrarse a la economía formal.",
       "link": "https://www.reforma.com/facilitan-incorporacion-fiscal-de-migrantes-y-refugiados/ar3335690",
@@ -195,28 +213,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reitera 4 Tech Plus compromiso de largo plazo por Axtel",
-      "resumen": "4 Tech Plus, vehículo de inversión de Tomás Milmo Santos, dijo que su compromiso con Axtel es de largo plazo y su inversión es estratégica.",
-      "link": "https://www.reforma.com/reitera-4-tech-plus-compromiso-de-largo-plazo-por-axtel/ar3335665",
-      "fecha": "18 Dec 2026, 12:32 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Regresa Palacio de Hierro al mercado de deuda tras 4 años",
-      "resumen": "Con más de cuatro años sin emitir deuda bursátil, Grupo Palacio de Hierro regresó al mercado de valores mexicano.",
-      "link": "https://www.reforma.com/regresa-palacio-de-hierro-al-mercado-de-deuda-tras-4-anos/ar3335675",
-      "fecha": "18 Dec 2026, 12:41 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Logra demanda mejor resultado en 5 años; crece 6.65%",
-      "resumen": "En el País, la demanda global de bienes y servicios aumentó 6.65% en los primeros nueve meses de 2026.",
-      "link": "https://www.reforma.com/logra-demanda-mejor-resultado-en-5-anos-crece-6-65/ar3335711",
-      "fecha": "18 Dec 2026, 14:12 hrs"
+      "titulo": "Concluye FAA auditoría a México; darán resultados en marzo",
+      "resumen": "La FAA de EU concluyó la auditoría del IASA, realizada en México del 16 al 18 de diciembre de 2026; los resultados estarán en marzo de 2027.",
+      "link": "https://www.reforma.com/concluye-faa-auditoria-a-mexico-daran-resultados-en-marzo/ar3335683",
+      "fecha": "18 Dec 2026, 12:57 hrs"
     }
   ]
 }
