@@ -1,7 +1,16 @@
 {
-  "actualizado": "20/12/2026 13:04 hrs",
+  "actualizado": "20/12/2026 17:05 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
+      "resumen": "BBVA, Santander, Banorte y HSBC coincidieron en que los aumentos al salario mínimo tienen que moderarse para aliviar la carga laboral",
+      "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
+      "fecha": "19 Dec 2026, 14:46 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -64,15 +73,6 @@
       "resumen": "La dependencia atenderá las recomendaciones del organismo internacional para fortalecer la prevención y el combate al lavado de dinero",
       "link": "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda",
       "fecha": "17 Dec 2026, 14:31 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Industriales ven en la sobrecapacidad otra carta arancelaria de Trump para negociar con México",
-      "resumen": "Alejandro Malagón, presidente de la Concamin, señaló que se deben identificar los sectores productivos que pueden quedar expuestos a nuevos gravámenes de Estados Unidos.",
-      "link": "https://expansion.mx/economia/2026/12/17/industriales-trump-aranceles-sobrecapacidad-mexico",
-      "fecha": "17 Dec 2026, 13:22 hrs"
     },
     {
       "fuente": "Expansión",
