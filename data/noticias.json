@@ -1,7 +1,25 @@
 {
-  "actualizado": "19/12/2026 16:47 hrs",
+  "actualizado": "19/12/2026 19:41 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
+      "resumen": "BBVA, Santander, Banorte y HSBC coincidieron en que los aumentos al salario mínimo tienen que moderarse para aliviar la carga laboral",
+      "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
+      "fecha": "19 Dec 2026, 14:46 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
+      "resumen": "El banco de inversión advierte que la regulación puede dificultar el acceso a vivienda para los jóvenes y anticipar riesgos para la política económica nacional rumbo a 2030.",
+      "link": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
+      "fecha": "19 Dec 2026, 11:07 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -55,24 +73,6 @@
       "resumen": "La dependencia atenderá las recomendaciones del organismo internacional para fortalecer la prevención y el combate al lavado de dinero",
       "link": "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda",
       "fecha": "17 Dec 2026, 14:31 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Industriales ven en la sobrecapacidad otra carta arancelaria de Trump para negociar con México",
-      "resumen": "Alejandro Malagón, presidente de la Concamin, señaló que se deben identificar los sectores productivos que pueden quedar expuestos a nuevos gravámenes de Estados Unidos.",
-      "link": "https://expansion.mx/economia/2026/12/17/industriales-trump-aranceles-sobrecapacidad-mexico",
-      "fecha": "17 Dec 2026, 13:22 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Banxico llega a la Navidad sin sorpresas y mantiene la tasa de interés en 6.25%",
-      "resumen": "En línea con las expectativas de mercado, la Junta de Gobierno del banco central decidió poner pausa al ajuste de la tasa de referencia.",
-      "link": "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026",
-      "fecha": "17 Dec 2026, 13:03 hrs"
     },
     {
       "fuente": "Expansión",
