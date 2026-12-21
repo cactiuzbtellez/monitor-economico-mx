@@ -1,7 +1,34 @@
 {
-  "actualizado": "21/12/2026 06:37 hrs",
+  "actualizado": "21/12/2026 15:27 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El Banco Central Europeo aconseja a la población guardar efectivo ante posibles ciberataques a instituciones financieras",
+      "resumen": "De acuerdo con la institución, los incidentes informáticos notificados por los bancos se duplicaron en 2026 y pasaron de 45 a 90, con un marcado aumento en el segundo semestre.",
+      "link": "https://expansion.mx/economia/2026/12/21/el-banco-central-europeo-aconseja-a-la-poblacion-guardar-efectivo-ante-posibles-ciberataques-a-instituciones-financieras",
+      "fecha": "21 Dec 2026, 12:35 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La Conasami publica en el DOF aumento de 10.5% al salario mínimo para 2027",
+      "resumen": "A partir del 1 de enero, los trabajadores deberán recibir un ingreso mínimo equivalente a 10,588.65 pesos mensuales, mientras que en la frontera norte será de 14,080.18 pesos.",
+      "link": "https://expansion.mx/economia/2026/12/21/la-conasami-publica-en-el-dof-aumento-de-10-5-al-salario-minimo-para-2027",
+      "fecha": "21 Dec 2026, 10:36 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El GAFI exhibe que bancos y firmas cripto desconocen cómo congelar cuentas por lavado de dinero en México",
+      "resumen": "En su evaluación más reciente, el organismo informó que el país tiene medidas para identificar activos vinculados al terrorismo, pero su aplicación es insuficiente y poco proactiva.",
+      "link": "https://expansion.mx/economia/2026/12/21/el-gafi-exhibe-que-bancos-y-firmas-cripto-desconocen-como-congelar-cuentas-por-lavado-de-dinero-en-mexico",
+      "fecha": "21 Dec 2026, 05:50 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -49,30 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "La crisis de precios en los seguros médicos obliga a las aseguradoras a reinventar sus pólizas",
-      "resumen": "Ante el aumento de las cancelaciones, aseguradoras buscan ofrecer alternativas que permitan a sus clientes conservar la protección médica, aunque esto implique modificar las condiciones bajo las cuale…",
-      "link": "https://expansion.mx/economia/2026/12/18/la-crisis-de-precios-en-los-seguros-medicos-obliga-a-las-aseguradoras-a-reinventar-sus-polizas",
-      "fecha": "18 Dec 2026, 05:50 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Fernando Chico Pardo será distinguido con un premio internacional por su apoyo al arte y la cultura",
-      "resumen": "El empresario mexicano recibirá el reconocimiento en Madrid por impulsar el acceso de más personas al patrimonio artístico y cultural de Banamex.",
-      "link": "https://expansion.mx/economia/2026/12/17/fernando-chico-pardo-reconocimiento-internacional-arte",
-      "fecha": "17 Dec 2026, 17:18 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México concluye “favorablemente” la evaluación del GAFI, dice Hacienda",
-      "resumen": "La dependencia atenderá las recomendaciones del organismo internacional para fortalecer la prevención y el combate al lavado de dinero",
-      "link": "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda",
-      "fecha": "17 Dec 2026, 14:31 hrs"
+      "titulo": "La saturación logística de Pemex y menores proveedores provoca la escasez de gasolina",
+      "resumen": "La saturación de la infraestructura logística de Pemex y la falta de autotanques han provocado retrasos de hasta cuatro días en las entregas a estaciones de servicio.",
+      "link": "https://expansion.mx/empresas/2026/12/21/escasez-gasolina-temporada-navidena-saturacion-pemex",
+      "fecha": "21 Dec 2026, 12:29 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,85 +147,76 @@
       "fecha": "17 Dec 2026, 19:20 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Farmacias Similares invertirá cerca de 1,000 mdp para triplicar la capacidad de producción de Laboratorios Best",
-      "resumen": "La nueva planta estará ubicada en Chalco y abrirá la posibilidad de exportar medicamentos a Estados Unidos.",
-      "link": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
-      "fecha": "17 Dec 2026, 17:44 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Identifican 6 grandes catalizadores para mercados en 2027",
+      "resumen": "IA, elecciones, conflictos geopolíticos, tensiones comerciales, deuda y política monetaria serán factores clave en 2027, advierte Banorte.",
+      "link": "https://www.reforma.com/identifican-6-grandes-catalizadores-para-mercados-en-2027/ar3336854",
+      "fecha": "21 Dec 2026, 14:45 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Ultima Congreso de EU prohibición a autos chinos",
-      "resumen": "El Congreso de EU aprobó prohibir por 15 años los autos chinos, como los de BYD y vetar a firmas con capital chino mayor a 25%.",
-      "link": "https://www.reforma.com/ultima-congreso-de-eu-prohibicion-a-autos-chinos/ar3335966",
-      "fecha": "19 Dec 2026, 05:02 hrs"
+      "titulo": "Dará CNBV más certeza en clasificación de bancos sistémicos",
+      "resumen": "La CNBV dará mayor certeza en la clasificación de los bancos de importancia sistémica local y en los requerimientos de capital.",
+      "link": "https://www.reforma.com/dara-cnbv-mas-certeza-en-clasificacion-de-bancos-sistemicos/ar3336842",
+      "fecha": "21 Dec 2026, 14:18 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Avanza construcción frente a 2025, pero pierde impulso",
-      "resumen": "El valor de producción de las constructoras creció 9.6% anual en octubre, pero cayó 2.7% mensual, su mayor retroceso desde agosto de 2025",
-      "link": "https://www.reforma.com/avanza-construccion-frente-a-2025-pero-pierde-impulso/ar3335942",
-      "fecha": "19 Dec 2026, 05:02 hrs"
+      "titulo": "Sube 6.6% carga aérea de México hacia el mundo en octubre",
+      "resumen": "México movió 63.7 toneladas de carga internacional en octubre, un aumento de 6.6%, respecto al mismo mes de 2025, según la ALTA.",
+      "link": "https://www.reforma.com/sube-6-6-carga-aerea-de-mexico-hacia-el-mundo-en-octubre/ar3336806",
+      "fecha": "21 Dec 2026, 14:18 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Adquirirá Xignux 5.5% de Nexans",
-      "resumen": "Nexans modificó la estructura de financiamiento para comprar Viakable y ahora Xignux invertirá 350 millones de euros en la empresa francesa.",
-      "link": "https://www.reforma.com/adquirira-xignux-5-5-de-nexans/ar3335757",
-      "fecha": "19 Dec 2026, 05:02 hrs"
+      "titulo": "Rechaza Coparmex sobrerrepresentación artificial",
+      "resumen": "Coparmex rechazó la resolución que confirma criterios del INE para aplicar el límite de sobrerrepresentación por partido y no por coalición.",
+      "link": "https://www.reforma.com/rechaza-coparmex-sobrerrepresentacion-artificial/ar3336797",
+      "fecha": "21 Dec 2026, 12:32 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Refrendan SHCP y SAT certeza fiscal a inversionistas",
-      "resumen": "SHCP y el SAT reafirmar su compromiso de dar certeza fiscal a contribuyentes y fortalcer la confianza de los inversores.",
-      "link": "https://www.reforma.com/refrendan-shcp-y-sat-certeza-fiscal-a-inversionistas/ar3335782",
-      "fecha": "18 Dec 2026, 16:00 hrs"
+      "titulo": "Amplía AFD crédito a México a 250 millones de euros",
+      "resumen": "La SHCP y la AFD agregarán 150 millones de euros al préstamo de política pública destinado al proyecto Transición Energética Justa.",
+      "link": "https://www.reforma.com/amplia-afd-credito-a-mexico-a-250-millones-de-euros/ar3336801",
+      "fecha": "21 Dec 2026, 12:44 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Repunta dólar a $20.11, su mayor nivel desde abril de 2025",
-      "resumen": "Al cierre de la jornada, el tipo de cambio cerró con una cotización de $20.11, marcando su mejor nivel de desde abril de 2025.",
-      "link": "https://www.reforma.com/repunta-dolar-a-20-11-su-mayor-nivel-desde-abril-de-2025/ar3335773",
-      "fecha": "18 Dec 2026, 15:40 hrs"
+      "titulo": "Obtiene Farmacias Benavides aval para lanzar OPA de acciones",
+      "resumen": "Farmacias Benavides obtuvo aval de CNBV para iniciar oferta pública para adquirir hasta 3.43% de acciones a un precio de $21.06 cada una.",
+      "link": "https://www.reforma.com/obtiene-farmacias-benavides-aval-para-lanzar-opa-de-acciones/ar3336870",
+      "fecha": "21 Dec 2026, 14:45 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra crudo Brent al alza, en 90 dólares",
-      "resumen": "El precio del barril de Brent subió un 0.40% hasta los 90.02 dólares, mientras que el West Texas Intermediate cayó un 0.32% a 81.25 dólares.",
-      "link": "https://www.reforma.com/cierra-crudo-brent-al-alza-en-90-dolares/ar3335748",
-      "fecha": "18 Dec 2026, 14:58 hrs"
+      "titulo": "Apunta Femsa a tener 5,000 tiendas Bara en cinco años",
+      "resumen": "Femsa proyecta que la cadena podría llegar a tener hasta 5 mil establecimientos Bara en un plazo de cinco años.",
+      "link": "https://www.reforma.com/apunta-femsa-a-tener-5-000-tiendas-bara-en-cinco-anos/ar3336744",
+      "fecha": "21 Dec 2026, 10:27 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Superan 'pérdidas en papel' del bitcoin los 400 mil mdd",
-      "resumen": "Inversores en bitcoin acumulan más de 400 mmdd en pérdidas no realizadas, el doble del máximo registrado en último mercado bajista en 2022.",
-      "link": "https://www.reforma.com/superan-perdidas-en-papel-del-bitcoin-los-400-mil-mdd/ar3335737",
-      "fecha": "18 Dec 2026, 14:36 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Logra demanda mejor resultado en 5 años; crece 6.65%",
-      "resumen": "En el País, la demanda global de bienes y servicios aumentó 6.65 por ciento en los primeros nueve meses de 2026.",
-      "link": "https://www.reforma.com/logra-demanda-mejor-resultado-en-5-anos-crece-6-65/ar3335711",
-      "fecha": "18 Dec 2026, 14:12 hrs"
+      "titulo": "Promete Huang a empleados recuperar su confianza",
+      "resumen": "El CEO de Nvidia, Jensen Huang, envió una carta a sus empleados en la que prometió trabajar \"incansablemente\" para recuperar la confianza.",
+      "link": "https://www.reforma.com/promete-huang-a-empleados-recuperar-su-confianza/ar3336880",
+      "fecha": "21 Dec 2026, 15:11 hrs"
     }
   ]
 }
