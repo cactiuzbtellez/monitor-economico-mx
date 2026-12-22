@@ -1,7 +1,16 @@
 {
-  "actualizado": "21/12/2026 21:01 hrs",
+  "actualizado": "22/12/2026 05:00 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Rechaza Coparmex fallo del TEPFJ sobre criterios que permiten la sobrerrepresentación",
+      "resumen": "El opinión del organismo patronal, la decisión del tribunal electoral mantiene abierta la posibilidad de repetir las distorsiones democráticas de 2024 en las elecciones del año próximo.",
+      "link": "https://expansion.mx/economia/2026/12/21/rechaza-coparmex-fallo-del-tepfj-sobre-criterios-que-permiten-la-sobrerrepresentacion",
+      "fecha": "21 Dec 2026, 15:26 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "El mercado mexicano acelera la transición hacia los pagos digitales",
-      "resumen": "De acuerdo con el Global Payments Report 2026 de Global Payments, México registra un 57% del valor del e-commerce en tarjetas de crédito, débito y prepago.",
-      "link": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales",
-      "fecha": "18 Dec 2026, 13:21 hrs"
+      "titulo": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
+      "resumen": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
+      "link": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
+      "fecha": "21 Dec 2026, 20:44 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Benavides lanza oferta para comprar sus acciones y concretar su salida de la Bolsa",
+      "resumen": "La oferta contempla hasta 14.05 millones de títulos a un precio de 21.06 pesos por acción y estará vigente hasta el 19 de enero de 2027, mientras Farmacias del Ahorro espera LA autorización para adqui…",
+      "link": "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa",
+      "fecha": "21 Dec 2026, 16:37 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Navidad y Reyes concentran 65% de las ventas de juguetes, pero los adultos sostienen el mercado",
+      "resumen": "La industria juguetera mexicana moviliza cerca de 2,000 millones de dólares en un mes y contrata a 7,000 trabajadores adicionales para atender la demanda.",
+      "link": "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
+      "fecha": "21 Dec 2026, 16:20 hrs"
     },
     {
       "fuente": "Expansión",
@@ -120,31 +147,13 @@
       "fecha": "18 Dec 2026, 13:49 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
-      "resumen": "El nuevo dueño de la operación de Telefónica continuará operando con la marca Movistar durante cuatro años, mientras conserva el acuerdo mayorista con AT&amp;T y suma otras redes para ampliar su cober…",
-      "link": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
-      "fecha": "18 Dec 2026, 11:00 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
-      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales presionará a concesionarias poco rentables, lo que podría dejar a algunas regiones sin puntos cercanos d…",
-      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
-      "fecha": "18 Dec 2026, 05:34 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
-      "resumen": "La aerolínea conectará al AICM con Atlanta, Newark, Phoenix, Seattle, Salt Lake City y Portland. Las nuevas operaciones comenzarán el próximo año.",
-      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
-      "fecha": "17 Dec 2026, 19:20 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Aprueban fusión entre Viva y Volaris bajo condiciones",
+      "resumen": "Comisión Nacional Antimonopolio (CNA) aprobó la fusión de Volaris y Viva Aerobus bajo la empresa Grupo Más Vuelos, aunque con condiciones.",
+      "link": "https://www.reforma.com/aprueban-fusion-entre-viva-y-volaris-bajo-condiciones/ar3337122",
+      "fecha": "21 Dec 2026, 22:13 hrs"
     },
     {
       "fuente": "Reforma",
@@ -207,15 +216,6 @@
       "titulo": "Obtiene Farmacias Benavides aval para lanzar OPA de acciones",
       "resumen": "Farmacias Benavides obtuvo aval de CNBV para iniciar oferta pública para adquirir hasta 3.43% de acciones a un precio de $21.06 cada una.",
       "link": "https://www.reforma.com/obtiene-farmacias-benavides-aval-para-lanzar-opa-de-acciones/ar3336870",
-      "fecha": "21 Dec 2026, 14:45 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Ven 6 grandes riesgos para mercados en 2027",
-      "resumen": "IA, elecciones, conflictos geopolíticos, tensiones comerciales, deuda y política monetaria serán factores clave en 2027, advirtió Banorte.",
-      "link": "https://www.reforma.com/ven-6-grandes-riesgos-para-mercados-en-2027/ar3336854",
       "fecha": "21 Dec 2026, 14:45 hrs"
     }
   ]
