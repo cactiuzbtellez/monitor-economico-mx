@@ -1,34 +1,7 @@
 {
-  "actualizado": "22/12/2026 12:48 hrs",
+  "actualizado": "22/12/2026 17:40 hrs",
   "total": 24,
   "noticias": [
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Fitch baja calificaciones de Bankaool; advierte deterioro en indicadores de capitalización",
-      "resumen": "Al cierre de octubre de 2026, Bankaool se ubicó con el Índice de Capitalización (ICAP) más bajo en el sistema, con 11.35%, frente al 21% registrado por el conjunto del sector, de acuerdo con la CNBV",
-      "link": "https://expansion.mx/economia/2026/12/22/fitch-baja-calificaciones-de-bankaool-advierte-deterioro-en-indicadores-de-capitalizacion",
-      "fecha": "22 Dec 2026, 12:04 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "¿Cuánto subirá la gasolina en 2027? El IEPS aumenta 26 centavos en la Magna y 22 centavos en la Premium",
-      "resumen": "La Secretaría de Hacienda publicó en el Diario Oficial de la Federación los aumentos al IEPS a bebidas saborizadas vigentes desde el 1 de enero del año próximo",
-      "link": "https://expansion.mx/economia/2026/12/22/hacienda-subira-ieps-gasolinas-refrescos-2027",
-      "fecha": "22 Dec 2026, 10:20 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Multiva fomenta la colaboración intersectorial para el desarrollo de México",
-      "resumen": "Desde la perspectiva de la institución, la coordinación entre las autoridades, empresas y la banca será determinante para llevar a cabo los proyectos para el progreso en el país.",
-      "link": "https://expansion.mx/economia/2026/12/22/multiva-fomenta-la-colaboracion-intersectorial-para-el-desarrollo-de-mexico",
-      "fecha": "22 Dec 2026, 08:20 hrs"
-    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -76,84 +49,111 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Empresas",
+      "seccion": "Economía",
       "color": "#C8102E",
-      "titulo": "La saturación logística de Pemex y menores proveedores provoca la escasez de gasolina",
-      "resumen": "La saturación de la infraestructura logística de Pemex y la falta de autotanques han provocado retrasos de hasta cuatro días en las entregas a estaciones de servicio.",
-      "link": "https://expansion.mx/empresas/2026/12/21/escasez-gasolina-temporada-navidena-saturacion-pemex",
-      "fecha": "21 Dec 2026, 12:29 hrs"
+      "titulo": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
+      "resumen": "BBVA, Santander, Banorte y HSBC coincidieron en que los aumentos al salario mínimo tienen que moderarse para aliviar la carga laboral",
+      "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
+      "fecha": "19 Dec 2026, 14:46 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
+      "resumen": "El banco de inversión advierte que la regulación puede dificultar el acceso a vivienda para los jóvenes y anticipar riesgos para la política económica nacional rumbo a 2030.",
+      "link": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
+      "fecha": "19 Dec 2026, 11:07 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Hacienda tendrá su Navidad: cobrará 100% del IEPS a la gasolina Magna y Premium",
+      "resumen": "Durante la penúltima semana del año, la dependencia cobrará 6.70 pesos por cada litro de la regular y 5.65 pesos por litro de la roja",
+      "link": "https://expansion.mx/economia/2026/12/18/hacienda-tendra-su-navidad-cobrara-100-del-ieps-a-la-gasolina-magna-y-premium",
+      "fecha": "18 Dec 2026, 17:59 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "MAJA Sportswear comienza su internacionalización en Guatemala",
-      "resumen": "La marca mexicana abrió un establecimiento de 280 metros cuadrados en Ciudad de Guatemala y ya analiza nuevas ubicaciones para ampliar su presencia en el país.",
-      "link": "https://expansion.mx/empresas/2026/12/18/maja-sportswear-expansion-internacional-guatemala",
-      "fecha": "18 Dec 2026, 17:47 hrs"
+      "titulo": "Flō Networks se retira de la puja por Axtel ante falta de respaldo corporativo",
+      "resumen": "La empresa aumentó su oferta por Axtel 10%, cerca de 12,900 millones de pesos; sin embargo, la falta de apoyo de los órganos corporativos y de personas clave llevaron a que la empresa busque nuevas op…",
+      "link": "https://expansion.mx/empresas/2026/12/22/flo-networks-retira-oferta-compra-axtel",
+      "fecha": "22 Dec 2026, 15:26 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Flō Networks mejora oferta de Tomás Milmo por Axtel con un aumento de 1,100 mdp",
-      "resumen": "Transtelco Holding, el vehículo financiero de Flō Networks, elevó a 4.65 pesos el precio por CPO de Axtel, con lo que amplió a 9.4% su ventaja frente a la oferta de 4 TechPlus, de Tomás Milmo.",
-      "link": "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel",
-      "fecha": "18 Dec 2026, 15:52 hrs"
+      "titulo": "Del origen a la aduana: cómo QIMA y NYCE blindan las importaciones hacia México",
+      "resumen": "La alianza entre QIMA y NYCE integra servicios de inspección, pruebas y certificación para acompañar a las empresas en el cumplimiento con las regulaciones del mercado mexicano.",
+      "link": "https://expansion.mx/empresas/2026/12/22/qima-y-nyce-blindan-las-importaciones-hacia-mexico",
+      "fecha": "22 Dec 2026, 14:33 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Pemex ocupa el último lugar en transición energética frente a otras petroleras estatales como PetroChina o Saudi Aramco",
-      "resumen": "México Evalúa coloca a la petrolera en el último lugar de ocho empresas evaluadas por sus avances en transición energética; sus emisiones de gases de efecto invernadero aumentaron 22.4% entre 2013 y 2…",
-      "link": "https://expansion.mx/empresas/2026/12/18/pemex-ultimo-lugar-transicion-energetica-ocho-petroleras",
-      "fecha": "18 Dec 2026, 14:23 hrs"
+      "titulo": "Viva y Volaris aceptan condiciones de la Comisión Antimonopolios para evitar que su fusión encarezca los vuelos",
+      "resumen": "Las aerolíneas consideran viables las medidas que el regulador resolvió y que buscan mantener tarifas bajas, evitar alzas en el equipaje y ampliar la oferta de vuelos tras su integración.",
+      "link": "https://expansion.mx/empresas/2026/12/22/subiran-vuelos-viva-volaris-fusion-condiciones",
+      "fecha": "22 Dec 2026, 12:53 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Así fue el 2026 de Ollamani de Azcárraga: cedió parte del América, perdió dinero con el Mundial, pero no todo fue mal",
-      "resumen": "El año dejó cambios en su estructura de negocios, nuevas inversiones y una factura millonaria por organizar cinco partidos de la Copa del Mundo.",
-      "link": "https://expansion.mx/empresas/2026/12/18/ollamani-2026-azcarraga-america-y-estadio-banorte",
-      "fecha": "18 Dec 2026, 13:49 hrs"
+      "titulo": "La Comisión Antimonopolio autoriza fusión de Viva y Volaris, pero con condiciones para contener su poder de mercado",
+      "resumen": "El regulador aprobó la integración que concentrará 73% del mercado aéreo, pero obligó a las aerolíneas a mantener tarifas bajas, sumar 1.4 millones de asientos al año y abrir 45 rutas en cinco años.",
+      "link": "https://expansion.mx/empresas/2026/12/22/cna-aprueba-fusion-viva-volaris-impone-medidas",
+      "fecha": "22 Dec 2026, 09:44 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
-      "resumen": "El nuevo dueño de la operación de Telefónica continuará operando con la marca Movistar durante cuatro años, mientras conserva el acuerdo mayorista con AT&amp;T y suma otras redes para ampliar su cober…",
-      "link": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
-      "fecha": "18 Dec 2026, 11:00 hrs"
+      "titulo": "Warner reduce su oferta en televisión de paga y apuesta por concentrar contenidos en streaming",
+      "resumen": "Warner retirará cuatro señales de México a partir de enero de 2027, una decisión que acentúa la reducción de contenidos lineales para la TV de paga frente al crecimiento del streaming.",
+      "link": "https://expansion.mx/empresas/2026/12/22/fusion-paramount-warner-apaga-canales-tv-paga-mexico",
+      "fecha": "22 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
-      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales presionará a concesionarias poco rentables, lo que podría dejar a algunas regiones sin puntos cercanos d…",
-      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
-      "fecha": "18 Dec 2026, 05:34 hrs"
+      "titulo": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
+      "resumen": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
+      "link": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
+      "fecha": "21 Dec 2026, 20:44 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
-      "resumen": "La aerolínea conectará al AICM con Atlanta, Newark, Phoenix, Seattle, Salt Lake City y Portland. Las nuevas operaciones comenzarán el próximo año.",
-      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
-      "fecha": "17 Dec 2026, 19:20 hrs"
+      "titulo": "Benavides lanza oferta para comprar sus acciones y concretar su salida de la Bolsa",
+      "resumen": "La oferta contempla hasta 14.05 millones de títulos a un precio de 21.06 pesos por acción y estará vigente hasta el 19 de enero de 2027, mientras Farmacias del Ahorro espera LA autorización para adqui…",
+      "link": "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa",
+      "fecha": "21 Dec 2026, 16:37 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Navidad y Reyes concentran 65% de las ventas de juguetes, pero los adultos sostienen el mercado",
+      "resumen": "La industria juguetera mexicana moviliza cerca de 2,000 millones de dólares en un mes y contrata a 7,000 trabajadores adicionales para atender la demanda.",
+      "link": "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
+      "fecha": "21 Dec 2026, 16:20 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Fijan 5 condiciones para fusión  de Viva y Volaris",
-      "resumen": "CNA autorizó la fusión Viva-Volaris sujeta al cumplimiento de obligaciones de precios, oferta, conectividad, laborales y de reversibilidad.",
-      "link": "https://www.reforma.com/fijan-5-condiciones-para-fusion-de-viva-y-volaris/ar3337219",
-      "fecha": "22 Dec 2026, 08:41 hrs"
+      "titulo": "Atiende SHCP preocupaciones fiscales de empresas de EU",
+      "resumen": "SHCP y American Society of Mexico acordaron mesa de diálogo para atender preocupaciones en materia fiscal y regulatoria de empresas de EU.",
+      "link": "https://www.reforma.com/atiende-shcp-preocupaciones-fiscales-de-empresas-de-eu/ar3337422",
+      "fecha": "22 Dec 2026, 14:53 hrs"
     },
     {
       "fuente": "Reforma",
@@ -177,37 +177,28 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suben 3.87% cuotas de IEPS a gasolinas y diesel",
-      "resumen": "Para el próximo año, las cuotas del IEPS que se aplican a las gasolinas y el diesel aumentarán 3.87%, informó la SHCP.",
-      "link": "https://www.reforma.com/suben-3-87-cuotas-de-ieps-a-gasolinas-y-diesel/ar3337258",
-      "fecha": "22 Dec 2026, 10:03 hrs"
+      "titulo": "Desiste Flo Networks de su oferta por Axtel",
+      "resumen": "Flo Networks retiró sus ofertas por Axtel, al considerar que no había condiciones corporativas suficientes para concretar la operación.",
+      "link": "https://www.reforma.com/desiste-flo-networks-de-su-oferta-por-axtel/ar3337450",
+      "fecha": "22 Dec 2026, 15:32 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Se debilita peso: cotiza dólar en $20.01",
-      "resumen": "El tipo de cambio se negocia en $20.0184 por dólar, con una pérdida de un 0.35% para la moneda mexicana frente al cierre del lunes.",
-      "link": "https://www.reforma.com/se-debilita-peso-cotiza-dolar-en-20-01/ar3337211",
-      "fecha": "22 Dec 2026, 07:48 hrs"
+      "titulo": "Desecha Cenagas 7 empresas en licitación de gasoducto",
+      "resumen": "El Cenagas desechó siete de las ocho propuestas de la licitación para la inspección interior de ductos Zona Sur-Centro.",
+      "link": "https://www.reforma.com/desecha-cenagas-7-empresas-en-licitacion-de-gasoducto/ar3337388",
+      "fecha": "22 Dec 2026, 14:20 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Elevará 21% aeropuerto regio capacidad de gestionar aviones",
-      "resumen": "Una nueva plataforma de operación para aeronaves será estrenada en marzo del 2027 en el Aeropuerto Internacional de Monterrey.",
-      "link": "https://www.reforma.com/elevara-21-aeropuerto-regio-capacidad-de-gestionar-aviones/ar3337110",
-      "fecha": "22 Dec 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Crea Nvidia plan de sucesión para casos de emergencia",
-      "resumen": "Jensen Huang dijo que recientemente trabajó con la junta directiva de Nvidia para establecer un plan de sucesión en caso de emergencia.",
-      "link": "https://www.reforma.com/crea-nvidia-plan-de-sucesion-para-casos-de-emergencia/ar3337355",
-      "fecha": "22 Dec 2026, 12:34 hrs"
+      "titulo": "Baja S&amp;P la calificación de Nvidia a 'AA-'",
+      "resumen": "S&amp;P Global Ratings rebajó la calificación crediticia de Nvidia en un escalón, por lo que calificó de fallas de supervisión de la dirección.",
+      "link": "https://www.reforma.com/baja-s-p-la-calificacion-de-nvidia-a-aa/ar3337375",
+      "fecha": "22 Dec 2026, 13:06 hrs"
     },
     {
       "fuente": "Reforma",
@@ -217,6 +208,15 @@
       "resumen": "Las acciones de semiconductores caen después de que en EU se aprobara un proyecto de ley que endurece los controles de exportación de IA.",
       "link": "https://www.reforma.com/bajan-acciones-de-chips-tras-restricciones-a-la-exportacion/ar3337235",
       "fecha": "22 Dec 2026, 08:55 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "¿Caería el bitcoin a 10,000 dólares?",
+      "resumen": "Analista prevé que el bitcoin podría desplomarse hasta los 10 mil dólares, lo que supondría una caída adicional de 75% desde valor actual.",
+      "link": "https://www.reforma.com/caeria-el-bitcoin-a-10-000-dolares/ar3337338",
+      "fecha": "22 Dec 2026, 12:19 hrs"
     }
   ]
 }
