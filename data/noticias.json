@@ -1,7 +1,43 @@
 {
-  "actualizado": "22/12/2026 05:00 hrs",
+  "actualizado": "22/12/2026 12:48 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Fitch baja calificaciones de Bankaool; advierte deterioro en indicadores de capitalización",
+      "resumen": "Al cierre de octubre de 2026, Bankaool se ubicó con el Índice de Capitalización (ICAP) más bajo en el sistema, con 11.35%, frente al 21% registrado por el conjunto del sector, de acuerdo con la CNBV",
+      "link": "https://expansion.mx/economia/2026/12/22/fitch-baja-calificaciones-de-bankaool-advierte-deterioro-en-indicadores-de-capitalizacion",
+      "fecha": "22 Dec 2026, 12:04 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "¿Cuánto subirá la gasolina en 2027? El IEPS aumenta 26 centavos en la Magna y 22 centavos en la Premium",
+      "resumen": "La Secretaría de Hacienda publicó en el Diario Oficial de la Federación los aumentos al IEPS a bebidas saborizadas vigentes desde el 1 de enero del año próximo",
+      "link": "https://expansion.mx/economia/2026/12/22/hacienda-subira-ieps-gasolinas-refrescos-2027",
+      "fecha": "22 Dec 2026, 10:20 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Multiva fomenta la colaboración intersectorial para el desarrollo de México",
+      "resumen": "Desde la perspectiva de la institución, la coordinación entre las autoridades, empresas y la banca será determinante para llevar a cabo los proyectos para el progreso en el país.",
+      "link": "https://expansion.mx/economia/2026/12/22/multiva-fomenta-la-colaboracion-intersectorial-para-el-desarrollo-de-mexico",
+      "fecha": "22 Dec 2026, 08:20 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La mitad de los pacientes de hospitales privados paga su atención sin seguro",
+      "resumen": "El gasto de bolsillo en salud aumenta y alcanza a familias de menores ingresos. El sector hospitalario pide incluirlas en la discusión sobre la reforma a los seguros de gastos médicos.",
+      "link": "https://expansion.mx/economia/2026/12/22/la-mitad-de-los-pacientes-de-hospitales-privados-paga-su-atencion-sin-seguro",
+      "fecha": "22 Dec 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -37,69 +73,6 @@
       "resumen": "En su evaluación más reciente, el organismo informó que el país tiene medidas para identificar activos vinculados al terrorismo, pero su aplicación es insuficiente y poco proactiva.",
       "link": "https://expansion.mx/economia/2026/12/21/el-gafi-exhibe-que-bancos-y-firmas-cripto-desconocen-como-congelar-cuentas-por-lavado-de-dinero-en-mexico",
       "fecha": "21 Dec 2026, 05:50 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
-      "resumen": "BBVA, Santander, Banorte y HSBC coincidieron en que los aumentos al salario mínimo tienen que moderarse para aliviar la carga laboral",
-      "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
-      "fecha": "19 Dec 2026, 14:46 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
-      "resumen": "El banco de inversión advierte que la regulación puede dificultar el acceso a vivienda para los jóvenes y anticipar riesgos para la política económica nacional rumbo a 2030.",
-      "link": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
-      "fecha": "19 Dec 2026, 11:07 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Hacienda tendrá su Navidad: cobrará 100% del IEPS a la gasolina Magna y Premium",
-      "resumen": "Durante la penúltima semana del año, la dependencia cobrará 6.70 pesos por cada litro de la regular y 5.65 pesos por litro de la roja",
-      "link": "https://expansion.mx/economia/2026/12/18/hacienda-tendra-su-navidad-cobrara-100-del-ieps-a-la-gasolina-magna-y-premium",
-      "fecha": "18 Dec 2026, 17:59 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Hacienda apuesta por financiarse en casa y prevé menores necesidades de deuda en 2027",
-      "resumen": "El Plan Anual de Financiamiento del próximo año contempla que la deuda pública se ubique entre 54% y 55% del PIB.",
-      "link": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027",
-      "fecha": "18 Dec 2026, 14:42 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
-      "resumen": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
-      "link": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
-      "fecha": "21 Dec 2026, 20:44 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Benavides lanza oferta para comprar sus acciones y concretar su salida de la Bolsa",
-      "resumen": "La oferta contempla hasta 14.05 millones de títulos a un precio de 21.06 pesos por acción y estará vigente hasta el 19 de enero de 2027, mientras Farmacias del Ahorro espera LA autorización para adqui…",
-      "link": "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa",
-      "fecha": "21 Dec 2026, 16:37 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Navidad y Reyes concentran 65% de las ventas de juguetes, pero los adultos sostienen el mercado",
-      "resumen": "La industria juguetera mexicana moviliza cerca de 2,000 millones de dólares en un mes y contrata a 7,000 trabajadores adicionales para atender la demanda.",
-      "link": "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
-      "fecha": "21 Dec 2026, 16:20 hrs"
     },
     {
       "fuente": "Expansión",
@@ -147,76 +120,103 @@
       "fecha": "18 Dec 2026, 13:49 hrs"
     },
     {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Aprueban fusión entre Viva y Volaris bajo condiciones",
-      "resumen": "Comisión Nacional Antimonopolio (CNA) aprobó la fusión de Volaris y Viva Aerobus bajo la empresa Grupo Más Vuelos, aunque con condiciones.",
-      "link": "https://www.reforma.com/aprueban-fusion-entre-viva-y-volaris-bajo-condiciones/ar3337122",
-      "fecha": "21 Dec 2026, 22:13 hrs"
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
+      "resumen": "El nuevo dueño de la operación de Telefónica continuará operando con la marca Movistar durante cuatro años, mientras conserva el acuerdo mayorista con AT&amp;T y suma otras redes para ampliar su cober…",
+      "link": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
+      "fecha": "18 Dec 2026, 11:00 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
+      "resumen": "Isidoro Massri, director de JAC en México, prevé que el nuevo límite a las deducciones fiscales presionará a concesionarias poco rentables, lo que podría dejar a algunas regiones sin puntos cercanos d…",
+      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
+      "fecha": "18 Dec 2026, 05:34 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
+      "resumen": "La aerolínea conectará al AICM con Atlanta, Newark, Phoenix, Seattle, Salt Lake City y Portland. Las nuevas operaciones comenzarán el próximo año.",
+      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
+      "fecha": "17 Dec 2026, 19:20 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Padecen 10 estados desabasto de Magna",
-      "resumen": "Gasolineras de Hidalgo, Edomex, Jalisco y otros estados tienen problemas de abasto, sobre todo de Magna, reconocieron empresarios.",
-      "link": "https://www.reforma.com/padecen-10-estados-desabasto-de-magna/ar3337038",
-      "fecha": "21 Dec 2026, 20:12 hrs"
+      "titulo": "Fijan 5 condiciones para fusión  de Viva y Volaris",
+      "resumen": "CNA autorizó la fusión Viva-Volaris sujeta al cumplimiento de obligaciones de precios, oferta, conectividad, laborales y de reversibilidad.",
+      "link": "https://www.reforma.com/fijan-5-condiciones-para-fusion-de-viva-y-volaris/ar3337219",
+      "fecha": "22 Dec 2026, 08:41 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Preocupa deterioro en perspectivas de crecimiento económico",
-      "resumen": "Intermediarios ven con preocupación el deterioro de las perspectivas de crecimiento, aunque el sistema financiero es sólido, comentó CESF.",
-      "link": "https://www.reforma.com/preocupa-deterioro-en-perspectivas-de-crecimiento-economico/ar3336999",
-      "fecha": "21 Dec 2026, 19:00 hrs"
+      "titulo": "Recurrirán a auditor independiente para vigilar Viva-Volaris",
+      "resumen": "Titular de la CNA dijo que recurrirán a auditor independiente para garantizar que Viva y Volaris cumplan condiciones para su fusión.",
+      "link": "https://www.reforma.com/recurriran-a-auditor-independiente-para-vigilar-viva-volaris/ar3337360",
+      "fecha": "22 Dec 2026, 12:42 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Construirá Techint E&amp;C nueva central de CFE Altamira",
-      "resumen": "Techint E&amp;C firmó un contrato con CFE para construir la nueva Central de Ciclo Combinado Altamira misma que entrará en operación para 2029.",
-      "link": "https://www.reforma.com/construira-techint-e-c-nueva-central-de-cfe-altamira/ar3336990",
-      "fecha": "21 Dec 2026, 18:25 hrs"
+      "titulo": "Piden pilotos verificar obligaciones de fusión",
+      "resumen": "Ante la aprobación de la fusión Volaris-Viva, pilotos piden que los compromisos de ambas empresas sean verificables para preservar empleos.",
+      "link": "https://www.reforma.com/piden-pilotos-verificar-obligaciones-de-fusion/ar3337288",
+      "fecha": "22 Dec 2026, 11:04 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra dólar a $19.95",
-      "resumen": "El dólar cerró el lunes con una cotización de $19.95, lo que representó una caída de 15.56 centavos en contaste con el viernes.",
-      "link": "https://www.reforma.com/cierra-dolar-a-19-95/ar3336970",
-      "fecha": "21 Dec 2026, 17:50 hrs"
+      "titulo": "Suben 3.87% cuotas de IEPS a gasolinas y diesel",
+      "resumen": "Para el próximo año, las cuotas del IEPS que se aplican a las gasolinas y el diesel aumentarán 3.87%, informó la SHCP.",
+      "link": "https://www.reforma.com/suben-3-87-cuotas-de-ieps-a-gasolinas-y-diesel/ar3337258",
+      "fecha": "22 Dec 2026, 10:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sube crudo levemente ante continuos ataques en Medio Oriente",
-      "resumen": "El barril de Brent subió 0.66% hasta los 90.61 dólares, mientras que el de West Texas Intermediate ganó 0.85% y cerró en 81.94 dólares.",
-      "link": "https://www.reforma.com/sube-crudo-levemente-ante-continuos-ataques-en-medio-oriente/ar3336897",
-      "fecha": "21 Dec 2026, 15:30 hrs"
+      "titulo": "Se debilita peso: cotiza dólar en $20.01",
+      "resumen": "El tipo de cambio se negocia en $20.0184 por dólar, con una pérdida de un 0.35% para la moneda mexicana frente al cierre del lunes.",
+      "link": "https://www.reforma.com/se-debilita-peso-cotiza-dolar-en-20-01/ar3337211",
+      "fecha": "22 Dec 2026, 07:48 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Promete Huang a empleados recuperar su confianza",
-      "resumen": "El CEO de Nvidia, Jensen Huang, envió una carta a sus empleados en la que prometió trabajar incansablemente para recuperar la confianza.",
-      "link": "https://www.reforma.com/promete-huang-a-empleados-recuperar-su-confianza/ar3336880",
-      "fecha": "21 Dec 2026, 15:11 hrs"
+      "titulo": "Elevará 21% aeropuerto regio capacidad de gestionar aviones",
+      "resumen": "Una nueva plataforma de operación para aeronaves será estrenada en marzo del 2027 en el Aeropuerto Internacional de Monterrey.",
+      "link": "https://www.reforma.com/elevara-21-aeropuerto-regio-capacidad-de-gestionar-aviones/ar3337110",
+      "fecha": "22 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Obtiene Farmacias Benavides aval para lanzar OPA de acciones",
-      "resumen": "Farmacias Benavides obtuvo aval de CNBV para iniciar oferta pública para adquirir hasta 3.43% de acciones a un precio de $21.06 cada una.",
-      "link": "https://www.reforma.com/obtiene-farmacias-benavides-aval-para-lanzar-opa-de-acciones/ar3336870",
-      "fecha": "21 Dec 2026, 14:45 hrs"
+      "titulo": "Crea Nvidia plan de sucesión para casos de emergencia",
+      "resumen": "Jensen Huang dijo que recientemente trabajó con la junta directiva de Nvidia para establecer un plan de sucesión en caso de emergencia.",
+      "link": "https://www.reforma.com/crea-nvidia-plan-de-sucesion-para-casos-de-emergencia/ar3337355",
+      "fecha": "22 Dec 2026, 12:34 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Bajan acciones de chips tras restricciones a la exportación",
+      "resumen": "Las acciones de semiconductores caen después de que en EU se aprobara un proyecto de ley que endurece los controles de exportación de IA.",
+      "link": "https://www.reforma.com/bajan-acciones-de-chips-tras-restricciones-a-la-exportacion/ar3337235",
+      "fecha": "22 Dec 2026, 08:55 hrs"
     }
   ]
 }
