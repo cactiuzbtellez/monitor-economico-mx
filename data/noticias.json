@@ -1,7 +1,25 @@
 {
-  "actualizado": "22/12/2026 22:56 hrs",
+  "actualizado": "23/12/2026 06:01 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Los seguros de gastos médicos seguirán elevados por IVA y tipo de cambio en 2027",
+      "resumen": "La inflación médica en México supera el doble dígito desde 2023 y seguirá así el próximo año, de acuerdo con la firma WTW; pese a la reforma a gastos médicos mayores, las pólizas en el país se mantend…",
+      "link": "https://expansion.mx/economia/2026/12/23/contratar-seguro-gastos-medicos-seguira-caro-2027-dolar",
+      "fecha": "23 Dec 2026, 05:55 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Reforma a los seguros de gastos médicos ya es ley; portabilidad deberá esperar leyes secundarias",
+      "resumen": "La CNSF tendrá 180 días para emitir las reglas que permitirán a los usuarios cambiar de aseguradora con reconocimiento de antigüedad y periodos de espera.",
+      "link": "https://expansion.mx/economia/2026/12/23/reforma-a-los-seguros-de-gastos-medicos-ya-es-ley-portabilidad-debera-esperar-leyes-secundarias",
+      "fecha": "23 Dec 2026, 05:24 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -58,21 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "El Banco Central Europeo aconseja a la población guardar efectivo ante posibles ciberataques a instituciones financieras",
-      "resumen": "De acuerdo con la institución, los incidentes informáticos notificados por los bancos se duplicaron en 2026 y pasaron de 45 a 90, con un marcado aumento en el segundo semestre.",
-      "link": "https://expansion.mx/economia/2026/12/21/el-banco-central-europeo-aconseja-a-la-poblacion-guardar-efectivo-ante-posibles-ciberataques-a-instituciones-financieras",
-      "fecha": "21 Dec 2026, 12:35 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "La Conasami publica en el DOF aumento de 10.5% al salario mínimo para 2027",
-      "resumen": "A partir del 1 de enero, los trabajadores deberán recibir un ingreso mínimo equivalente a 10,588.65 pesos mensuales, mientras que en la frontera norte será de 14,080.18 pesos.",
-      "link": "https://expansion.mx/economia/2026/12/21/la-conasami-publica-en-el-dof-aumento-de-10-5-al-salario-minimo-para-2027",
-      "fecha": "21 Dec 2026, 10:36 hrs"
+      "titulo": "La fusión Viva y Volaris elevará su poder frente a aeropuertos y frenará a nuevos competidores",
+      "resumen": "Con 73% del mercado doméstico, el nuevo grupo tendrá mayor capacidad para negociar tarifas, horarios e inversiones con los operadores aeroportuarios, mientras incrementa las barreras de entrada para o…",
+      "link": "https://expansion.mx/empresas/2026/12/23/fusion-viva-volaris-nuevas-aerolineas-grupos-aeroportuarios",
+      "fecha": "23 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,85 +147,76 @@
       "fecha": "21 Dec 2026, 16:37 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Navidad y Reyes concentran 65% de las ventas de juguetes, pero los adultos sostienen el mercado",
-      "resumen": "La industria juguetera mexicana moviliza cerca de 2,000 millones de dólares en un mes y contrata a 7,000 trabajadores adicionales para atender la demanda.",
-      "link": "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
-      "fecha": "21 Dec 2026, 16:20 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Asigna CFE 12 de 67 proyectos mixtos",
+      "resumen": "La CFE eligió solo 12 de 67 proyectos de su segunda convocatoria renovable, lo que pondría en riesgo la meta de generación limpia a 2030.",
+      "link": "https://www.reforma.com/asigna-cfe-12-de-67-proyectos-mixtos/ar3337730",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Vende Larry Ellison su marca de hoteles Sensei",
-      "resumen": "El multimillonario Larry Ellison vendió a Montage International su marca hotelera de longevidad, Sensei.",
-      "link": "https://www.reforma.com/vende-larry-ellison-su-marca-de-hoteles-sensei/ar3337621",
-      "fecha": "22 Dec 2026, 19:44 hrs"
+      "titulo": "Presionan las reglas el abasto gasolinero",
+      "resumen": "El fin del registro de autoconsumo y la revocación de permisos de importación presionan el abasto de combustibles, aseguran especialistas.",
+      "link": "https://www.reforma.com/presionan-las-reglas-el-abasto-gasolinero/ar3337728",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Busca México que servidores de Taiwán no inflen su superávit",
-      "resumen": "Gobierno mexicano habría propuesto a Taiwán cambiar cómo se declaran chips y componentes de servidores para no engrosar su superávit con EU.",
-      "link": "https://www.reforma.com/busca-mexico-que-servidores-de-taiwan-no-inflen-su-superavit/ar3337605",
-      "fecha": "22 Dec 2026, 19:05 hrs"
+      "titulo": "Ponen patrones 87% del pago al IMSS",
+      "resumen": "De cada 100 pesos que recibe el IMSS; 87 los pone el empleador y 13 el empleado mediante descuento de nómina, reveló México Evalúa.",
+      "link": "https://www.reforma.com/ponen-patrones-87-del-pago-al-imss/ar3337723",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierten por perdida de empleos tras fusión Viva-Volaris",
-      "resumen": "Colegio de Pilotos Aviadores de México señaló preocupación por posible pérdida de empleos tras fusión entre Viva Aerobus y Volaris.",
-      "link": "https://www.reforma.com/advierten-por-perdida-de-empleos-tras-fusion-viva-volaris/ar3337550",
-      "fecha": "22 Dec 2026, 17:53 hrs"
+      "titulo": "Festejan con producto chino; tiran ventas",
+      "resumen": "Ventas de artículos de fabricación nacional registran caídas de 60% ante la comercialización de aquellos importados de China.",
+      "link": "https://www.reforma.com/festejan-con-producto-chino-tiran-ventas/ar3337716",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Abre TMSourcing camino bursátil a medianas empresas",
-      "resumen": "TMSourcing es la primera empresa en México en realizar una emisión simplificada de acciones en el mercado bursátil nacional.",
-      "link": "https://www.reforma.com/abre-tmsourcing-camino-bursatil-a-medianas-empresas/ar3337491",
-      "fecha": "22 Dec 2026, 17:44 hrs"
+      "titulo": "Sufre turismo regio 'resaca mundialista'",
+      "resumen": "Con una ocupación hotelera de apenas 61.8% de septiembre a octubre pasados, turismo en NL enfrenta reto de superar la \"resaca mundialista\".",
+      "link": "https://www.reforma.com/sufre-turismo-regio-resaca-mundialista/ar3337707",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Desiste Flo Networks de su oferta por Axtel",
-      "resumen": "Flo Networks retiró sus ofertas por Axtel, al considerar que no había condiciones corporativas suficientes para concretar la operación.",
-      "link": "https://www.reforma.com/desiste-flo-networks-de-su-oferta-por-axtel/ar3337450",
-      "fecha": "22 Dec 2026, 15:32 hrs"
+      "titulo": "Tiene México poco margen para aumentar impuestos",
+      "resumen": "Una reforma tributaria en México podría ser necesaria para elevar los ingresos, pero el País tiene poco margen para subir impuestos.",
+      "link": "https://www.reforma.com/tiene-mexico-poco-margen-para-aumentar-impuestos/ar3337705",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra crudo con alza de más de 3%",
-      "resumen": "El barril de Brent subió un 3.63% hasta los 93.90 dólares, mientras que el de West Texas Intermediate avanzó un 3.27% a 84.34 dólares.",
-      "link": "https://www.reforma.com/cierra-crudo-con-alza-de-mas-de-3/ar3337424",
-      "fecha": "22 Dec 2026, 14:53 hrs"
+      "titulo": "Pesan más remesas en 5 estados",
+      "resumen": "Las remesas superaron 10% del PIB en cinco estados en 2025, con Guerrero y Chiapas al frente, revelan datos del CEMLA.",
+      "link": "https://www.reforma.com/pesan-mas-remesas-en-5-estados/ar3337700",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Atiende SHCP preocupaciones fiscales de empresas de EU",
-      "resumen": "SHCP y American Society of Mexico acordaron mesa de diálogo para atender preocupaciones en materia fiscal y regulatoria de empresas de EU.",
-      "link": "https://www.reforma.com/atiende-shcp-preocupaciones-fiscales-de-empresas-de-eu/ar3337422",
-      "fecha": "22 Dec 2026, 14:53 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Desecha Cenagas 7 empresas en licitación de gasoducto",
-      "resumen": "El Cenagas desechó siete de las ocho propuestas de la licitación para la inspección interior de ductos Zona Sur Centro.",
-      "link": "https://www.reforma.com/desecha-cenagas-7-empresas-en-licitacion-de-gasoducto/ar3337388",
-      "fecha": "22 Dec 2026, 14:20 hrs"
+      "titulo": "Denuncian: empieza a escasear gasolina y diesel",
+      "resumen": "Debido a deficiencia sde Pemex, en distintos sectores del Área Metropolitana de Monterrey comenzaron a registrar desabasto de combustible.",
+      "link": "https://www.reforma.com/denuncian-empieza-a-escasear-gasolina-y-diesel/ar3337704",
+      "fecha": "23 Dec 2026, 05:02 hrs"
     }
   ]
 }
