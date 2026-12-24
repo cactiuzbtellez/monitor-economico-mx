@@ -1,34 +1,7 @@
 {
-  "actualizado": "24/12/2026 13:47 hrs",
+  "actualizado": "24/12/2026 17:55 hrs",
   "total": 24,
   "noticias": [
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
-      "resumen": "Al cierre de noviembre, 33.8 millones de personas estaban en el mercado laboral informal",
-      "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
-      "fecha": "24 Dec 2026, 13:09 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
-      "resumen": "El país asiático advierte que la iniciativa aprobada por el Congreso estadounidense pone en riesgo los acuerdos comerciales entre ambas potencias y la cooperación tecnológica internacional.",
-      "link": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
-      "fecha": "24 Dec 2026, 10:22 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Hacienda cierra 2026 con subsidio a la Magna; duplica el cobro de IEPS al diésel en diciembre",
-      "resumen": "El gobierno aumentará los estímulos fiscales a la gasolina regular y al diésel en los últimos seis días del año, mientras que la Premium se mantendrá sin apoyos.",
-      "link": "https://expansion.mx/economia/2026/12/24/hacienda-cierra-2026-con-subsidio-a-la-magna-duplica-el-cobro-de-ieps-al-diesel-en-diciembre",
-      "fecha": "24 Dec 2026, 07:35 hrs"
-    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -73,6 +46,33 @@
       "resumen": "De acuerdo con el Inegi, entre enero y octubre de 2026 tuvo un crecimiento en cifras anuales de 2.11%.",
       "link": "https://expansion.mx/economia/2026/12/23/construccion-y-agroindustria-impulsan-el-igae-crece-0-5-y-anota-mejor-desempeno-en-3-anos",
       "fecha": "23 Dec 2026, 11:45 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El jitomate y el transporte aéreo disparan la inflación a 4.68% en la primera quincena de diciembre",
+      "resumen": "Los precios subieron 1.02% en los primeros 15 días de diciembre, el mayor incremento desde enero de 2017, y llevaron a la inflación anual nuevamente por encima del umbral de 4% que tiene por objetivo …",
+      "link": "https://expansion.mx/economia/2026/12/23/inflacion-mexico-se-dispara-diciembre-jitomate-y-vuelos",
+      "fecha": "23 Dec 2026, 06:54 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Los seguros de gastos médicos seguirán elevados por IVA y tipo de cambio en 2027",
+      "resumen": "La inflación médica en México supera el doble dígito desde 2023 y seguirá así el próximo año, de acuerdo con la firma WTW; pese a la reforma a gastos médicos mayores, las pólizas en el país se mantend…",
+      "link": "https://expansion.mx/economia/2026/12/23/contratar-seguro-gastos-medicos-seguira-caro-2027-dolar",
+      "fecha": "23 Dec 2026, 05:55 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Reforma a los seguros de gastos médicos ya es ley; portabilidad deberá esperar reglamentación secundaria",
+      "resumen": "La CNSF tendrá 180 días para emitir las reglas que permitirán a los usuarios cambiar de aseguradora con reconocimiento de antigüedad y periodos de espera.",
+      "link": "https://expansion.mx/economia/2026/12/23/reforma-a-los-seguros-de-gastos-medicos-ya-es-ley-portabilidad-debera-esperar-leyes-secundarias",
+      "fecha": "23 Dec 2026, 05:24 hrs"
     },
     {
       "fuente": "Expansión",
