@@ -1,7 +1,16 @@
 {
-  "actualizado": "23/12/2026 23:37 hrs",
+  "actualizado": "24/12/2026 07:19 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ley de economía digital: pagos con tarjetas en gasolineras y casetas rompen récord en 2026",
+      "resumen": "Entre enero y noviembre se registraron 910.5 millones de operaciones con tarjetas bancarias en ambos giros, un máximo desde 2023, mientras el gobierno prepara la eliminación gradual de efectivo a part…",
+      "link": "https://expansion.mx/economia/2026/12/24/pagos-tarjeta-gasolineras-y-casetas-record-2026",
+      "fecha": "24 Dec 2026, 05:20 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -64,15 +73,6 @@
       "resumen": "La CNSF tendrá 180 días para emitir las reglas que permitirán a los usuarios cambiar de aseguradora con reconocimiento de antigüedad y periodos de espera.",
       "link": "https://expansion.mx/economia/2026/12/23/reforma-a-los-seguros-de-gastos-medicos-ya-es-ley-portabilidad-debera-esperar-leyes-secundarias",
       "fecha": "23 Dec 2026, 05:24 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "México registra menos crédito bancario por habitante que Guatemala y Colombia",
-      "resumen": "En una década, el saldo de crédito bancario aumentó 87.3%, al pasar de 1,834 dólares en 2015 a 3,435 dólares por persona en 2025. Sin embargo, otras economías de AL registraron un mayor dinamismo.",
-      "link": "https://expansion.mx/economia/2026/12/22/mexico-registra-menos-credito-bancario-por-habitante-que-guatemala-y-colombia",
-      "fecha": "22 Dec 2026, 14:00 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,55 +150,55 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suben 9% acciones de Nissan por charlas de fusión con Honda",
-      "resumen": "Las acciones de Nissan se elevaron hasta 9.31% tras conversaciones sobre una posible fusión con Honda y una alianza con Toyota.",
-      "link": "https://www.reforma.com/suben-9-acciones-de-nissan-por-charlas-de-fusion-con-honda/ar3338243",
-      "fecha": "23 Dec 2026, 20:47 hrs"
+      "titulo": "Se encarecen vuelos 8% por guerra y combustible",
+      "resumen": "De enero a noviembre de este año, viajar en avión en México se encareció 8.03 por ciento, de acuerdo con datos del Inegi.",
+      "link": "https://www.reforma.com/se-encarecen-vuelos-8-por-guerra-y-combustible/ar3338333",
+      "fecha": "24 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevén 13 mil 800 mdd en 46 centrales eléctricas renovables",
-      "resumen": "Con los 46 proyectos para construir centrales eléctricas renovables se prevé una inversión de 14 mil 800 millones de dólares, informó CFE.",
-      "link": "https://www.reforma.com/preven-13-mil-800-mdd-en-46-centrales-electricas-renovables/ar3338305",
-      "fecha": "23 Dec 2026, 21:24 hrs"
+      "titulo": "Revela Mundial opacidad fiscal",
+      "resumen": "Pese al optimismo económico por el Mundial de futbol, el evento puso en evidencia grandes pendientes en materia de transparencia fiscal.",
+      "link": "https://www.reforma.com/revela-mundial-opacidad-fiscal/ar3338326",
+      "fecha": "24 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Da GAFI 3 años a México para reforzar combate al lavado",
-      "resumen": "GAFI dio a México un plazo de tres años para ejecutar acciones clave recomendadas para combatir el lavado de dinero.",
-      "link": "https://www.reforma.com/da-gafi-3-anos-a-mexico-para-reforzar-combate-al-lavado/ar3338121",
-      "fecha": "23 Dec 2026, 15:34 hrs"
+      "titulo": "Apoyan autoconsumo en parques industriales",
+      "resumen": "Los 100 nuevos parques industriales hacia 2030 demandarían 3 mil 500 MW e inversión de más de 6 mil millones de dólares.",
+      "link": "https://www.reforma.com/apoyan-autoconsumo-en-parques-industriales/ar3338324",
+      "fecha": "24 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Subirán 0.52% costos de empresas con alza de salario mínimo",
-      "resumen": "El alza de 10.5 por ciento al salario mínimo, tendrá un impacto de 0.52 %, en promedio, en los costos empresariales, dijo la Conasami.",
-      "link": "https://www.reforma.com/subiran-0-52-costos-de-empresas-con-alza-de-salario-minimo/ar3337990",
-      "fecha": "23 Dec 2026, 14:35 hrs"
+      "titulo": "Dispara Guerrero sus exportaciones",
+      "resumen": "Guerrero registró el mayor crecimiento anual de las exportaciones durante el tercer trimestre con un incremento de 271.9%, informó Inegi.",
+      "link": "https://www.reforma.com/dispara-guerrero-sus-exportaciones/ar3338318",
+      "fecha": "24 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Rechaza Axtel señalamientos de Flo Networks",
-      "resumen": "CTAXTEL y Axtel rechazaron señalamientos de Flo Networks sobre la falta de autorizaciones corporativas necesarias para avanzar con su OPA.",
-      "link": "https://www.reforma.com/rechaza-axtel-senalamientos-de-flo-networks/ar3338082",
-      "fecha": "23 Dec 2026, 14:35 hrs"
+      "titulo": "Acecha riesgo cuántico a sitios web de México",
+      "resumen": "Alrededor de 230 mil dominios de internet con extensión .mx carecen de mecanismos de intercambio de claves poscuánticas, advirtió Hostinger.",
+      "link": "https://www.reforma.com/acecha-riesgo-cuantico-a-sitios-web-de-mexico/ar3338313",
+      "fecha": "24 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Crecen exportaciones 31.2% e imponen marca en 792,618 mdd",
-      "resumen": "El valor de la exportación total del País ascendió a un máximo histórico por 792 mil 618 millones de dólares en enero-noviembre de 2026.",
-      "link": "https://www.reforma.com/crecen-exportaciones-31-2-e-imponen-marca-en-792-618-mdd/ar3337993",
-      "fecha": "23 Dec 2026, 12:30 hrs"
+      "titulo": "Ve la vivienda un buen panorama para 2027",
+      "resumen": "La vivienda perfila un mejor 2027 en créditos y obras, pero depende de costos, tierra y certeza regulatoria, aseguró Monopolio.",
+      "link": "https://www.reforma.com/ve-la-vivienda-un-buen-panorama-para-2027/ar3338310",
+      "fecha": "24 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
@@ -213,10 +213,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra crudo con baja de 3.5%",
-      "resumen": "Los precios del petróleo cayeron de nuevo, tras los comentarios del Presidente Trump sobre no tener prisa por reanudar la guerra con Irán.",
-      "link": "https://www.reforma.com/cierra-crudo-con-baja-de-3-5/ar3338104",
-      "fecha": "23 Dec 2026, 15:34 hrs"
+      "titulo": "Suben 9% acciones de Nissan por charlas de fusión con Honda",
+      "resumen": "Las acciones de Nissan se elevaron hasta 9.31% tras conversaciones sobre una posible fusión con Honda y una alianza con Toyota.",
+      "link": "https://www.reforma.com/suben-9-acciones-de-nissan-por-charlas-de-fusion-con-honda/ar3338243",
+      "fecha": "23 Dec 2026, 20:47 hrs"
     }
   ]
 }
