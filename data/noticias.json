@@ -1,5 +1,5 @@
 {
-  "actualizado": "23/12/2026 17:57 hrs",
+  "actualizado": "23/12/2026 23:37 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,42 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "COOP Spirits entra al negocio del vino y aspira a ser uno de sus tres principales distribuidores en México",
+      "resumen": "La distribuidora prevé que los vinos representen hasta 25% de sus ventas en el primer año y la mitad del negocio en tres años. Su portafolio incluye marcas como Faustino, Juan Gil, Casas del Bosque y …",
+      "link": "https://expansion.mx/empresas/2026/12/23/coop-spirits-mercado-vino-mexico-distribuidores",
+      "fecha": "23 Dec 2026, 16:07 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Horario de Sam’s Club y Costco el 24 y 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
+      "resumen": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
+      "link": "https://expansion.mx/empresas/2026/12/23/horario-de-sams-club-y-costco-el-24-y-25-de-diciembre",
+      "fecha": "23 Dec 2026, 15:32 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Empresas cambian de manos, cierran plantas y reordenan sus negocios en México en 2026",
+      "resumen": "Telefónica y AT&amp;T acordaron la venta de sus operaciones, Magnicharters enfrenta problemas financieros y compañías como Nissan, Toyota y Stanley Black & Decker modificaron su presencia industrial e…",
+      "link": "https://expansion.mx/empresas/2026/12/23/empresas-que-cerraron-vendieron-negocios-mexico-2026",
+      "fecha": "23 Dec 2026, 15:03 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Mexicana, Aeroméxico, Volaris y Viva lanzan promociones en este fin de año con vuelos de menos de 500 pesos",
+      "resumen": "En medio de un clima inflacionario impulsado por el aumento en el precio de la turbosina, las aerolíneas aprovechan esta temporada vacacional",
+      "link": "https://expansion.mx/empresas/2026/12/23/mexicana-aeromexico-volaris-viva-vuelos-economicos-fin-2026",
+      "fecha": "23 Dec 2026, 14:34 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "Tiendas 3B se acerca a las 4,000 sucursales y Bara quiere llegar a 5,000 dentro de cinco años",
       "resumen": "Tiendas 3B ya opera más de 3,000 establecimientos y considera que el mercado mexicano tiene potencial para llegar hasta 14,000, mientras FEMSA busca avanzar con Bara.",
       "link": "https://expansion.mx/empresas/2026/12/23/tiendas-3b-sucursales-bara-quiere-competir-5000-sucursales",
@@ -111,40 +147,22 @@
       "fecha": "22 Dec 2026, 14:33 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Viva y Volaris aceptan condiciones de la Comisión Antimonopolios para evitar que su fusión encarezca los vuelos",
-      "resumen": "Las aerolíneas consideran viables las medidas que el regulador resolvió y que buscan mantener tarifas bajas, evitar alzas en el equipaje y ampliar la oferta de vuelos tras su integración.",
-      "link": "https://expansion.mx/empresas/2026/12/22/subiran-vuelos-viva-volaris-fusion-condiciones",
-      "fecha": "22 Dec 2026, 12:53 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Suben 9% acciones de Nissan por charlas de fusión con Honda",
+      "resumen": "Las acciones de Nissan se elevaron hasta 9.31% tras conversaciones sobre una posible fusión con Honda y una alianza con Toyota.",
+      "link": "https://www.reforma.com/suben-9-acciones-de-nissan-por-charlas-de-fusion-con-honda/ar3338243",
+      "fecha": "23 Dec 2026, 20:47 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La Comisión Antimonopolio autoriza fusión de Viva y Volaris, pero con condiciones para contener su poder de mercado",
-      "resumen": "El regulador aprobó la integración que concentrará 73% del mercado aéreo, pero obligó a las aerolíneas a mantener tarifas bajas, sumar 1.4 millones de asientos al año y abrir 45 rutas en cinco años.",
-      "link": "https://expansion.mx/empresas/2026/12/22/cna-aprueba-fusion-viva-volaris-impone-medidas",
-      "fecha": "22 Dec 2026, 09:44 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Warner reduce su oferta en televisión de paga y apuesta por concentrar contenidos en streaming",
-      "resumen": "Warner retirará cuatro señales de México a partir de enero de 2027, una decisión que acentúa la reducción de contenidos lineales para la TV de paga frente al crecimiento del streaming.",
-      "link": "https://expansion.mx/empresas/2026/12/22/fusion-paramount-warner-apaga-canales-tv-paga-mexico",
-      "fecha": "22 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
-      "resumen": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
-      "link": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
-      "fecha": "21 Dec 2026, 20:44 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Prevén 13 mil 800 mdd en 46 centrales eléctricas renovables",
+      "resumen": "Con los 46 proyectos para construir centrales eléctricas renovables se prevé una inversión de 14 mil 800 millones de dólares, informó CFE.",
+      "link": "https://www.reforma.com/preven-13-mil-800-mdd-en-46-centrales-electricas-renovables/ar3338305",
+      "fecha": "23 Dec 2026, 21:24 hrs"
     },
     {
       "fuente": "Reforma",
@@ -186,24 +204,6 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra crudo con baja de 3.5%",
-      "resumen": "Los precios del petróleo cayeron de nuevo, tras los comentarios del Presidente Trump sobre no tener prisa por reanudar la guerra con Irán.",
-      "link": "https://www.reforma.com/cierra-crudo-con-baja-de-3-5/ar3338104",
-      "fecha": "23 Dec 2026, 15:34 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cerrarán por Navidad sucursales bancarias",
-      "resumen": "Las sucursales bancarias suspenderán sus operaciones al público este viernes 25 de diciembre por la celebración de Navidad, dijo la ABM.",
-      "link": "https://www.reforma.com/cerraran-por-navidad-sucursales-bancarias/ar3337971",
-      "fecha": "23 Dec 2026, 11:21 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
       "titulo": "El cuento de las 40 horas",
       "resumen": "La semana laboral de 48 horas, como la conocimos, está prácticamente muerta.",
       "link": "https://www.reforma.com/el-cuento-de-las-40-horas/ar3337677",
@@ -213,10 +213,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Tiene IGAE su mejor desempeño en 3 años; sube 2.11%",
-      "resumen": "De enero a octubre de 2026, el Indicador Global de la Actividad Económica subió 2.11 por ciento anual.",
-      "link": "https://www.reforma.com/tiene-igae-su-mejor-desempeno-en-3-anos-sube-2-11/ar3337924",
-      "fecha": "23 Dec 2026, 10:06 hrs"
+      "titulo": "Cierra crudo con baja de 3.5%",
+      "resumen": "Los precios del petróleo cayeron de nuevo, tras los comentarios del Presidente Trump sobre no tener prisa por reanudar la guerra con Irán.",
+      "link": "https://www.reforma.com/cierra-crudo-con-baja-de-3-5/ar3338104",
+      "fecha": "23 Dec 2026, 15:34 hrs"
     }
   ]
 }
