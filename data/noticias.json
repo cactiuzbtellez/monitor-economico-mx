@@ -1,7 +1,16 @@
 {
-  "actualizado": "25/12/2026 12:32 hrs",
+  "actualizado": "25/12/2026 17:18 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
+      "resumen": "Cuatro de cada 10 bancos en México registran niveles de morosidad superiores al indicador del sistema financiero. Ualá, Openbank y Nu destacan entre las instituciones con mayores índices.",
+      "link": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
+      "fecha": "25 Dec 2026, 08:00 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México logra su mayor superávit comercial en seis años",
-      "resumen": "En noviembre, el auge de las exportaciones de equipos electrónicos para centros de datos impulsa el comercio exterior, aunque Banamex anticipa una moderación en su ritmo de crecimiento en 2027.",
-      "link": "https://expansion.mx/economia/2026/12/23/mexico-logra-su-mayor-superavit-comercial-en-seis-anos",
-      "fecha": "23 Dec 2026, 12:21 hrs"
+      "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
+      "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
+      "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
+      "fecha": "25 Dec 2026, 13:08 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
+      "resumen": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
+      "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
+      "fecha": "25 Dec 2026, 11:32 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "El registro telefónico redujo la portabilidad numérica, pero benefició a Telcel y Bait",
+      "resumen": "La portabilidad perdió dinamismo con el nuevo registro telefónico, al caer 13.2%, pero Telcel y Bait concentraron las mayores ganancias de usuarios",
+      "link": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait",
+      "fecha": "25 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -120,58 +147,31 @@
       "fecha": "24 Dec 2026, 07:00 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Walmart, Chedraui, Soriana y La Comer enfrentan una Navidad de menor crecimiento",
-      "resumen": "El aguinaldo y las celebraciones elevan las compras de alimentos, bebidas y productos de temporada, pero los resultados de las cadenas muestras que diciembre no garantiza un mayor aumento en ventas.",
-      "link": "https://expansion.mx/empresas/2026/12/24/supermercados-oferta-navidad-menor-crecimiento",
-      "fecha": "24 Dec 2026, 05:20 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "COOP Spirits entra al negocio del vino y aspira a ser uno de sus tres principales distribuidores en México",
-      "resumen": "La distribuidora prevé que los vinos representen hasta 25% de sus ventas en el primer año y la mitad del negocio en tres años. Su portafolio incluye marcas como Faustino, Juan Gil, Casas del Bosque y …",
-      "link": "https://expansion.mx/empresas/2026/12/23/coop-spirits-mercado-vino-mexico-distribuidores",
-      "fecha": "23 Dec 2026, 16:07 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Horario de Sam’s Club y Costco el 24 y 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
-      "resumen": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
-      "link": "https://expansion.mx/empresas/2026/12/23/horario-de-sams-club-y-costco-el-24-y-25-de-diciembre",
-      "fecha": "23 Dec 2026, 15:32 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Se enfrentan lentes inteligentes a oposición por privacidad",
+      "resumen": "Un tribunal ordenó a Meta suspender de inmediato la venta de sus gafas inteligentes en Países Bajos ante la creciente demanda de privacidad.",
+      "link": "https://www.reforma.com/se-enfrentan-lentes-inteligentes-a-oposicion-por-privacidad/ar3338674",
+      "fecha": "25 Dec 2026, 14:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Se encarecen vuelos 8% por guerra y combustible",
-      "resumen": "De enero a noviembre de este año, viajar en avión en México se encareció 8.03 por ciento, de acuerdo con datos del Inegi.",
-      "link": "https://www.reforma.com/se-encarecen-vuelos-8-por-guerra-y-combustible/ar3338333",
-      "fecha": "24 Dec 2026, 05:02 hrs"
+      "titulo": "Teme sector privado de Cuba ser blanco de sanciones de Trump",
+      "resumen": "La inclusión de la consultora cubana Multiserf SRL en la lista negra de EU genera temor en empresarios de la isla de que también les ocurra.",
+      "link": "https://www.reforma.com/teme-sector-privado-de-cuba-ser-blanco-de-sanciones-de-trump/ar3338671",
+      "fecha": "25 Dec 2026, 14:32 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Atribuye SHCP alza del jitomate a cambios comerciales con EU",
-      "resumen": "El encarecimiento del jitomate estuvo influenciado por cambios en las condiciones de acceso al mercado de Estados Unidos, indicó la SHCP.",
-      "link": "https://www.reforma.com/atribuye-shcp-alza-del-jitomate-a-cambios-comerciales-con-eu/ar3338535",
-      "fecha": "24 Dec 2026, 16:47 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Aporta Lego NL 35% de ventas globales",
-      "resumen": "Si de construir con bricks de Lego se trata, la planta de Nuevo León tiene mucho de qué presumir: concentra el 35% de la producción mundial",
-      "link": "https://www.reforma.com/aporta-lego-nl-35-de-ventas-globales/ar3338348",
-      "fecha": "25 Dec 2026, 07:57 hrs"
+      "titulo": "Aprueba CRT consulta pública para licitación 5G",
+      "resumen": "La CRT hará consulta pública para la licitación de la red 5G que busca ampliar la cobertura y modernizar las redes móviles.",
+      "link": "https://www.reforma.com/aprueba-crt-consulta-publica-para-licitacion-5g/ar3338648",
+      "fecha": "25 Dec 2026, 12:44 hrs"
     },
     {
       "fuente": "Reforma",
@@ -195,15 +195,6 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte China represalias a EU por control de exportaciones",
-      "resumen": "China dijo que \"sin duda tomará contramedidas contundentes\" si se promulga un proyecto de ley estadounidense de control de exportaciones.",
-      "link": "https://www.reforma.com/advierte-china-represalias-a-eu-por-control-de-exportaciones/ar3338577",
-      "fecha": "25 Dec 2026, 07:57 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
       "titulo": "Afirman que Honda se acercó a Nissan para estrechar vínculos",
       "resumen": "Honda Motor se ha puesto en contacto con Nissan Motor para reforzar sus vínculos, incluso mediante una alianza de capital.",
       "link": "https://www.reforma.com/afirman-que-honda-se-acerco-a-nissan-para-estrechar-vinculos/ar3338587",
@@ -213,10 +204,19 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Apoyan autoconsumo en parques industriales",
-      "resumen": "Los 100 nuevos parques industriales hacia 2030 demandarían 3 mil 500 MW e inversión de más de 6 mil millones de dólares.",
-      "link": "https://www.reforma.com/apoyan-autoconsumo-en-parques-industriales/ar3338324",
-      "fecha": "24 Dec 2026, 05:02 hrs"
+      "titulo": "Advierte China represalias a EU por control de exportaciones",
+      "resumen": "China dijo que 'sin duda tomará contramedidas contundentes' si Estados Unidos promulga un proyecto de ley sobre control de exportaciones.",
+      "link": "https://www.reforma.com/advierte-china-represalias-a-eu-por-control-de-exportaciones/ar3338577",
+      "fecha": "25 Dec 2026, 07:57 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Se prepara Sam Altman para el fin del mundo",
+      "resumen": "Jefe de OpenAI ha gastado 30 mdd en compra y modernización de propiedad en California en la que habría un refugio ante posibles catástrofes.",
+      "link": "https://www.reforma.com/se-prepara-sam-altman-para-el-fin-del-mundo/ar3338439",
+      "fecha": "25 Dec 2026, 06:21 hrs"
     }
   ]
 }
