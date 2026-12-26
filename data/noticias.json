@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/12/2026 17:18 hrs",
+  "actualizado": "25/12/2026 22:46 hrs",
   "total": 24,
   "noticias": [
     {
@@ -150,6 +150,24 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Corta peso 5 semanas con depreciación; cotiza dólar a $19.86",
+      "resumen": "En una semana de altibajos, entre el 18 y 25 de diciembre, el dólar bajó 24.94 centavos en el mercado internacional, a 19.8616 unidades.",
+      "link": "https://www.reforma.com/corta-peso-5-semanas-con-depreciacion-cotiza-dolar-a-19-86/ar3338769",
+      "fecha": "25 Dec 2026, 19:26 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Gana BMV 1.41% en la semana de Navidad",
+      "resumen": "En semana corta por Navidad, la Bolsa Mexicana de Valores avanzó 1.41 por ciento, a 70 mil 820.65 puntos, con 28 emisoras al alza.",
+      "link": "https://www.reforma.com/gana-bmv-1-41-en-la-semana-de-navidad/ar3338730",
+      "fecha": "25 Dec 2026, 17:21 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Se enfrentan lentes inteligentes a oposición por privacidad",
       "resumen": "Un tribunal ordenó a Meta suspender de inmediato la venta de sus gafas inteligentes en Países Bajos ante la creciente demanda de privacidad.",
       "link": "https://www.reforma.com/se-enfrentan-lentes-inteligentes-a-oposicion-por-privacidad/ar3338674",
@@ -199,24 +217,6 @@
       "resumen": "Honda Motor se ha puesto en contacto con Nissan Motor para reforzar sus vínculos, incluso mediante una alianza de capital.",
       "link": "https://www.reforma.com/afirman-que-honda-se-acerco-a-nissan-para-estrechar-vinculos/ar3338587",
       "fecha": "25 Dec 2026, 08:33 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Advierte China represalias a EU por control de exportaciones",
-      "resumen": "China dijo que 'sin duda tomará contramedidas contundentes' si Estados Unidos promulga un proyecto de ley sobre control de exportaciones.",
-      "link": "https://www.reforma.com/advierte-china-represalias-a-eu-por-control-de-exportaciones/ar3338577",
-      "fecha": "25 Dec 2026, 07:57 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Se prepara Sam Altman para el fin del mundo",
-      "resumen": "Jefe de OpenAI ha gastado 30 mdd en compra y modernización de propiedad en California en la que habría un refugio ante posibles catástrofes.",
-      "link": "https://www.reforma.com/se-prepara-sam-altman-para-el-fin-del-mundo/ar3338439",
-      "fecha": "25 Dec 2026, 06:21 hrs"
     }
   ]
 }
