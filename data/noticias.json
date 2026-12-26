@@ -1,5 +1,5 @@
 {
-  "actualizado": "26/12/2026 05:27 hrs",
+  "actualizado": "26/12/2026 11:23 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,6 +78,15 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
+      "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
+      "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
+      "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
+      "fecha": "25 Dec 2026, 13:08 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
       "titulo": "Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
       "resumen": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
       "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
@@ -136,15 +145,6 @@
       "resumen": "Los proyectos, que involucran a 17 grupos empresariales, sumarán 9,203 megawatts de capacidad renovable y prevén iniciar su construcción durante el próximo año.",
       "link": "https://expansion.mx/empresas/2026/12/24/cfe-pone-reglas-inversion-privada-dinero-sener-energia-renovable",
       "fecha": "24 Dec 2026, 07:00 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Walmart, Chedraui, Soriana y La Comer enfrentan una Navidad de menor crecimiento",
-      "resumen": "El aguinaldo y las celebraciones elevan las compras de alimentos, bebidas y productos de temporada, pero los resultados de las cadenas muestras que diciembre no garantiza un mayor aumento en ventas.",
-      "link": "https://expansion.mx/empresas/2026/12/24/supermercados-oferta-navidad-menor-crecimiento",
-      "fecha": "24 Dec 2026, 05:20 hrs"
     },
     {
       "fuente": "Reforma",
