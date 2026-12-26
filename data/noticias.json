@@ -1,7 +1,16 @@
 {
-  "actualizado": "26/12/2026 11:23 hrs",
+  "actualizado": "26/12/2026 15:26 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
+      "resumen": "Tras el reacomodo por la salida de CIBanco, Actinver ocupa el primer lugar en la administración fiduciaria; bancos se preparan para mayores exigencias en la identificación del origen de  recursos y de…",
+      "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
+      "fecha": "26 Dec 2026, 09:30 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Inflación en México cerrará 2026 arriba de 4% y en 2027 se mantendrá lejos de la meta de Banxico",
-      "resumen": "Para analistas, el escenario en precios se ha complicado al cierre del año, aunado a las presiones por tipo de cambio e incremento al salario mínimo que anticipan una dura cuesta de enero",
-      "link": "https://expansion.mx/economia/2026/12/23/inflacion-en-mexico-cerrara-2026-arriba-de-4-y-en-2027-se-mantendra-lejos-de-la-meta-de-banxico",
-      "fecha": "23 Dec 2026, 15:01 hrs"
+      "titulo": "El mapa de vuelos cambiará en 2027 con Aeroméxico, Volaris, Viva y Mexicana preparan nuevas rutas",
+      "resumen": "Dentro de las estrategias de algunas aerolíneas que operan en el país está la extensión de sus rutas nacionales e internacionales a lo largo de 2027.",
+      "link": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana",
+      "fecha": "26 Dec 2026, 14:06 hrs"
     },
     {
       "fuente": "Expansión",
@@ -136,15 +145,6 @@
       "resumen": "La cadena francesa combina una oferta de más de 65 disciplinas con marcas propias y formatos de tienda de distintos tamaños.",
       "link": "https://expansion.mx/empresas/2026/12/24/decathlon-adapta-tiendas-deportes-mexico",
       "fecha": "24 Dec 2026, 11:30 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Sener asigna 46 proyectos de energía renovable que atraerán 13,800 mdd de inversión privada",
-      "resumen": "Los proyectos, que involucran a 17 grupos empresariales, sumarán 9,203 megawatts de capacidad renovable y prevén iniciar su construcción durante el próximo año.",
-      "link": "https://expansion.mx/empresas/2026/12/24/cfe-pone-reglas-inversion-privada-dinero-sener-energia-renovable",
-      "fecha": "24 Dec 2026, 07:00 hrs"
     },
     {
       "fuente": "Reforma",
