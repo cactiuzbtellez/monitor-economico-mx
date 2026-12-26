@@ -1,5 +1,5 @@
 {
-  "actualizado": "25/12/2026 22:46 hrs",
+  "actualizado": "26/12/2026 05:27 hrs",
   "total": 24,
   "noticias": [
     {
@@ -78,15 +78,6 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
-      "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
-      "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
-      "fecha": "25 Dec 2026, 13:08 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
       "titulo": "Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
       "resumen": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
       "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
@@ -147,6 +138,69 @@
       "fecha": "24 Dec 2026, 07:00 hrs"
     },
     {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "Walmart, Chedraui, Soriana y La Comer enfrentan una Navidad de menor crecimiento",
+      "resumen": "El aguinaldo y las celebraciones elevan las compras de alimentos, bebidas y productos de temporada, pero los resultados de las cadenas muestras que diciembre no garantiza un mayor aumento en ventas.",
+      "link": "https://expansion.mx/empresas/2026/12/24/supermercados-oferta-navidad-menor-crecimiento",
+      "fecha": "24 Dec 2026, 05:20 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Amenaza la deuda calificación de México",
+      "resumen": "La deuda bruta del sector público federal, un indicador clave para agencias calificadoras, aumentó de 54.9% del PIB en 2025 a 57.4 en 2026.",
+      "link": "https://www.reforma.com/amenaza-la-deuda-calificacion-de-mexico/ar3338835",
+      "fecha": "26 Dec 2026, 05:00 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Resurgen ventas de CD de música",
+      "resumen": "Las ventas de CD en Estados Unidos aumentaron 16% a tasa anual en el primer semestre de 2026, a 16.3 millones de unidades.",
+      "link": "https://www.reforma.com/resurgen-ventas-de-cd-de-musica/ar3338694",
+      "fecha": "26 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Los nuevos ayudantes de Santa",
+      "resumen": "FedEx, DHL están desplegando más robots, IA y camiones autónomos que nunca para hacer frente a la intensa demanda de la temporada navideña",
+      "link": "https://www.reforma.com/los-nuevos-ayudantes-de-santa/ar3338619",
+      "fecha": "26 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Prevén repunte precio del oro en 2027",
+      "resumen": "Se espera que los precios del oro repunten en 2027, después de que el metal sufriera su mayor caída anual en 13 años, según encuesta del FT.",
+      "link": "https://www.reforma.com/preven-repunte-precio-del-oro-en-2027/ar3338615",
+      "fecha": "26 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Los 'mayordomos' espirituales de Silicon Valley",
+      "resumen": "Brujos, videntes y astrólogos están encontrando clientes lucrativos y llenos de ansiedad entre la élite tecnológica.",
+      "link": "https://www.reforma.com/los-mayordomos-espirituales-de-silicon-valley/ar3338612",
+      "fecha": "26 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Extiende China su dominio manufacturero",
+      "resumen": "Mientras que en el 2000 China aportaba apenas el 5% de la producción manufacturera mundial, actualmente su participación alcanza el 30%.",
+      "link": "https://www.reforma.com/extiende-china-su-dominio-manufacturero/ar3338603",
+      "fecha": "26 Dec 2026, 05:02 hrs"
+    },
+    {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
@@ -163,60 +217,6 @@
       "resumen": "En semana corta por Navidad, la Bolsa Mexicana de Valores avanzó 1.41 por ciento, a 70 mil 820.65 puntos, con 28 emisoras al alza.",
       "link": "https://www.reforma.com/gana-bmv-1-41-en-la-semana-de-navidad/ar3338730",
       "fecha": "25 Dec 2026, 17:21 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Se enfrentan lentes inteligentes a oposición por privacidad",
-      "resumen": "Un tribunal ordenó a Meta suspender de inmediato la venta de sus gafas inteligentes en Países Bajos ante la creciente demanda de privacidad.",
-      "link": "https://www.reforma.com/se-enfrentan-lentes-inteligentes-a-oposicion-por-privacidad/ar3338674",
-      "fecha": "25 Dec 2026, 14:40 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Teme sector privado de Cuba ser blanco de sanciones de Trump",
-      "resumen": "La inclusión de la consultora cubana Multiserf SRL en la lista negra de EU genera temor en empresarios de la isla de que también les ocurra.",
-      "link": "https://www.reforma.com/teme-sector-privado-de-cuba-ser-blanco-de-sanciones-de-trump/ar3338671",
-      "fecha": "25 Dec 2026, 14:32 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Aprueba CRT consulta pública para licitación 5G",
-      "resumen": "La CRT hará consulta pública para la licitación de la red 5G que busca ampliar la cobertura y modernizar las redes móviles.",
-      "link": "https://www.reforma.com/aprueba-crt-consulta-publica-para-licitacion-5g/ar3338648",
-      "fecha": "25 Dec 2026, 12:44 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Eclipsa el Cybercab de Tesla a Waymo en 2026",
-      "resumen": "En 2026, Waymo logró grandes avances con su servicio de robotaxis, pero se ha visto eclipsado por un vehículo reluciente y dorado: Cybercab.",
-      "link": "https://www.reforma.com/eclipsa-el-cybercab-de-tesla-a-waymo-en-2026/ar3338632",
-      "fecha": "25 Dec 2026, 11:40 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cancelan miles de vuelos en EU por tormenta invernal",
-      "resumen": "Una fuerte tormenta invernal está causando miles de retrasos y cancelaciones en plenas festividades navideñas en EU.",
-      "link": "https://www.reforma.com/cancelan-miles-de-vuelos-en-eu-por-tormenta-invernal/ar3338598",
-      "fecha": "25 Dec 2026, 09:36 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Afirman que Honda se acercó a Nissan para estrechar vínculos",
-      "resumen": "Honda Motor se ha puesto en contacto con Nissan Motor para reforzar sus vínculos, incluso mediante una alianza de capital.",
-      "link": "https://www.reforma.com/afirman-que-honda-se-acerco-a-nissan-para-estrechar-vinculos/ar3338587",
-      "fecha": "25 Dec 2026, 08:33 hrs"
     }
   ]
 }
