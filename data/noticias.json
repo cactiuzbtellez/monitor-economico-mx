@@ -1,16 +1,7 @@
 {
-  "actualizado": "26/12/2026 19:12 hrs",
+  "actualizado": "27/12/2026 02:16 hrs",
   "total": 24,
   "noticias": [
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
-      "resumen": "Tras el reacomodo por la salida de CIBanco, Actinver ocupa el primer lugar en la administración fiduciaria; bancos se preparan para mayores exigencias en la identificación del origen de  recursos y de…",
-      "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
-      "fecha": "26 Dec 2026, 09:30 hrs"
-    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -73,6 +64,15 @@
       "resumen": "Ambos países prolongaron hasta el 10 de julio del 2027 la tregua sobre los aranceles que se aplican. El secretario del Tesoro de EU, Scott Bessent, resaltó que la prioridad \"seguirá siendo siempre la …",
       "link": "https://expansion.mx/economia/2026/12/23/estados-unidos-y-china-firman-otra-tregua-en-la-guerra-comercial",
       "fecha": "23 Dec 2026, 16:51 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Inflación en México cerrará 2026 arriba de 4% y en 2027 se mantendrá lejos de la meta de Banxico",
+      "resumen": "Para analistas, el escenario en precios se ha complicado al cierre del año, aunado a las presiones por tipo de cambio e incremento al salario mínimo que anticipan una dura cuesta de enero",
+      "link": "https://expansion.mx/economia/2026/12/23/inflacion-en-mexico-cerrara-2026-arriba-de-4-y-en-2027-se-mantendra-lejos-de-la-meta-de-banxico",
+      "fecha": "23 Dec 2026, 15:01 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,9 +150,9 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Afirma SHCP que deuda de 56.4% del PIB es sostenible",
+      "titulo": "Defiende la SHCP deuda sostenible",
       "resumen": "SHCP afirmó que la deuda pública de México es sostenible y se ubica en niveles congruentes con la capacidad de pago del País.",
-      "link": "https://www.reforma.com/afirma-shcp-que-deuda-de-56-4-del-pib-es-sostenible/ar3339068",
+      "link": "https://www.reforma.com/defiende-la-shcp-deuda-sostenible/ar3339068",
       "fecha": "26 Dec 2026, 17:31 hrs"
     },
     {
