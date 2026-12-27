@@ -1,7 +1,16 @@
 {
-  "actualizado": "27/12/2026 02:16 hrs",
+  "actualizado": "27/12/2026 09:52 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
+      "resumen": "Tras el reacomodo por la salida de CIBanco, Actinver ocupa el primer lugar en la administración fiduciaria; bancos se preparan para mayores exigencias en la identificación del origen de  recursos y de…",
+      "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
+      "fecha": "26 Dec 2026, 09:30 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -64,15 +73,6 @@
       "resumen": "Ambos países prolongaron hasta el 10 de julio del 2027 la tregua sobre los aranceles que se aplican. El secretario del Tesoro de EU, Scott Bessent, resaltó que la prioridad \"seguirá siendo siempre la …",
       "link": "https://expansion.mx/economia/2026/12/23/estados-unidos-y-china-firman-otra-tregua-en-la-guerra-comercial",
       "fecha": "23 Dec 2026, 16:51 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Inflación en México cerrará 2026 arriba de 4% y en 2027 se mantendrá lejos de la meta de Banxico",
-      "resumen": "Para analistas, el escenario en precios se ha complicado al cierre del año, aunado a las presiones por tipo de cambio e incremento al salario mínimo que anticipan una dura cuesta de enero",
-      "link": "https://expansion.mx/economia/2026/12/23/inflacion-en-mexico-cerrara-2026-arriba-de-4-y-en-2027-se-mantendra-lejos-de-la-meta-de-banxico",
-      "fecha": "23 Dec 2026, 15:01 hrs"
     },
     {
       "fuente": "Expansión",
@@ -150,6 +150,24 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "¿Afecta la IA al mercado laboral? Todo apunta a ¡Sí!",
+      "resumen": "Desde el lanzamiento de ChatGPT, recién graduados de carreras más expuestas a la IA batallan más para encontrar empleo y ganan menos.",
+      "link": "https://www.reforma.com/afecta-la-ia-al-mercado-laboral-todo-apunta-a-si/ar3339099",
+      "fecha": "27 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Agotan extranjeros hoteles en Venezuela",
+      "resumen": "El repunte de los viajes de negocios eleva la ocupación hotelera en Venezuela y reactiva planes de expansión en zonas petroleras.",
+      "link": "https://www.reforma.com/agotan-extranjeros-hoteles-en-venezuela/ar3339095",
+      "fecha": "27 Dec 2026, 05:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Defiende la SHCP deuda sostenible",
       "resumen": "SHCP afirmó que la deuda pública de México es sostenible y se ubica en niveles congruentes con la capacidad de pago del País.",
       "link": "https://www.reforma.com/defiende-la-shcp-deuda-sostenible/ar3339068",
@@ -199,24 +217,6 @@
       "resumen": "Brujos, videntes y astrólogos están encontrando clientes lucrativos y llenos de ansiedad entre la élite tecnológica.",
       "link": "https://www.reforma.com/los-mayordomos-espirituales-de-silicon-valley/ar3338612",
       "fecha": "26 Dec 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Extiende China su dominio manufacturero",
-      "resumen": "Mientras que en el 2000 China aportaba apenas el 5% de la producción manufacturera mundial, actualmente su participación alcanza el 30%.",
-      "link": "https://www.reforma.com/extiende-china-su-dominio-manufacturero/ar3338603",
-      "fecha": "26 Dec 2026, 05:02 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Corta peso 5 semanas con depreciación; cotiza dólar a $19.86",
-      "resumen": "En una semana de altibajos, entre el 18 y 25 de diciembre, el dólar bajó 24.94 centavos en el mercado internacional, a 19.8616 unidades.",
-      "link": "https://www.reforma.com/corta-peso-5-semanas-con-depreciacion-cotiza-dolar-a-19-86/ar3338769",
-      "fecha": "25 Dec 2026, 19:26 hrs"
     }
   ]
 }
