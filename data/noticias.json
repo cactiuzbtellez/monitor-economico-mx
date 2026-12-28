@@ -1,7 +1,16 @@
 {
-  "actualizado": "27/12/2026 14:23 hrs",
+  "actualizado": "27/12/2026 18:37 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ahorro voluntario en las Afores choca con brecha salarial y educativa, dice Consar",
+      "resumen": "Del total de ahorradores voluntarios, el 42% de los aportantes son mujeres",
+      "link": "https://expansion.mx/economia/2026/12/27/ahorro-voluntario-en-las-afores-choca-con-brecha-salarial-y-educativa-informo-la-consar",
+      "fecha": "27 Dec 2026, 14:00 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -64,15 +73,6 @@
       "resumen": "Entre enero y noviembre se registraron 910.5 millones de operaciones con tarjetas bancarias en ambos giros, un máximo desde 2023, mientras el gobierno prepara la eliminación gradual de efectivo a part…",
       "link": "https://expansion.mx/economia/2026/12/24/pagos-tarjeta-gasolineras-y-casetas-record-2026",
       "fecha": "24 Dec 2026, 05:20 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Estados Unidos y China firman otra tregua en la guerra comercial",
-      "resumen": "Ambos países prolongaron hasta el 10 de julio del 2027 la tregua sobre los aranceles que se aplican. El secretario del Tesoro de EU, Scott Bessent, resaltó que la prioridad \"seguirá siendo siempre la …",
-      "link": "https://expansion.mx/economia/2026/12/23/estados-unidos-y-china-firman-otra-tregua-en-la-guerra-comercial",
-      "fecha": "23 Dec 2026, 16:51 hrs"
     },
     {
       "fuente": "Expansión",
