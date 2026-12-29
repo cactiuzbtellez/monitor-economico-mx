@@ -1,25 +1,7 @@
 {
-  "actualizado": "28/12/2026 20:10 hrs",
+  "actualizado": "29/12/2026 04:28 hrs",
   "total": 24,
   "noticias": [
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Las empresas sortearán el reto de comprobar operaciones al SAT en 2027",
-      "resumen": "Desde este año, las empresas deben armar una serie de evidencias para demostrar que sus facturas no son falsas, la prueba de fuego será luego de presentar la declaración anual 2026, y pedir saldos a f…",
-      "link": "https://expansion.mx/economia/2026/12/28/empresas-sat-declaracion-2026-materialidad",
-      "fecha": "28 Dec 2026, 17:21 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Ataque de EU agrava la crisis de Cuba; PIB caerá hasta 11.5% en 2026",
-      "resumen": "Antes de los bombardeos de EU, la Cepal recortó las previsiones  para Cuba. De cumplirse sus pronósticos para 2027, la economía de la isla caribeña perderá cerca de una quinta parte de su tamaño desde…",
-      "link": "https://expansion.mx/economia/2026/12/28/ataque-de-eu-agrava-la-crisis-de-cuba-pib-caera-hasta-11-5-en-2026",
-      "fecha": "28 Dec 2026, 16:00 hrs"
-    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -73,6 +55,24 @@
       "resumen": "La dependencia aseguró hay acuerdos con productores y cadenas comerciales; los supermercados se comprometieron a vender el jitomate sin margen de ganancia durante las próximas tres semanas",
       "link": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
       "fecha": "24 Dec 2026, 16:23 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
+      "resumen": "Al cierre de noviembre, 33.8 millones de personas estaban en el mercado laboral informal",
+      "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
+      "fecha": "24 Dec 2026, 13:09 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
+      "resumen": "El país asiático advierte que la iniciativa aprobada por el Congreso estadounidense pone en riesgo los acuerdos comerciales entre ambas potencias y la cooperación tecnológica internacional.",
+      "link": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
+      "fecha": "24 Dec 2026, 10:22 hrs"
     },
     {
       "fuente": "Expansión",
@@ -159,10 +159,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Caen bolsas de valores tras ataque a la isla",
-      "resumen": "Al agravase la incertidumbre geopolítica, el Nasdaq cedió 0.38 por ciento, el S&amp;P 500 0.16 por ciento y el Dow Jones 0.11 por ciento.",
-      "link": "https://www.reforma.com/caen-bolsas-de-valores-tras-ataque-a-la-isla/ar3339795",
-      "fecha": "28 Dec 2026, 15:25 hrs"
+      "titulo": "Actualizan subsidio para salarios más bajos",
+      "resumen": "El subsidio al empleo en México subirá a 635.38 pesos mensuales y beneficiará a trabajadores con ingresos de hasta 12 mil 699.39 pesos.",
+      "link": "https://www.reforma.com/actualizan-subsidio-para-salarios-mas-bajos/ar3339925",
+      "fecha": "28 Dec 2026, 20:39 hrs"
     },
     {
       "fuente": "Reforma",
