@@ -1,7 +1,43 @@
 {
-  "actualizado": "28/12/2026 12:37 hrs",
+  "actualizado": "28/12/2026 20:10 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Las empresas sortearán el reto de comprobar operaciones al SAT en 2027",
+      "resumen": "Desde este año, las empresas deben armar una serie de evidencias para demostrar que sus facturas no son falsas, la prueba de fuego será luego de presentar la declaración anual 2026, y pedir saldos a f…",
+      "link": "https://expansion.mx/economia/2026/12/28/empresas-sat-declaracion-2026-materialidad",
+      "fecha": "28 Dec 2026, 17:21 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ataque de EU agrava la crisis de Cuba; PIB caerá hasta 11.5% en 2026",
+      "resumen": "Antes de los bombardeos de EU, la Cepal recortó las previsiones  para Cuba. De cumplirse sus pronósticos para 2027, la economía de la isla caribeña perderá cerca de una quinta parte de su tamaño desde…",
+      "link": "https://expansion.mx/economia/2026/12/28/ataque-de-eu-agrava-la-crisis-de-cuba-pib-caera-hasta-11-5-en-2026",
+      "fecha": "28 Dec 2026, 16:00 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Los subsidios a gasolinas cuestan 80,000 millones al erario, el gobierno descarta incentivos extras al IEPS",
+      "resumen": "Claudia Sheinbaum, presidenta de México dijo que los precios del crudo se encuentran más estables, por lo que no será necesario otorgar estímulos fiscales extra para la compra-venta de gasolinas y dié…",
+      "link": "https://expansion.mx/economia/2026/12/28/subsidios-gasolinas-costo-80000-millones-2026-2027",
+      "fecha": "28 Dec 2026, 10:23 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México encara un 2027 de inflación persistente, presiones fiscales y tensiones comerciales",
+      "resumen": "Economistas entrevistados por Expansión anticipan un crecimiento de apenas 2% en el mejor de los escenarios, aunque con dificultades para reducir el déficit público y riesgos derivados de la revisión …",
+      "link": "https://expansion.mx/economia/2026/12/28/mexico-2027-inflacion-presiones-fiscales-tmec",
+      "fecha": "28 Dec 2026, 05:55 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -40,39 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
-      "resumen": "Al cierre de noviembre, 33.8 millones de personas estaban en el mercado laboral informal",
-      "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
-      "fecha": "24 Dec 2026, 13:09 hrs"
+      "titulo": "BMW ve fecha de caducidad para los híbridos enchufables conforme sus eléctricos alcanzan 900 km de autonomía",
+      "resumen": "Los eléctricos representan 7% de las ventas de BMW en México y podrían alcanzar entre 20 y 25% de su gama en 2030, impulsados por autonomías de hasta 900 kilómetros.",
+      "link": "https://expansion.mx/empresas/2026/12/28/bmw-electricos-desplazaran-hibridos-enchufables-mexico",
+      "fecha": "28 Dec 2026, 11:50 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
-      "resumen": "El país asiático advierte que la iniciativa aprobada por el Congreso estadounidense pone en riesgo los acuerdos comerciales entre ambas potencias y la cooperación tecnológica internacional.",
-      "link": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
-      "fecha": "24 Dec 2026, 10:22 hrs"
+      "titulo": "Pastelerías La Esperanza bajo revisión de la STPS por presuntas irregularidades laborales",
+      "resumen": "La dependencia federal coordina con la Secretaría del Trabajo de la CDMX inspecciones en los centros laborales de la cadena, que nació en 1975 y actualmente supera las 100 sucursales.",
+      "link": "https://expansion.mx/empresas/2026/12/28/stps-irregularidades-laborales-pastelerias-la-esperanza",
+      "fecha": "28 Dec 2026, 08:59 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Hacienda cierra 2026 con subsidio a la Magna; duplica el cobro de IEPS al diésel en diciembre",
-      "resumen": "El gobierno aumentará los estímulos fiscales a la gasolina regular y al diésel en los últimos seis días del año, mientras que la Premium se mantendrá sin apoyos.",
-      "link": "https://expansion.mx/economia/2026/12/24/hacienda-cierra-2026-con-subsidio-a-la-magna-duplica-el-cobro-de-ieps-al-diesel-en-diciembre",
-      "fecha": "24 Dec 2026, 07:35 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "Ley de economía digital: pagos con tarjetas en gasolineras y casetas rompen récord en 2026",
-      "resumen": "Entre enero y noviembre se registraron 910.5 millones de operaciones con tarjetas bancarias en ambos giros, un máximo desde 2023, mientras el gobierno prepara la eliminación gradual de efectivo a part…",
-      "link": "https://expansion.mx/economia/2026/12/24/pagos-tarjeta-gasolineras-y-casetas-record-2026",
-      "fecha": "24 Dec 2026, 05:20 hrs"
+      "titulo": "La prohibición de experimentar con animales abre un nuevo negocio para L’Oreal",
+      "resumen": "EPISKIN quiere acercar sus tejidos de laboratorio a empresas e investigadores mexicanos. La logística de importación y la capacitación científica serán determinantes para desarrollar la operación.",
+      "link": "https://expansion.mx/empresas/2026/12/28/episkin-loreal-piel-humana-reconstruida-mexico",
+      "fecha": "28 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -87,7 +114,7 @@
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
+      "titulo": "Los OMV alertan por ventajas de Bait y CFE en Altán que amenazan la competencia",
       "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
       "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
       "fecha": "25 Dec 2026, 13:08 hrs"
@@ -120,58 +147,31 @@
       "fecha": "24 Dec 2026, 13:12 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Última oportunidad para registrar la línea telefónica; así puedes conservar tu número antes de la fecha límite",
-      "resumen": "México suma más de 113 millones de líneas vinculadas, pero el último grupo tiene hasta el 31 de diciembre para completar el proceso y evitar restricciones en su servicio.",
-      "link": "https://expansion.mx/empresas/2026/12/24/ultima-oportunidad-registrar-linea-telefonica-fecha-limite",
-      "fecha": "24 Dec 2026, 12:27 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
-      "resumen": "Las empresas de Carlos Slim reorientaron parte de sus inversiones hacia infraestructura, telecomunicaciones y energía, con operaciones que modificaron su portafolio de negocios.",
-      "link": "https://expansion.mx/empresas/2026/12/24/carlos-slim-compras-empresas-mexico-2026",
-      "fecha": "24 Dec 2026, 11:36 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Decathlon rompe con la fórmula de vender lo mismo en todas sus tiendas de México",
-      "resumen": "La cadena francesa combina una oferta de más de 65 disciplinas con marcas propias y formatos de tienda de distintos tamaños.",
-      "link": "https://expansion.mx/empresas/2026/12/24/decathlon-adapta-tiendas-deportes-mexico",
-      "fecha": "24 Dec 2026, 11:30 hrs"
-    },
-    {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suspenden vuelos de México a La Habana, tras ataque de EU",
-      "resumen": "Viva y Aeroméxico suspendieron sus vuelos a La Habana, Cuba, derivado del ataque de esta madruga que hizo EU a la isla.",
-      "link": "https://www.reforma.com/suspenden-vuelos-de-mexico-a-la-habana-tras-ataque-de-eu/ar3339688",
+      "titulo": "Suspenden vuelos de México a Cuba",
+      "resumen": "Viva y Aeroméxico suspendieron sus vuelos a Cuba tras el ataque contra la isla que la Administración Trump ordenó la madrugada del lunes.",
+      "link": "https://www.reforma.com/suspenden-vuelos-de-mexico-a-cuba/ar3339688",
       "fecha": "28 Dec 2026, 12:14 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Arranca peso con pérdidas la última semana del año",
-      "resumen": "El dólar cotiza en $19.94, con una pérdida de un 0.47% para el peso, presionado por una mayor aversión al riesgo tras ataques de EU a Cuba.",
-      "link": "https://www.reforma.com/arranca-peso-con-perdidas-la-ultima-semana-del-ano/ar3339591",
-      "fecha": "28 Dec 2026, 08:27 hrs"
+      "titulo": "Caen bolsas de valores tras ataque a la isla",
+      "resumen": "Al agravase la incertidumbre geopolítica, el Nasdaq cedió 0.38 por ciento, el S&amp;P 500 0.16 por ciento y el Dow Jones 0.11 por ciento.",
+      "link": "https://www.reforma.com/caen-bolsas-de-valores-tras-ataque-a-la-isla/ar3339795",
+      "fecha": "28 Dec 2026, 15:25 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Caen mercados tras ataques de EU contra Cuba",
-      "resumen": "Las bolsas caen tras los ataques estadounidenses a Cuba: el S&amp;P 500 caía un 0.4%, el Nasdaq retrocedía un 0.6%, y el Dow Jones un 0.3%.",
-      "link": "https://www.reforma.com/caen-mercados-tras-ataques-de-eu-contra-cuba/ar3339609",
-      "fecha": "28 Dec 2026, 08:57 hrs"
+      "titulo": "Cierra operaciones tren turístico Jose Cuervo Express",
+      "resumen": "A partir de 2027, el tren turístico Jose Cuervo Express dejará de operar, la tequilera argumentó 'motivos operativos y logísticos'.",
+      "link": "https://www.reforma.com/cierra-operaciones-tren-turistico-jose-cuervo-express/ar3339817",
+      "fecha": "28 Dec 2026, 17:41 hrs"
     },
     {
       "fuente": "Reforma",
@@ -186,37 +186,37 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Deberán hospitales reportar a diario",
-      "resumen": "Uno de los puntos favorables en reforma a seguros de gastos médicos mayores es el reporte diario de cuentas que deberán entregar hospitales.",
-      "link": "https://www.reforma.com/deberan-hospitales-reportar-a-diario/ar3339512",
-      "fecha": "28 Dec 2026, 05:02 hrs"
+      "titulo": "Prevén vendedores alza de 14% en Rosca de Reyes y chocolate",
+      "resumen": "El gasto promedio en una Rosca de Reyes grande y chocolate este 2027 se estima en mil 28 pesos; una alza de 14%, previó la Anpec.",
+      "link": "https://www.reforma.com/preven-vendedores-alza-de-14-en-rosca-de-reyes-y-chocolate/ar3339701",
+      "fecha": "28 Dec 2026, 12:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Trump no firmará ley de control a chips, pero...",
-      "resumen": "Trump anunció que no firmará proyecto de ley que impone restricciones a exportación de chips, aunque permitirá que entre en vigor.",
-      "link": "https://www.reforma.com/trump-no-firmara-ley-de-control-a-chips-pero/ar3339480",
-      "fecha": "28 Dec 2026, 05:02 hrs"
+      "titulo": "Deben respetar salario con reducción de jornada.- STPS",
+      "resumen": "Con la entrada en vigor de la reducción de la jornada laboral, las empresas deberán respetar salario y las prestaciones, dijo la STPS.",
+      "link": "https://www.reforma.com/deben-respetar-salario-con-reduccion-de-jornada-stps/ar3339758",
+      "fecha": "28 Dec 2026, 14:31 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Recibió Polymarket apuestas sobre Cuba antes de los ataques",
-      "resumen": "Según la firma de análisis BETINT, 61 cuentas de Polymarket de nueva creación apostaron sobre ataque de EU contra Cuba antes de ocurrir.",
-      "link": "https://www.reforma.com/recibio-polymarket-apuestas-sobre-cuba-antes-de-los-ataques/ar3339672",
-      "fecha": "28 Dec 2026, 11:40 hrs"
+      "titulo": "Ganadores y perdedores del 2026 en el mundo de los negocios",
+      "resumen": "Fue un año de grandes cifras y sorpresas aún mayores en el mundo de los negocios, y no fue solo la IA lo que asombró a Wall Street.",
+      "link": "https://www.reforma.com/ganadores-y-perdedores-del-2026-en-el-mundo-de-los-negocios/ar3339623",
+      "fecha": "28 Dec 2026, 09:40 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prohíben EU y la UE a sus aerolíneas sobrevolar Cuba",
-      "resumen": "EU y la UE prohibieron a sus aerolíneas sobrevolar Cuba tras los ataques lanzados contra instalaciones militares y navales en La Habana.",
-      "link": "https://www.reforma.com/prohiben-eu-y-la-ue-a-sus-aerolineas-sobrevolar-cuba/ar3339572",
-      "fecha": "28 Dec 2026, 07:19 hrs"
+      "titulo": "Califica Trump como 'enemigo más peligroso' de EU a la Fed",
+      "resumen": "El Presidente Donald Trump acusó a la Reserva Federal de destruir la riqueza de EU, al tiempo que exigió reducir las tasas de interés.",
+      "link": "https://www.reforma.com/califica-trump-como-enemigo-mas-peligroso-de-eu-a-la-fed/ar3339713",
+      "fecha": "28 Dec 2026, 13:01 hrs"
     }
   ]
 }
