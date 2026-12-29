@@ -1,7 +1,43 @@
 {
-  "actualizado": "29/12/2026 04:28 hrs",
+  "actualizado": "29/12/2026 12:31 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ron, puros y medicamentos, lo que México aún compra a Cuba",
+      "resumen": "Cuba representa apenas el 0.01% de las exportaciones mexicanas, mientras sus productos más emblemáticos conservan espacio en el mercado nacional.",
+      "link": "https://expansion.mx/economia/2026/12/29/que-compra-mexico-a-cuba-comercio-exterior",
+      "fecha": "29 Dec 2026, 05:55 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El gobierno extiende un año más el IVA de 8% en fronteras norte y sur",
+      "resumen": "En 2027, el Impuesto al Valor Agregado (IVA) en las fronteras norte y sur será la mitad, de lo que se paga en el resto del país: 16%, confirmó Presidencia en el Diario Oficial de la Federación.",
+      "link": "https://expansion.mx/economia/2026/12/28/iva-8-frontera-sur-norte-2027-decreto-dof",
+      "fecha": "28 Dec 2026, 20:33 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Las empresas sortearán el reto de comprobar operaciones al SAT en 2027",
+      "resumen": "Desde este año, las empresas deben armar una serie de evidencias para demostrar que sus facturas no son falsas, la prueba de fuego será luego de presentar la declaración anual 2026, y pedir saldos a f…",
+      "link": "https://expansion.mx/economia/2026/12/28/empresas-sat-declaracion-2026-materialidad",
+      "fecha": "28 Dec 2026, 17:21 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Ataque de EU agrava la crisis de Cuba; PIB caerá hasta 11.5% en 2026",
+      "resumen": "Antes de los bombardeos de EU, la Cepal recortó las previsiones  para Cuba. De cumplirse sus pronósticos para 2027, la economía de la isla caribeña perderá cerca de una quinta parte de su tamaño desde…",
+      "link": "https://expansion.mx/economia/2026/12/28/ataque-de-eu-agrava-la-crisis-de-cuba-pib-caera-hasta-11-5-en-2026",
+      "fecha": "28 Dec 2026, 16:00 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -40,39 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
-      "resumen": "Cuatro de cada 10 bancos en México registran niveles de morosidad superiores al indicador del sistema financiero. Ualá, Openbank y Nu destacan entre las instituciones con mayores índices.",
-      "link": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
-      "fecha": "25 Dec 2026, 08:00 hrs"
+      "titulo": "El tren de Jose Cuervo dejará de operar en 2027",
+      "resumen": "El tren que conectaba a turistas nacionales e internacionales con el Paisaje Agavero concluirá sus operaciones a partir de 2027, mientras la compañía conservará el resto de su oferta turística en Jali…",
+      "link": "https://expansion.mx/empresas/2026/12/29/tren-jose-cuervo-express-termina-recorridos-2027",
+      "fecha": "29 Dec 2026, 10:04 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
-      "resumen": "La dependencia aseguró hay acuerdos con productores y cadenas comerciales; los supermercados se comprometieron a vender el jitomate sin margen de ganancia durante las próximas tres semanas",
-      "link": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
-      "fecha": "24 Dec 2026, 16:23 hrs"
+      "titulo": "Tomás Milmo reúne 85.97% del capital de Controladora Axtel con su oferta",
+      "resumen": "El empresario, fundador de la compañía de telecomunicaciones, logró que 4 Tech Plus, el vehículo de inversión que encabeza, reuniera aceptaciones por más de 4,133 millones de acciones de Controladora …",
+      "link": "https://expansion.mx/empresas/2026/12/29/tomas-milmo-avanza-regreso-control-axtel-4-tech-plus",
+      "fecha": "29 Dec 2026, 08:47 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
-      "resumen": "Al cierre de noviembre, 33.8 millones de personas estaban en el mercado laboral informal",
-      "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
-      "fecha": "24 Dec 2026, 13:09 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
-      "resumen": "El país asiático advierte que la iniciativa aprobada por el Congreso estadounidense pone en riesgo los acuerdos comerciales entre ambas potencias y la cooperación tecnológica internacional.",
-      "link": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
-      "fecha": "24 Dec 2026, 10:22 hrs"
+      "titulo": "Pemex no logra frenar el huachicol en 2026: registra una toma clandestina cada 56 minutos",
+      "resumen": "De acuerdo con el IGAVIM, entre enero y septiembre se identificaron 6,997 perforaciones ilegales en la infraestructura de Pemex, apenas 0.1% menos que en el mismo periodo de 2025.",
+      "link": "https://expansion.mx/empresas/2026/12/29/pemex-huachicol-tomas-clandestinas-ductos-2026",
+      "fecha": "29 Dec 2026, 05:55 hrs"
     },
     {
       "fuente": "Expansión",
@@ -120,103 +147,76 @@
       "fecha": "25 Dec 2026, 13:08 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
-      "resumen": "Las dos cadenas tendrán modificaciones en sus horarios de servicio, situación que podría afectar a las compras programadas por los consumidores.",
-      "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
-      "fecha": "25 Dec 2026, 11:32 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El registro telefónico redujo la portabilidad numérica, pero benefició a Telcel y Bait",
-      "resumen": "La portabilidad perdió dinamismo con el nuevo registro telefónico, al caer 13.2%, pero Telcel y Bait concentraron las mayores ganancias de usuarios",
-      "link": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait",
-      "fecha": "25 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La CRT alista nueva licitación de espectro para 5G en medio de la salida de Telefónica y la venta de AT&T",
-      "resumen": "El nuevo proceso sustituirá el proyecto del IFT que fue cancelado en 2025, en medio de una reconfiguración del mercado móvil y reabre el debate sobre el acceso de Altán a una de las bandas más atracti…",
-      "link": "https://expansion.mx/empresas/2026/12/24/crt-5g-llegue-mexico-nueva-licitacion",
-      "fecha": "24 Dec 2026, 13:12 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Amplía SAT beneficios fiscales para impulsar la formalidad",
+      "resumen": "Con los cambios del Resico, a partir del 1 de enero de 2027, más personas y Mipymes podrán incorporarse a la formalidad, según el SAT.",
+      "link": "https://www.reforma.com/amplia-sat-beneficios-fiscales-para-impulsar-la-formalidad/ar3340144",
+      "fecha": "29 Dec 2026, 11:25 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Suspenden vuelos de México a Cuba",
-      "resumen": "Viva y Aeroméxico suspendieron sus vuelos a Cuba tras el ataque contra la isla que la Administración Trump ordenó la madrugada del lunes.",
-      "link": "https://www.reforma.com/suspenden-vuelos-de-mexico-a-cuba/ar3339688",
-      "fecha": "28 Dec 2026, 12:14 hrs"
+      "titulo": "Cuesta de enero podría prolongarse durante 2027.- mayoristas",
+      "resumen": "El alza de los costos de operación del sector abarrotero mayorista prolongaría los efectos de la cuesta de enero en 2027, dijo este sector.",
+      "link": "https://www.reforma.com/cuesta-de-enero-podria-prolongarse-durante-2027-mayoristas/ar3340120",
+      "fecha": "29 Dec 2026, 10:33 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Actualizan subsidio para salarios más bajos",
-      "resumen": "El subsidio al empleo en México subirá a 635.38 pesos mensuales y beneficiará a trabajadores con ingresos de hasta 12 mil 699.39 pesos.",
-      "link": "https://www.reforma.com/actualizan-subsidio-para-salarios-mas-bajos/ar3339925",
-      "fecha": "28 Dec 2026, 20:39 hrs"
+      "titulo": "Cae peso por tercera sesión; dólar se vende en $19.89",
+      "resumen": "El tipo de cambio se negocia en $19.8950 por dólar, con una depreciación de un 0.13% para el peso frente al precio de cierre del lunes.",
+      "link": "https://www.reforma.com/cae-peso-por-tercera-sesion-dolar-se-vende-en-19-89/ar3340074",
+      "fecha": "29 Dec 2026, 08:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cierra operaciones tren turístico Jose Cuervo Express",
-      "resumen": "A partir de 2027, el tren turístico Jose Cuervo Express dejará de operar, la tequilera argumentó 'motivos operativos y logísticos'.",
-      "link": "https://www.reforma.com/cierra-operaciones-tren-turistico-jose-cuervo-express/ar3339817",
-      "fecha": "28 Dec 2026, 17:41 hrs"
+      "titulo": "Avanzó IA a toda marcha en 2026, pese a advertencias",
+      "resumen": "La IA se volvió más inteligente, más lucrativa y más difícil de controlar este año, aunque también perdió popularidad tras advertencias.",
+      "link": "https://www.reforma.com/avanzo-ia-a-toda-marcha-en-2026-pese-a-advertencias/ar3340070",
+      "fecha": "29 Dec 2026, 07:44 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sufre H-E-B México ciberataque; suspende ventas en línea",
-      "resumen": "H-E-B identificó un acceso no autorizado en algunos de los pedidos en su plataforma de compras en línea, por lo que suspendió el servicio.",
-      "link": "https://www.reforma.com/sufre-h-e-b-mexico-ciberataque-suspende-ventas-en-linea/ar3339652",
-      "fecha": "28 Dec 2026, 11:11 hrs"
+      "titulo": "Reporta Google robo de código de dos modelos de IA de Gemini",
+      "resumen": "Google dijo que un hacker se coló en un entorno de pruebas en la nube que alojaba sus modelos Gemini y robó copias del código de 2 de ellos.",
+      "link": "https://www.reforma.com/reporta-google-robo-de-codigo-de-dos-modelos-de-ia-de-gemini/ar3340090",
+      "fecha": "29 Dec 2026, 09:17 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Prevén vendedores alza de 14% en Rosca de Reyes y chocolate",
-      "resumen": "El gasto promedio en una Rosca de Reyes grande y chocolate este 2027 se estima en mil 28 pesos; una alza de 14%, previó la Anpec.",
-      "link": "https://www.reforma.com/preven-vendedores-alza-de-14-en-rosca-de-reyes-y-chocolate/ar3339701",
-      "fecha": "28 Dec 2026, 12:40 hrs"
+      "titulo": "Comparecerán directivos de IA ante el Congreso de EU",
+      "resumen": "CEOs de OpenAI, Anthropic, Alphabet, Meta y SpaceX comparecerán en febrero ante Cámara de Representantes de EU para abordar seguridad de IA.",
+      "link": "https://www.reforma.com/compareceran-directivos-de-ia-ante-el-congreso-de-eu/ar3340122",
+      "fecha": "29 Dec 2026, 10:38 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Deben respetar salario con reducción de jornada.- STPS",
-      "resumen": "Con la entrada en vigor de la reducción de la jornada laboral, las empresas deberán respetar salario y las prestaciones, dijo la STPS.",
-      "link": "https://www.reforma.com/deben-respetar-salario-con-reduccion-de-jornada-stps/ar3339758",
-      "fecha": "28 Dec 2026, 14:31 hrs"
+      "titulo": "Busca SpaceX lanzar satélites para comunicaciones en la Luna",
+      "resumen": "SpaceX solicitó permiso al gobierno de EU para lanzar una red de satélites alrededor de la Luna y proporcionar servicios de comunicación.",
+      "link": "https://www.reforma.com/busca-spacex-lanzar-satelites-para-comunicaciones-en-la-luna/ar3340154",
+      "fecha": "29 Dec 2026, 11:50 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Ganadores y perdedores del 2026 en el mundo de los negocios",
-      "resumen": "Fue un año de grandes cifras y sorpresas aún mayores en el mundo de los negocios, y no fue solo la IA lo que asombró a Wall Street.",
-      "link": "https://www.reforma.com/ganadores-y-perdedores-del-2026-en-el-mundo-de-los-negocios/ar3339623",
-      "fecha": "28 Dec 2026, 09:40 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Califica Trump como 'enemigo más peligroso' de EU a la Fed",
-      "resumen": "El Presidente Donald Trump acusó a la Reserva Federal de destruir la riqueza de EU, al tiempo que exigió reducir las tasas de interés.",
-      "link": "https://www.reforma.com/califica-trump-como-enemigo-mas-peligroso-de-eu-a-la-fed/ar3339713",
-      "fecha": "28 Dec 2026, 13:01 hrs"
+      "titulo": "Amplía EU investigación sobre las puertas de Tesla",
+      "resumen": "Autoridades de EU ampliaron a 3.7 millones de vehículos Tesla una investigación sobre las manijas electrónicas de puertas defectuosas.",
+      "link": "https://www.reforma.com/amplia-eu-investigacion-sobre-las-puertas-de-tesla/ar3340066",
+      "fecha": "29 Dec 2026, 07:21 hrs"
     }
   ]
 }
