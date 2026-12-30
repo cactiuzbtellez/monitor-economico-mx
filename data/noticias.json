@@ -1,7 +1,34 @@
 {
-  "actualizado": "30/12/2026 09:47 hrs",
+  "actualizado": "30/12/2026 15:49 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "SICT propone retirar el efectivo carril por carril en casetas federales a partir de julio de 2027",
+      "resumen": "Los concesionarios tendrían el primer semestre de 2027 para equipar todas sus casetas. En la segunda mitad del año retirarían el efectivo de forma gradual, carril por carril.",
+      "link": "https://expansion.mx/economia/2026/12/30/sict-casetas-federales-retiro-efectivo-carril-carril-2027",
+      "fecha": "30 Dec 2026, 14:24 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "La Fed ve margen para subir más las tasas de interés en 2027 ante una inflación persistente",
+      "resumen": "Las minutas de diciembre revelan que casi todos los miembros consideran apropiados nuevos aumentos, incluso algunos contemplan alzas superiores a 25 puntos base.",
+      "link": "https://expansion.mx/economia/2026/12/30/fed-tasa-interes-nuevas-alzas-2027-minutas",
+      "fecha": "30 Dec 2026, 13:44 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México cierra 2026 con mejores números, pero sin recuperar la confianza empresarial",
+      "resumen": "La Coparmex advierte que la incertidumbre jurídica, la inseguridad y la informalidad dificultan consolidar la recuperación económica del país.",
+      "link": "https://expansion.mx/economia/2026/12/30/mexico-recuperacion-economica-confianza-empresarial-coparmex",
+      "fecha": "30 Dec 2026, 12:04 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -49,30 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Ataque de EU agrava la crisis de Cuba; PIB caerá hasta 11.5% en 2026",
-      "resumen": "Antes de los bombardeos de EU, la Cepal recortó las previsiones  para Cuba. De cumplirse sus pronósticos para 2027, la economía de la isla caribeña perderá cerca de una quinta parte de su tamaño desde…",
-      "link": "https://expansion.mx/economia/2026/12/28/ataque-de-eu-agrava-la-crisis-de-cuba-pib-caera-hasta-11-5-en-2026",
-      "fecha": "28 Dec 2026, 16:00 hrs"
+      "titulo": "Las 12 uvas de Año Nuevo esconden un negocio millonario: estas son las empresas que las cultivan y venden en México",
+      "resumen": "Sonora concentra el negocio nacional, mientras Estados Unidos y Perú figuran entre los proveedores que abastecen el mercado mexicano.",
+      "link": "https://expansion.mx/empresas/2026/12/30/empresas-detras-de-las-12-uvas-de-ano-nuevo-mexico",
+      "fecha": "30 Dec 2026, 14:33 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Los subsidios a gasolinas cuestan 80,000 millones al erario, el gobierno descarta incentivos extras al IEPS",
-      "resumen": "Claudia Sheinbaum, presidenta de México dijo que los precios del crudo se encuentran más estables, por lo que no será necesario otorgar estímulos fiscales extra para la compra-venta de gasolinas y dié…",
-      "link": "https://expansion.mx/economia/2026/12/28/subsidios-gasolinas-costo-80000-millones-2026-2027",
-      "fecha": "28 Dec 2026, 10:23 hrs"
+      "titulo": "La industria cárnica pide cupos para importar 300,000 toneladas de pollo en 2027 y evitar presiones en precios",
+      "resumen": "ComeCarne advierte que la producción nacional de pollo no cubre la demanda de pechuga y pierna con muslo, por lo que solicita un cupo de 300,000 toneladas para 2027.",
+      "link": "https://expansion.mx/empresas/2026/12/30/comecarne-pide-cupos-de-importacion-de-pollo-precios-2027",
+      "fecha": "30 Dec 2026, 12:55 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México encara un 2027 de inflación persistente, presiones fiscales y tensiones comerciales",
-      "resumen": "Economistas entrevistados por Expansión anticipan un crecimiento de apenas 2% en el mejor de los escenarios, aunque con dificultades para reducir el déficit público y riesgos derivados de la revisión …",
-      "link": "https://expansion.mx/economia/2026/12/28/mexico-2027-inflacion-presiones-fiscales-tmec",
-      "fecha": "28 Dec 2026, 05:55 hrs"
+      "titulo": "Holman busca rentabilizar la compra de Ariza con contratos regionales y servicios para flotillas",
+      "resumen": "Josué Chávez, director interino de Holman México, explica cómo la compañía aprovechará su cartera de clientes en EU y Canadá, ampliará sus servicios de administración de flotillas y la penetración del…",
+      "link": "https://expansion.mx/empresas/2026/12/30/holman-rentabilizar-compra-ariza-contrato-regional-flotillas",
+      "fecha": "30 Dec 2026, 12:28 hrs"
     },
     {
       "fuente": "Expansión",
@@ -120,103 +147,76 @@
       "fecha": "29 Dec 2026, 10:04 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Tomás Milmo reúne 85.97% del capital de Controladora Axtel con su oferta",
-      "resumen": "El empresario, fundador de la compañía de telecomunicaciones, logró que 4 Tech Plus, el vehículo de inversión que encabeza, reuniera aceptaciones por más de 4,133 millones de acciones de Controladora …",
-      "link": "https://expansion.mx/empresas/2026/12/29/tomas-milmo-avanza-regreso-control-axtel-4-tech-plus",
-      "fecha": "29 Dec 2026, 08:47 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Pemex no logra frenar el huachicol en 2026: registra una toma clandestina cada 56 minutos",
-      "resumen": "De acuerdo con el IGAVIM, entre enero y septiembre se identificaron 6,997 perforaciones ilegales en la infraestructura de Pemex, apenas 0.1% menos que en el mismo periodo de 2025.",
-      "link": "https://expansion.mx/empresas/2026/12/29/pemex-huachicol-tomas-clandestinas-ductos-2026",
-      "fecha": "29 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "BMW ve fecha de caducidad para los híbridos enchufables conforme sus eléctricos alcanzan 900 km de autonomía",
-      "resumen": "Los eléctricos representan 7% de las ventas de BMW en México y podrían alcanzar entre 20 y 25% de su gama en 2030, impulsados por autonomías de hasta 900 kilómetros.",
-      "link": "https://expansion.mx/empresas/2026/12/28/bmw-electricos-desplazaran-hibridos-enchufables-mexico",
-      "fecha": "28 Dec 2026, 11:50 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Ajusta UIF reportes antilavado tras evaluación del GAFI",
+      "resumen": "La UIF ajustó los formatos oficiales con el que los bancos y otros participantes del mercado deben reportar operaciones inusuales.",
+      "link": "https://www.reforma.com/ajusta-uif-reportes-antilavado-tras-evaluacion-del-gafi/ar3340693",
+      "fecha": "30 Dec 2026, 13:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Liga tres años caída en registro patronal",
-      "resumen": "En 32 de los últimos 36 meses cayó el registro de patrones en el IMSS, acumulando 70,440 bajas; micro y pequeñas empresas, las más afectadas",
-      "link": "https://www.reforma.com/liga-tres-anos-caida-en-registro-patronal/ar3340548",
-      "fecha": "30 Dec 2026, 07:06 hrs"
+      "titulo": "Fijan reglas del Programa de Vivienda para el Bienestar",
+      "resumen": "El Fovissste formalizó las Reglas de Operación del Programa de Vivienda para el Bienestar, según lo publicado en el DOF.",
+      "link": "https://www.reforma.com/fijan-reglas-del-programa-de-vivienda-para-el-bienestar/ar3340658",
+      "fecha": "30 Dec 2026, 13:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Endurecerán vigilancia a importadores en 2027",
-      "resumen": "El Gobierno publicó las Reglas Generales de Comercio Exterior 2027, las cuales apretarán la vigilancia en aduanas, incluyendo más embargos.",
-      "link": "https://www.reforma.com/endureceran-vigilancia-a-importadores-en-2027/ar3340478",
-      "fecha": "30 Dec 2026, 07:06 hrs"
+      "titulo": "Califica de 'retrasados' a humanos jefe de IA de Meta",
+      "resumen": "El director de IA de Meta, Alexandr Wang, calificó al humano como 'retrasado' y 'estúpido' en encuentro privado, según The New York Times.",
+      "link": "https://www.reforma.com/califica-de-retrasados-a-humanos-jefe-de-ia-de-meta/ar3340597",
+      "fecha": "30 Dec 2026, 10:50 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Atribuyen cierre de Cuervo Express a baja turística",
-      "resumen": "Profesor e investigador del CUCEA, Ramón Godínez, considera que el cierre de Cuervo Express se debe a la baja turística que sufrió Jalisco.",
-      "link": "https://www.reforma.com/atribuyen-cierre-de-cuervo-express-a-baja-turistica/ar3340319",
-      "fecha": "29 Dec 2026, 15:45 hrs"
+      "titulo": "Utilizó SpaceX IA de Anthropic para entrenar a Grok.- NYT",
+      "resumen": "En secreto, SpaceX utilizó la IA de Anthropic para entrenar a su chatbot Grok, según The New York Times.",
+      "link": "https://www.reforma.com/utilizo-spacex-ia-de-anthropic-para-entrenar-a-grok-nyt/ar3340680",
+      "fecha": "30 Dec 2026, 13:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Acelera México importación de maíz",
-      "resumen": "Entre el 2017 y el 2027, las importaciones de maíz de México habrán crecido cada año 6.2%.",
-      "link": "https://www.reforma.com/acelera-mexico-importacion-de-maiz/ar3340514",
-      "fecha": "30 Dec 2026, 07:13 hrs"
+      "titulo": "Pagará Snap 500 mdd y ajustará plataforma",
+      "resumen": "Snap pagará 500 mdd para resolver las demandas de los estados de EU, que alegaban que su plataforma de redes volvía adictos a los niños.",
+      "link": "https://www.reforma.com/pagara-snap-500-mdd-y-ajustara-plataforma/ar3340690",
+      "fecha": "30 Dec 2026, 13:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Desmienten a USTR sus propias cifras",
-      "resumen": "Señalamiento de USTR de que México tiene exceso de capacidad manufacturera, el mismo documento que redactó lo contradice.",
-      "link": "https://www.reforma.com/desmienten-a-ustr-sus-propias-cifras/ar3340516",
-      "fecha": "30 Dec 2026, 07:13 hrs"
+      "titulo": "Cerrarán bancos el primero de enero",
+      "resumen": "El viernes 1 de enero las sucursales de bancos cerrarán operación por el festivo de Año Nuevo, informó la ABM.",
+      "link": "https://www.reforma.com/cerraran-bancos-el-primero-de-enero/ar3340650",
+      "fecha": "30 Dec 2026, 13:03 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Falló sitio web de la BMV dos días",
-      "resumen": "El sitio de la BMV presentó fallas entre el lunes 28 y el martes 29 de diciembre, día en el que por la tarde-noche volvió a la normalidad.",
-      "link": "https://www.reforma.com/fallo-sitio-web-de-la-bmv-dos-dias/ar3340365",
-      "fecha": "29 Dec 2026, 18:21 hrs"
+      "titulo": "Caen acciones de Kering tras menosprecio de CEO a clientes",
+      "resumen": "Acciones de Kering caían 3% tras declaraciones del CEO, Luca de Meo, menospreciando a los clientes de la marca de lujo.",
+      "link": "https://www.reforma.com/caen-acciones-de-kering-tras-menosprecio-de-ceo-a-clientes/ar3340615",
+      "fecha": "30 Dec 2026, 13:06 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Ven difícil ajustar horarios en pequeños comercios",
-      "resumen": "Los micronegocios no están preparados para reducir la jornada laboral, advierten dueños y representantes del comercio en pequeño.",
-      "link": "https://www.reforma.com/ven-dificil-ajustar-horarios-en-pequenos-comercios/ar3340488",
-      "fecha": "30 Dec 2026, 07:14 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Desafía jornada corta a áreas de recursos humanos",
-      "resumen": "El recorte de la jornada laboral es un reto para las áreas de RH, ya que deben eficientar procesos sin reducir trabajadores, señaló Rankmi.",
-      "link": "https://www.reforma.com/desafia-jornada-corta-a-areas-de-recursos-humanos/ar3340492",
-      "fecha": "30 Dec 2026, 07:14 hrs"
+      "titulo": "Obligará CNBV a bancos a revelar riesgos de sostenibilidad",
+      "resumen": "Los bancos deberán revelar información sobre riesgos financieros relacionados con la sostenibilidad y cambio climático, según CNBV.",
+      "link": "https://www.reforma.com/obligara-cnbv-a-bancos-a-revelar-riesgos-de-sostenibilidad/ar3340678",
+      "fecha": "30 Dec 2026, 13:06 hrs"
     }
   ]
 }
