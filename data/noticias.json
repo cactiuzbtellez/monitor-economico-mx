@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/12/2026 12:31 hrs",
+  "actualizado": "29/12/2026 18:07 hrs",
   "total": 24,
   "noticias": [
     {
@@ -150,10 +150,46 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Presentan 58 vuelos afectación en Cancún tras ataque a Cuba",
+      "resumen": "Luego del ataque lanzado por EU a Cuba, 58 vuelos se han visto afectados en Cancún, informó el aeropuerto de esa ciudad.",
+      "link": "https://www.reforma.com/presentan-58-vuelos-afectacion-en-cancun-tras-ataque-a-cuba/ar3340335",
+      "fecha": "29 Dec 2026, 16:00 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Retroceden peso y BMV a la espera de minutas de la Fed",
+      "resumen": "El peso se debilitó por tercera jornada seguida a $19.90, mientras que el S&amp;P/BMV IPC cedió un 0.29% a 70 mil 835.82 puntos.",
+      "link": "https://www.reforma.com/retroceden-peso-y-bmv-a-la-espera-de-minutas-de-la-fed/ar3340332",
+      "fecha": "29 Dec 2026, 15:53 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Paran tren Jose Cuervo, pero Tequila Express sigue operando",
+      "resumen": "Aunque el tren Jose Cuervo Express ya no operará en 2027, el Tequila Express seguirá funcionando, dijo la Secretaría de Turismo de Jalisco.",
+      "link": "https://www.reforma.com/paran-tren-jose-cuervo-pero-tequila-express-sigue-operando/ar3340271",
+      "fecha": "29 Dec 2026, 14:41 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Amplía SAT beneficios fiscales para impulsar la formalidad",
       "resumen": "Con los cambios del Resico, a partir del 1 de enero de 2027, más personas y Mipymes podrán incorporarse a la formalidad, según el SAT.",
       "link": "https://www.reforma.com/amplia-sat-beneficios-fiscales-para-impulsar-la-formalidad/ar3340144",
       "fecha": "29 Dec 2026, 11:25 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Reducen porcentaje de exclusión en ingresos de repartidores",
+      "resumen": "Para que los trabajadores de plataformas alcancen el salario mínimo y acceso al IMSS se reducirá el porcentaje de exclusión, según el DOF.",
+      "link": "https://www.reforma.com/reducen-porcentaje-de-exclusion-en-ingresos-de-repartidores/ar3340203",
+      "fecha": "29 Dec 2026, 13:04 hrs"
     },
     {
       "fuente": "Reforma",
@@ -168,55 +204,19 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cae peso por tercera sesión; dólar se vende en $19.89",
-      "resumen": "El tipo de cambio se negocia en $19.8950 por dólar, con una depreciación de un 0.13% para el peso frente al precio de cierre del lunes.",
-      "link": "https://www.reforma.com/cae-peso-por-tercera-sesion-dolar-se-vende-en-19-89/ar3340074",
-      "fecha": "29 Dec 2026, 08:08 hrs"
+      "titulo": "Realizó STPS 34 mil inspecciones laborales",
+      "resumen": "La STPS dijo que hasta noviembre hizo más de 34 mil inspecciones laborales, que involucraron a más de 5 millones de personas trabajadoras.",
+      "link": "https://www.reforma.com/realizo-stps-34-mil-inspecciones-laborales/ar3340208",
+      "fecha": "29 Dec 2026, 13:04 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Avanzó IA a toda marcha en 2026, pese a advertencias",
-      "resumen": "La IA se volvió más inteligente, más lucrativa y más difícil de controlar este año, aunque también perdió popularidad tras advertencias.",
-      "link": "https://www.reforma.com/avanzo-ia-a-toda-marcha-en-2026-pese-a-advertencias/ar3340070",
-      "fecha": "29 Dec 2026, 07:44 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Reporta Google robo de código de dos modelos de IA de Gemini",
-      "resumen": "Google dijo que un hacker se coló en un entorno de pruebas en la nube que alojaba sus modelos Gemini y robó copias del código de 2 de ellos.",
-      "link": "https://www.reforma.com/reporta-google-robo-de-codigo-de-dos-modelos-de-ia-de-gemini/ar3340090",
-      "fecha": "29 Dec 2026, 09:17 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Comparecerán directivos de IA ante el Congreso de EU",
-      "resumen": "CEOs de OpenAI, Anthropic, Alphabet, Meta y SpaceX comparecerán en febrero ante Cámara de Representantes de EU para abordar seguridad de IA.",
-      "link": "https://www.reforma.com/compareceran-directivos-de-ia-ante-el-congreso-de-eu/ar3340122",
-      "fecha": "29 Dec 2026, 10:38 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Busca SpaceX lanzar satélites para comunicaciones en la Luna",
-      "resumen": "SpaceX solicitó permiso al gobierno de EU para lanzar una red de satélites alrededor de la Luna y proporcionar servicios de comunicación.",
-      "link": "https://www.reforma.com/busca-spacex-lanzar-satelites-para-comunicaciones-en-la-luna/ar3340154",
-      "fecha": "29 Dec 2026, 11:50 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Amplía EU investigación sobre las puertas de Tesla",
-      "resumen": "Autoridades de EU ampliaron a 3.7 millones de vehículos Tesla una investigación sobre las manijas electrónicas de puertas defectuosas.",
-      "link": "https://www.reforma.com/amplia-eu-investigacion-sobre-las-puertas-de-tesla/ar3340066",
-      "fecha": "29 Dec 2026, 07:21 hrs"
+      "titulo": "Eleva Argentina a Dls. 500,000 costo de 'pasaporte dorado'",
+      "resumen": "Argentina elevó a 500 mil dólares el precio de la ciudadanía por inversión, también conocida como \"pasaporte dorado\".",
+      "link": "https://www.reforma.com/eleva-argentina-a-dls-500-000-costo-de-pasaporte-dorado/ar3340171",
+      "fecha": "29 Dec 2026, 12:09 hrs"
     }
   ]
 }
