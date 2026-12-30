@@ -1,7 +1,16 @@
 {
-  "actualizado": "29/12/2026 18:07 hrs",
+  "actualizado": "30/12/2026 01:38 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Contribuyentes esperan de 1 a 10 días para una cita con el SAT",
+      "resumen": "De acuerdo con el SAT, este lapso de espera obedece a un promedio de 93% registrado en el Semáforo de Disponibilidad de Citas durante 2026.",
+      "link": "https://expansion.mx/economia/2026/12/29/sat-tiempo-espera-cita-2026",
+      "fecha": "29 Dec 2026, 15:21 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,18 +76,36 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
-      "resumen": "Tras el reacomodo por la salida de CIBanco, Actinver ocupa el primer lugar en la administración fiduciaria; bancos se preparan para mayores exigencias en la identificación del origen de  recursos y de…",
-      "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
-      "fecha": "26 Dec 2026, 09:30 hrs"
+      "titulo": "Pemex enfrenta más de 20 incidentes en 2026 y aumenta 106% su índice de gravedad",
+      "resumen": "El derrame en el Golfo de México, una fuga de gas activa durante 150 días en Veracruz y los incendios en Dos Bocas marcaron un año en el que la seguridad industrial volvió a ser una asignatura pendien…",
+      "link": "https://expansion.mx/empresas/2026/12/29/pemex-accidentes-derrames-incendios-2026",
+      "fecha": "29 Dec 2026, 16:06 hrs"
     },
     {
       "fuente": "Expansión",
       "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "El tren de Jose Cuervo dejará de operar en 2027",
+      "titulo": "Los fabricantes de autos eléctricos dejarán atrás cuatro tipos de cargadores y apuntan a dos estándares a partir de 2027",
+      "resumen": "La llegada de marcas chinas modifica el mapa de carga en el país. Ahora, las automotrices buscan alinear sus vehículos con los conectores que tendrán mayor disponibilidad y velocidad de carga.",
+      "link": "https://expansion.mx/empresas/2026/12/29/dos-estandares-carga-autos-electricos-mexico-gbt-nacs-2027",
+      "fecha": "29 Dec 2026, 12:52 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "La conectividad aérea incentiva la competitividad del norte de México",
+      "resumen": "Según datos de Aeroméxico, los vuelos a destinos estratégicos resultan determinantes para  estrechar las alianzas corporativas y expandir los negocios.",
+      "link": "https://expansion.mx/empresas/2026/12/29/la-conectividad-aerea-incentiva-la-competitividad-del-norte-de-mexico",
+      "fecha": "29 Dec 2026, 12:50 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Empresas",
+      "color": "#C8102E",
+      "titulo": "El tren de José Cuervo dejará de operar en 2027, pero hay otras alternativas para los turistas",
       "resumen": "El tren que conectaba a turistas nacionales e internacionales con el Paisaje Agavero concluirá sus operaciones a partir de 2027, mientras la compañía conservará el resto de su oferta turística en Jali…",
       "link": "https://expansion.mx/empresas/2026/12/29/tren-jose-cuervo-express-termina-recorridos-2027",
       "fecha": "29 Dec 2026, 10:04 hrs"
@@ -118,33 +145,6 @@
       "resumen": "La dependencia federal coordina con la Secretaría del Trabajo de la CDMX inspecciones en los centros laborales de la cadena, que nació en 1975 y actualmente supera las 100 sucursales.",
       "link": "https://expansion.mx/empresas/2026/12/28/stps-irregularidades-laborales-pastelerias-la-esperanza",
       "fecha": "28 Dec 2026, 08:59 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La prohibición de experimentar con animales abre un nuevo negocio para L’Oreal",
-      "resumen": "EPISKIN quiere acercar sus tejidos de laboratorio a empresas e investigadores mexicanos. La logística de importación y la capacitación científica serán determinantes para desarrollar la operación.",
-      "link": "https://expansion.mx/empresas/2026/12/28/episkin-loreal-piel-humana-reconstruida-mexico",
-      "fecha": "28 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El mapa de vuelos cambiará en 2027 con Aeroméxico, Volaris, Viva y Mexicana preparan nuevas rutas",
-      "resumen": "Dentro de las estrategias de algunas aerolíneas que operan en el país está la extensión de sus rutas nacionales e internacionales a lo largo de 2027.",
-      "link": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana",
-      "fecha": "26 Dec 2026, 14:06 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Los OMV alertan por ventajas de Bait y CFE en Altán que amenazan la competencia",
-      "resumen": "La participación de Bait en la infraestructura y la presencia accionaria y comercial de CFE generan preocupación entre los OMV, que temen un acceso desigual a la capacidad y las tarifas mayoristas de …",
-      "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
-      "fecha": "25 Dec 2026, 13:08 hrs"
     },
     {
       "fuente": "Reforma",
