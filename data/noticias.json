@@ -1,7 +1,16 @@
 {
-  "actualizado": "30/12/2026 01:38 hrs",
+  "actualizado": "30/12/2026 09:47 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "México pone orden en su industria exportadora para evitar sospechas de Estados Unidos",
+      "resumen": "Los industriales buscan reforzar la trazabilidad de las mercancías para evitar que EU señale a México como una puerta trasera comercial.",
+      "link": "https://expansion.mx/economia/2026/12/30/mexico-immex-4-0-presion-estados-unidos",
+      "fecha": "30 Dec 2026, 05:50 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Ahorro voluntario en las Afores choca con brecha salarial y educativa, dice Consar",
-      "resumen": "Del total de ahorradores voluntarios, el 42% de los aportantes son mujeres",
-      "link": "https://expansion.mx/economia/2026/12/27/ahorro-voluntario-en-las-afores-choca-con-brecha-salarial-y-educativa-informo-la-consar",
-      "fecha": "27 Dec 2026, 14:00 hrs"
+      "titulo": "Pastelería Ideal empezó con un pequeño expendio en plena guerra y hoy esconde un negocio que alimenta al Valle de México",
+      "resumen": "Casi un siglo después de su fundación, la empresa conserva un esquema de distribución que conecta su establecimiento del Centro Histórico con cientos de vendedores.",
+      "link": "https://expansion.mx/empresas/2026/12/30/pasteleria-ideal-historia-modelo-negocio-centenario",
+      "fecha": "30 Dec 2026, 09:34 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,85 +147,76 @@
       "fecha": "28 Dec 2026, 11:50 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Pastelerías La Esperanza bajo revisión de la STPS por presuntas irregularidades laborales",
-      "resumen": "La dependencia federal coordina con la Secretaría del Trabajo de la CDMX inspecciones en los centros laborales de la cadena, que nació en 1975 y actualmente supera las 100 sucursales.",
-      "link": "https://expansion.mx/empresas/2026/12/28/stps-irregularidades-laborales-pastelerias-la-esperanza",
-      "fecha": "28 Dec 2026, 08:59 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Liga tres años caída en registro patronal",
+      "resumen": "En 32 de los últimos 36 meses cayó el registro de patrones en el IMSS, acumulando 70,440 bajas; micro y pequeñas empresas, las más afectadas",
+      "link": "https://www.reforma.com/liga-tres-anos-caida-en-registro-patronal/ar3340548",
+      "fecha": "30 Dec 2026, 07:06 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Presentan 58 vuelos afectación en Cancún tras ataque a Cuba",
-      "resumen": "Luego del ataque lanzado por EU a Cuba, 58 vuelos se han visto afectados en Cancún, informó el aeropuerto de esa ciudad.",
-      "link": "https://www.reforma.com/presentan-58-vuelos-afectacion-en-cancun-tras-ataque-a-cuba/ar3340335",
-      "fecha": "29 Dec 2026, 16:00 hrs"
+      "titulo": "Endurecerán vigilancia a importadores en 2027",
+      "resumen": "El Gobierno publicó las Reglas Generales de Comercio Exterior 2027, las cuales apretarán la vigilancia en aduanas, incluyendo más embargos.",
+      "link": "https://www.reforma.com/endureceran-vigilancia-a-importadores-en-2027/ar3340478",
+      "fecha": "30 Dec 2026, 07:06 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Retroceden peso y BMV a la espera de minutas de la Fed",
-      "resumen": "El peso se debilitó por tercera jornada seguida a $19.90, mientras que el S&amp;P/BMV IPC cedió un 0.29% a 70 mil 835.82 puntos.",
-      "link": "https://www.reforma.com/retroceden-peso-y-bmv-a-la-espera-de-minutas-de-la-fed/ar3340332",
-      "fecha": "29 Dec 2026, 15:53 hrs"
+      "titulo": "Atribuyen cierre de Cuervo Express a baja turística",
+      "resumen": "Profesor e investigador del CUCEA, Ramón Godínez, considera que el cierre de Cuervo Express se debe a la baja turística que sufrió Jalisco.",
+      "link": "https://www.reforma.com/atribuyen-cierre-de-cuervo-express-a-baja-turistica/ar3340319",
+      "fecha": "29 Dec 2026, 15:45 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Paran tren Jose Cuervo, pero Tequila Express sigue operando",
-      "resumen": "Aunque el tren Jose Cuervo Express ya no operará en 2027, el Tequila Express seguirá funcionando, dijo la Secretaría de Turismo de Jalisco.",
-      "link": "https://www.reforma.com/paran-tren-jose-cuervo-pero-tequila-express-sigue-operando/ar3340271",
-      "fecha": "29 Dec 2026, 14:41 hrs"
+      "titulo": "Acelera México importación de maíz",
+      "resumen": "Entre el 2017 y el 2027, las importaciones de maíz de México habrán crecido cada año 6.2%.",
+      "link": "https://www.reforma.com/acelera-mexico-importacion-de-maiz/ar3340514",
+      "fecha": "30 Dec 2026, 07:13 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Amplía SAT beneficios fiscales para impulsar la formalidad",
-      "resumen": "Con los cambios del Resico, a partir del 1 de enero de 2027, más personas y Mipymes podrán incorporarse a la formalidad, según el SAT.",
-      "link": "https://www.reforma.com/amplia-sat-beneficios-fiscales-para-impulsar-la-formalidad/ar3340144",
-      "fecha": "29 Dec 2026, 11:25 hrs"
+      "titulo": "Desmienten a USTR sus propias cifras",
+      "resumen": "Señalamiento de USTR de que México tiene exceso de capacidad manufacturera, el mismo documento que redactó lo contradice.",
+      "link": "https://www.reforma.com/desmienten-a-ustr-sus-propias-cifras/ar3340516",
+      "fecha": "30 Dec 2026, 07:13 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Reducen porcentaje de exclusión en ingresos de repartidores",
-      "resumen": "Para que los trabajadores de plataformas alcancen el salario mínimo y acceso al IMSS se reducirá el porcentaje de exclusión, según el DOF.",
-      "link": "https://www.reforma.com/reducen-porcentaje-de-exclusion-en-ingresos-de-repartidores/ar3340203",
-      "fecha": "29 Dec 2026, 13:04 hrs"
+      "titulo": "Falló sitio web de la BMV dos días",
+      "resumen": "El sitio de la BMV presentó fallas entre el lunes 28 y el martes 29 de diciembre, día en el que por la tarde-noche volvió a la normalidad.",
+      "link": "https://www.reforma.com/fallo-sitio-web-de-la-bmv-dos-dias/ar3340365",
+      "fecha": "29 Dec 2026, 18:21 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Cuesta de enero podría prolongarse durante 2027.- mayoristas",
-      "resumen": "El alza de los costos de operación del sector abarrotero mayorista prolongaría los efectos de la cuesta de enero en 2027, dijo este sector.",
-      "link": "https://www.reforma.com/cuesta-de-enero-podria-prolongarse-durante-2027-mayoristas/ar3340120",
-      "fecha": "29 Dec 2026, 10:33 hrs"
+      "titulo": "Ven difícil ajustar horarios en pequeños comercios",
+      "resumen": "Los micronegocios no están preparados para reducir la jornada laboral, advierten dueños y representantes del comercio en pequeño.",
+      "link": "https://www.reforma.com/ven-dificil-ajustar-horarios-en-pequenos-comercios/ar3340488",
+      "fecha": "30 Dec 2026, 07:14 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Realizó STPS 34 mil inspecciones laborales",
-      "resumen": "La STPS dijo que hasta noviembre hizo más de 34 mil inspecciones laborales, que involucraron a más de 5 millones de personas trabajadoras.",
-      "link": "https://www.reforma.com/realizo-stps-34-mil-inspecciones-laborales/ar3340208",
-      "fecha": "29 Dec 2026, 13:04 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Eleva Argentina a Dls. 500,000 costo de 'pasaporte dorado'",
-      "resumen": "Argentina elevó a 500 mil dólares el precio de la ciudadanía por inversión, también conocida como \"pasaporte dorado\".",
-      "link": "https://www.reforma.com/eleva-argentina-a-dls-500-000-costo-de-pasaporte-dorado/ar3340171",
-      "fecha": "29 Dec 2026, 12:09 hrs"
+      "titulo": "Desafía jornada corta a áreas de recursos humanos",
+      "resumen": "El recorte de la jornada laboral es un reto para las áreas de RH, ya que deben eficientar procesos sin reducir trabajadores, señaló Rankmi.",
+      "link": "https://www.reforma.com/desafia-jornada-corta-a-areas-de-recursos-humanos/ar3340492",
+      "fecha": "30 Dec 2026, 07:14 hrs"
     }
   ]
 }
