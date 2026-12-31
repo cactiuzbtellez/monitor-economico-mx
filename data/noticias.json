@@ -1,7 +1,16 @@
 {
-  "actualizado": "30/12/2026 20:11 hrs",
+  "actualizado": "31/12/2026 04:14 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El gasto público queda a más de 493,000 millones por debajo de lo aprobado, en el penúltimo mes de 2026",
+      "resumen": "Si bien se redujo el gasto programable, también contribuyó un menor costo por el pago de intereses de la deuda pública.",
+      "link": "https://expansion.mx/economia/2026/12/30/gasto-publico-abajo-aprobado-noviembre-2026-shcp",
+      "fecha": "30 Dec 2026, 19:01 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -67,12 +76,12 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Las empresas sortearán el reto de comprobar operaciones al SAT en 2027",
-      "resumen": "Desde este año, las empresas deben armar una serie de evidencias para demostrar que sus facturas no son falsas, la prueba de fuego será luego de presentar la declaración anual 2026, y pedir saldos a f…",
-      "link": "https://expansion.mx/economia/2026/12/28/empresas-sat-declaracion-2026-materialidad",
-      "fecha": "28 Dec 2026, 17:21 hrs"
+      "titulo": "Tomás Milmo recupera el control de Axtel y prepara una nueva etapa enfocada en conectividad y soluciones de IA",
+      "resumen": "La oferta de 4 Tech Plus permitió al grupo de inversionistas representado por el empresario adquirir 86% de Controladora Axtel y alcanzar, junto con sus socios, cerca de 95% del capital de la compañía…",
+      "link": "https://expansion.mx/empresas/2026/12/30/tomas-milmo-recupera-control-axtel-95-por-ciento-capital",
+      "fecha": "30 Dec 2026, 17:48 hrs"
     },
     {
       "fuente": "Expansión",
@@ -138,22 +147,22 @@
       "fecha": "29 Dec 2026, 12:50 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "El tren de José Cuervo dejará de operar en 2027, pero hay otras alternativas para los turistas",
-      "resumen": "El tren que conectaba a turistas nacionales e internacionales con el Paisaje Agavero concluirá sus operaciones a partir de 2027, mientras la compañía conservará el resto de su oferta turística en Jali…",
-      "link": "https://expansion.mx/empresas/2026/12/29/tren-jose-cuervo-express-termina-recorridos-2027",
-      "fecha": "29 Dec 2026, 10:04 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Caen 62% ingresos de IEPS a gasolinas",
+      "resumen": "La recaudación del IEPS a las gasolinas y el diesel registró una caída de 61.8 por ciento real anual en noviembre, según la SHCP.",
+      "link": "https://www.reforma.com/caen-62-ingresos-de-ieps-a-gasolinas/ar3340840",
+      "fecha": "30 Dec 2026, 16:32 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Caen 62% ingresos de IEPS a gasolinas por estímulos fiscales",
-      "resumen": "La recaudación del IEPS a las gasolinas y el diesel registró una caída de 61.8 por ciento real anual en noviembre, según la SHCP.",
-      "link": "https://www.reforma.com/caen-62-ingresos-de-ieps-a-gasolinas-por-estimulos-fiscales/ar3340840",
-      "fecha": "30 Dec 2026, 16:32 hrs"
+      "titulo": "Advierte IP freno a recuperación económica en 2027",
+      "resumen": "Incertidumbre jurídica, baja confianza empresarial, informalidad e inseguridad, frenan recuperación económica en México, advierte Coparmex.",
+      "link": "https://www.reforma.com/advierte-ip-freno-a-recuperacion-economica-en-2027/ar3340969",
+      "fecha": "30 Dec 2026, 21:16 hrs"
     },
     {
       "fuente": "Reforma",
@@ -168,15 +177,6 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Revelan minutas inclinación de Fed a más alzas de tasas",
-      "resumen": "Mayoría de los responsables de la Fed consideró necesario nuevas alzas en tasas de interés en 2027, dado que la inflación se mantiene alta.",
-      "link": "https://www.reforma.com/revelan-minutas-inclinacion-de-fed-a-mas-alzas-de-tasas/ar3340808",
-      "fecha": "30 Dec 2026, 15:50 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
       "titulo": "Subirán hasta $13 mil multas por no activar Buzón Tributario",
       "resumen": "A partir de 2028, las multas por no activar el Buzón Tributario irán desde 4 mil 340 pesos hasta 13 mil 10 pesos, estipuló el SAT.",
       "link": "https://www.reforma.com/subiran-hasta-13-mil-multas-por-no-activar-buzon-tributario/ar3340811",
@@ -186,19 +186,10 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Ajusta UIF reportes antilavado tras evaluación del GAFI",
-      "resumen": "La UIF ajustó los formatos oficiales con el que los bancos y otros participantes del mercado deben reportar operaciones inusuales.",
-      "link": "https://www.reforma.com/ajusta-uif-reportes-antilavado-tras-evaluacion-del-gafi/ar3340693",
-      "fecha": "30 Dec 2026, 13:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Fijan reglas del Programa de Vivienda para el Bienestar",
-      "resumen": "El Fovissste formalizó las Reglas de Operación del Programa de Vivienda para el Bienestar, según lo publicado en el DOF.",
-      "link": "https://www.reforma.com/fijan-reglas-del-programa-de-vivienda-para-el-bienestar/ar3340658",
-      "fecha": "30 Dec 2026, 13:03 hrs"
+      "titulo": "Revelan minutas inclinación de Fed a más alzas de tasas",
+      "resumen": "Mayoría de los responsables de la Fed consideró necesario nuevas alzas en tasas de interés en 2027, dado que la inflación se mantiene alta.",
+      "link": "https://www.reforma.com/revelan-minutas-inclinacion-de-fed-a-mas-alzas-de-tasas/ar3340808",
+      "fecha": "30 Dec 2026, 15:50 hrs"
     },
     {
       "fuente": "Reforma",
@@ -213,10 +204,19 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Califica de 'retrasados' a humanos jefe de IA de Meta",
-      "resumen": "El director de IA de Meta, Alexandr Wang, calificó al humano como 'retrasado' y 'estúpido' en encuentro privado, según The New York Times.",
-      "link": "https://www.reforma.com/califica-de-retrasados-a-humanos-jefe-de-ia-de-meta/ar3340597",
-      "fecha": "30 Dec 2026, 10:50 hrs"
+      "titulo": "Sufren Uber y Lyft peor año desde 2022",
+      "resumen": "Acciones de Uber y Lyft caen ante temor de que la competencia de la conducción autónoma amenace a los servicios de transporte compartido.",
+      "link": "https://www.reforma.com/sufren-uber-y-lyft-peor-ano-desde-2022/ar3340795",
+      "fecha": "30 Dec 2026, 22:48 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Desafía costo de la IA presupuestos 2027 de empresas",
+      "resumen": "Seis de cada diez empresas en el mundo carecen de una visión completa sobre sus costos de IA, según Capgemini.",
+      "link": "https://www.reforma.com/desafia-costo-de-la-ia-presupuestos-2027-de-empresas/ar3340696",
+      "fecha": "30 Dec 2026, 22:48 hrs"
     }
   ]
 }
