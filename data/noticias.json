@@ -1,5 +1,5 @@
 {
-  "actualizado": "30/12/2026 15:49 hrs",
+  "actualizado": "30/12/2026 20:11 hrs",
   "total": 24,
   "noticias": [
     {
@@ -150,6 +150,42 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Caen 62% ingresos de IEPS a gasolinas por estímulos fiscales",
+      "resumen": "La recaudación del IEPS a las gasolinas y el diesel registró una caída de 61.8 por ciento real anual en noviembre, según la SHCP.",
+      "link": "https://www.reforma.com/caen-62-ingresos-de-ieps-a-gasolinas-por-estimulos-fiscales/ar3340840",
+      "fecha": "30 Dec 2026, 16:32 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Confirman salida de pollo del Pacic y retoma arancel",
+      "resumen": "Al quedar fuera del Pacic las importaciones de pollo de países sin acuerdo comercial no serán liberadas del pago de aranceles, según el DOF.",
+      "link": "https://www.reforma.com/confirman-salida-de-pollo-del-pacic-y-retoma-arancel/ar3340827",
+      "fecha": "30 Dec 2026, 16:10 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Revelan minutas inclinación de Fed a más alzas de tasas",
+      "resumen": "Mayoría de los responsables de la Fed consideró necesario nuevas alzas en tasas de interés en 2027, dado que la inflación se mantiene alta.",
+      "link": "https://www.reforma.com/revelan-minutas-inclinacion-de-fed-a-mas-alzas-de-tasas/ar3340808",
+      "fecha": "30 Dec 2026, 15:50 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Subirán hasta $13 mil multas por no activar Buzón Tributario",
+      "resumen": "A partir de 2028, las multas por no activar el Buzón Tributario irán desde 4 mil 340 pesos hasta 13 mil 10 pesos, estipuló el SAT.",
+      "link": "https://www.reforma.com/subiran-hasta-13-mil-multas-por-no-activar-buzon-tributario/ar3340811",
+      "fecha": "30 Dec 2026, 15:50 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Ajusta UIF reportes antilavado tras evaluación del GAFI",
       "resumen": "La UIF ajustó los formatos oficiales con el que los bancos y otros participantes del mercado deben reportar operaciones inusuales.",
       "link": "https://www.reforma.com/ajusta-uif-reportes-antilavado-tras-evaluacion-del-gafi/ar3340693",
@@ -168,55 +204,19 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Frustra Anthropic intentos de hackeo",
+      "resumen": "Anthropic detectó y frustró intentos de intrusión en sus sistemas similares a los revelados por Google, reveló una fuente.",
+      "link": "https://www.reforma.com/frustra-anthropic-intentos-de-hackeo/ar3340805",
+      "fecha": "30 Dec 2026, 15:50 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Califica de 'retrasados' a humanos jefe de IA de Meta",
       "resumen": "El director de IA de Meta, Alexandr Wang, calificó al humano como 'retrasado' y 'estúpido' en encuentro privado, según The New York Times.",
       "link": "https://www.reforma.com/califica-de-retrasados-a-humanos-jefe-de-ia-de-meta/ar3340597",
       "fecha": "30 Dec 2026, 10:50 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Utilizó SpaceX IA de Anthropic para entrenar a Grok.- NYT",
-      "resumen": "En secreto, SpaceX utilizó la IA de Anthropic para entrenar a su chatbot Grok, según The New York Times.",
-      "link": "https://www.reforma.com/utilizo-spacex-ia-de-anthropic-para-entrenar-a-grok-nyt/ar3340680",
-      "fecha": "30 Dec 2026, 13:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Pagará Snap 500 mdd y ajustará plataforma",
-      "resumen": "Snap pagará 500 mdd para resolver las demandas de los estados de EU, que alegaban que su plataforma de redes volvía adictos a los niños.",
-      "link": "https://www.reforma.com/pagara-snap-500-mdd-y-ajustara-plataforma/ar3340690",
-      "fecha": "30 Dec 2026, 13:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Cerrarán bancos el primero de enero",
-      "resumen": "El viernes 1 de enero las sucursales de bancos cerrarán operación por el festivo de Año Nuevo, informó la ABM.",
-      "link": "https://www.reforma.com/cerraran-bancos-el-primero-de-enero/ar3340650",
-      "fecha": "30 Dec 2026, 13:03 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Caen acciones de Kering tras menosprecio de CEO a clientes",
-      "resumen": "Acciones de Kering caían 3% tras declaraciones del CEO, Luca de Meo, menospreciando a los clientes de la marca de lujo.",
-      "link": "https://www.reforma.com/caen-acciones-de-kering-tras-menosprecio-de-ceo-a-clientes/ar3340615",
-      "fecha": "30 Dec 2026, 13:06 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Obligará CNBV a bancos a revelar riesgos de sostenibilidad",
-      "resumen": "Los bancos deberán revelar información sobre riesgos financieros relacionados con la sostenibilidad y cambio climático, según CNBV.",
-      "link": "https://www.reforma.com/obligara-cnbv-a-bancos-a-revelar-riesgos-de-sostenibilidad/ar3340678",
-      "fecha": "30 Dec 2026, 13:06 hrs"
     }
   ]
 }
