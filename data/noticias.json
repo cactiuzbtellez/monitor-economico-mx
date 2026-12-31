@@ -1,7 +1,34 @@
 {
-  "actualizado": "31/12/2026 04:14 hrs",
+  "actualizado": "31/12/2026 12:25 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Trump pone arancel de 15% al cobre refinado, un negocio pequeño pero al alza para México",
+      "resumen": "Las exportaciones mexicanas de los productos de cobre que EU gravará en 2027 crecieron 240.5% anual entre enero y octubre.",
+      "link": "https://expansion.mx/economia/2026/12/31/trump-aranceles-cobre-refinado-mexico-2027",
+      "fecha": "31 Dec 2026, 09:06 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Gasolinas iniciarán 2027 sin subsidios, mientras el diésel tendrá descuento en su impuesto IEPS",
+      "resumen": "Del 1 al 8 de enero de 2027, Hacienda no otorgará subsidios al IEPS que se cobra a las gasolinas Magna y Premium, por lo que cobrará el 100% de las nuevas cuotas recién actualizadas por inflación.",
+      "link": "https://expansion.mx/economia/2026/12/31/gasolina-subsidios-ieps-impuestos-diesel-enero-2027",
+      "fecha": "31 Dec 2026, 06:36 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El SAT se aleja de su meta de recaudación del 2026, queda a más de medio billón de distancia en noviembre",
+      "resumen": "Un menor ritmo en la recaudación del ISR, de los ingresos por importación y del IEPS a gasolinas le pusieron el pie al fisco para lograr la meta de fin de año",
+      "link": "https://expansion.mx/economia/2026/12/31/sat-recaudacion-se-aleja-meta-2026",
+      "fecha": "31 Dec 2026, 05:50 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -49,30 +76,21 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Contribuyentes esperan de 1 a 10 días para una cita con el SAT",
-      "resumen": "De acuerdo con el SAT, este lapso de espera obedece a un promedio de 93% registrado en el Semáforo de Disponibilidad de Citas durante 2026.",
-      "link": "https://expansion.mx/economia/2026/12/29/sat-tiempo-espera-cita-2026",
-      "fecha": "29 Dec 2026, 15:21 hrs"
+      "titulo": "Cualquier auto puede incendiarse, pero apagar uno eléctrico toma más tiempo: un ingeniero explica por qué",
+      "resumen": "Jacobo Mitrani, preparador del Tesla que participó en la Carrera Panamericana 2026, explica por qué se necesitan equipos especiales para contener el fuego de un vehículo eléctrico.",
+      "link": "https://expansion.mx/empresas/2026/12/31/cualquier-auto-puede-incendiarse-pero-apagar-uno-electrico-toma-mas-tiempo-un-ingeniero-explica-por-que",
+      "fecha": "31 Dec 2026, 11:22 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Ron, puros y medicamentos, lo que México aún compra a Cuba",
-      "resumen": "Cuba representa apenas el 0.01% de las exportaciones mexicanas, mientras sus productos más emblemáticos conservan espacio en el mercado nacional.",
-      "link": "https://expansion.mx/economia/2026/12/29/que-compra-mexico-a-cuba-comercio-exterior",
-      "fecha": "29 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "El gobierno extiende un año más el IVA de 8% en fronteras norte y sur",
-      "resumen": "En 2027, el Impuesto al Valor Agregado (IVA) en las fronteras norte y sur será la mitad, de lo que se paga en el resto del país: 16%, confirmó Presidencia en el Diario Oficial de la Federación.",
-      "link": "https://expansion.mx/economia/2026/12/28/iva-8-frontera-sur-norte-2027-decreto-dof",
-      "fecha": "28 Dec 2026, 20:33 hrs"
+      "titulo": "Con una firma, Trump le cierra las puertas de EU a los autos chinos hasta 2042 y desata un nuevo choque con Pekín",
+      "resumen": "La legislación también restringe la fabricación y venta de tecnologías vinculadas con China, mientras legisladores de ambos partidos defienden la protección de la industria automotriz estadounidense.",
+      "link": "https://expansion.mx/empresas/2026/12/31/trump-firma-ley-prohibe-autos-chinos-en-eu-hasta-2042",
+      "fecha": "31 Dec 2026, 11:16 hrs"
     },
     {
       "fuente": "Expansión",
@@ -129,94 +147,76 @@
       "fecha": "29 Dec 2026, 16:06 hrs"
     },
     {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Los fabricantes de autos eléctricos dejarán atrás cuatro tipos de cargadores y apuntan a dos estándares a partir de 2027",
-      "resumen": "La llegada de marcas chinas modifica el mapa de carga en el país. Ahora, las automotrices buscan alinear sus vehículos con los conectores que tendrán mayor disponibilidad y velocidad de carga.",
-      "link": "https://expansion.mx/empresas/2026/12/29/dos-estandares-carga-autos-electricos-mexico-gbt-nacs-2027",
-      "fecha": "29 Dec 2026, 12:52 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La conectividad aérea incentiva la competitividad del norte de México",
-      "resumen": "Según datos de Aeroméxico, los vuelos a destinos estratégicos resultan determinantes para  estrechar las alianzas corporativas y expandir los negocios.",
-      "link": "https://expansion.mx/empresas/2026/12/29/la-conectividad-aerea-incentiva-la-competitividad-del-norte-de-mexico",
-      "fecha": "29 Dec 2026, 12:50 hrs"
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
+      "titulo": "Anuncia Trump arancel de 15% a las importaciones de cobre",
+      "resumen": "Trump impuso un arancel de 15 por ciento a las importaciones de cobre refinado a partir de enero de 2027, medida que disparó los precios.",
+      "link": "https://www.reforma.com/anuncia-trump-arancel-de-15-a-las-importaciones-de-cobre/ar3341108",
+      "fecha": "31 Dec 2026, 10:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Caen 62% ingresos de IEPS a gasolinas",
-      "resumen": "La recaudación del IEPS a las gasolinas y el diesel registró una caída de 61.8 por ciento real anual en noviembre, según la SHCP.",
-      "link": "https://www.reforma.com/caen-62-ingresos-de-ieps-a-gasolinas/ar3340840",
-      "fecha": "30 Dec 2026, 16:32 hrs"
+      "titulo": "Impulsa a mineras arancel al cobre; sube GMéxico 5%",
+      "resumen": "Acciones de Grupo México y otras mineras subían luego de que Trump, anunció un arancel dle 15% a las importaciones de cobre refinado.",
+      "link": "https://www.reforma.com/impulsa-a-mineras-arancel-al-cobre-sube-gmexico-5/ar3341107",
+      "fecha": "31 Dec 2026, 10:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Advierte IP freno a recuperación económica en 2027",
-      "resumen": "Incertidumbre jurídica, baja confianza empresarial, informalidad e inseguridad, frenan recuperación económica en México, advierte Coparmex.",
-      "link": "https://www.reforma.com/advierte-ip-freno-a-recuperacion-economica-en-2027/ar3340969",
-      "fecha": "30 Dec 2026, 21:16 hrs"
+      "titulo": "Firma Trump ley que prohíbe autos chinos en EU por 15 años",
+      "resumen": "Trump firmó un proyecto de ley que prohibirá los vehículos chinos en Estados Unidos durante al menos 15 años.",
+      "link": "https://www.reforma.com/firma-trump-ley-que-prohibe-autos-chinos-en-eu-por-15-anos/ar3341104",
+      "fecha": "31 Dec 2026, 10:08 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Confirman salida de pollo del Pacic y retoma arancel",
-      "resumen": "Al quedar fuera del Pacic las importaciones de pollo de países sin acuerdo comercial no serán liberadas del pago de aranceles, según el DOF.",
-      "link": "https://www.reforma.com/confirman-salida-de-pollo-del-pacic-y-retoma-arancel/ar3340827",
-      "fecha": "30 Dec 2026, 16:10 hrs"
+      "titulo": "Cuestan las uvas para Año Nuevo el doble que en 2025",
+      "resumen": "La tradición de los 12 deseos se encareció: las uvas para despedir 2026 y recibir 2027 cuestan hasta 107 por ciento más que hace un año.",
+      "link": "https://www.reforma.com/cuestan-las-uvas-para-ano-nuevo-el-doble-que-en-2025/ar3340960",
+      "fecha": "31 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Subirán hasta $13 mil multas por no activar Buzón Tributario",
-      "resumen": "A partir de 2028, las multas por no activar el Buzón Tributario irán desde 4 mil 340 pesos hasta 13 mil 10 pesos, estipuló el SAT.",
-      "link": "https://www.reforma.com/subiran-hasta-13-mil-multas-por-no-activar-buzon-tributario/ar3340811",
-      "fecha": "30 Dec 2026, 15:50 hrs"
+      "titulo": "Sufre oro su peor pérdida anual desde 2013",
+      "resumen": "El oro sufre su peor pérdida anual desde 2013 por temor a alzas de tasas de la Fed.",
+      "link": "https://www.reforma.com/sufre-oro-su-peor-perdida-anual-desde-2013/ar3341213",
+      "fecha": "31 Dec 2026, 12:16 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Revelan minutas inclinación de Fed a más alzas de tasas",
-      "resumen": "Mayoría de los responsables de la Fed consideró necesario nuevas alzas en tasas de interés en 2027, dado que la inflación se mantiene alta.",
-      "link": "https://www.reforma.com/revelan-minutas-inclinacion-de-fed-a-mas-alzas-de-tasas/ar3340808",
-      "fecha": "30 Dec 2026, 15:50 hrs"
+      "titulo": "Transforma generación Z mercado de bebidas alcohólicas",
+      "resumen": "Los hábitos de consumo de los centennials han cambiado el mercado del vino, cuyas ventas caen mientras crecen las bebidas listas para tomar.",
+      "link": "https://www.reforma.com/transforma-generacion-z-mercado-de-bebidas-alcoholicas/ar3340958",
+      "fecha": "31 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Frustra Anthropic intentos de hackeo",
-      "resumen": "Anthropic detectó y frustró intentos de intrusión en sus sistemas similares a los revelados por Google, reveló una fuente.",
-      "link": "https://www.reforma.com/frustra-anthropic-intentos-de-hackeo/ar3340805",
-      "fecha": "30 Dec 2026, 15:50 hrs"
+      "titulo": "Vivimos días de 32 horas y nuestro cerebro se agota",
+      "resumen": "Pasamos más tiempo usando tecnología; si sumamos el tiempo dedicado a dormir y actividades no digitales el resultado es un día de 32 horas.",
+      "link": "https://www.reforma.com/vivimos-dias-de-32-horas-y-nuestro-cerebro-se-agota/ar3340884",
+      "fecha": "31 Dec 2026, 05:02 hrs"
     },
     {
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Sufren Uber y Lyft peor año desde 2022",
-      "resumen": "Acciones de Uber y Lyft caen ante temor de que la competencia de la conducción autónoma amenace a los servicios de transporte compartido.",
-      "link": "https://www.reforma.com/sufren-uber-y-lyft-peor-ano-desde-2022/ar3340795",
-      "fecha": "30 Dec 2026, 22:48 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Desafía costo de la IA presupuestos 2027 de empresas",
-      "resumen": "Seis de cada diez empresas en el mundo carecen de una visión completa sobre sus costos de IA, según Capgemini.",
-      "link": "https://www.reforma.com/desafia-costo-de-la-ia-presupuestos-2027-de-empresas/ar3340696",
-      "fecha": "30 Dec 2026, 22:48 hrs"
+      "titulo": "2026: Lo más destacado en el mundo de los negocios",
+      "resumen": "Repasa los eventos que marcaron la agenda del mundo empresarial en 2026.",
+      "link": "https://www.reforma.com/2026-lo-mas-destacado-en-el-mundo-de-los-negocios/ar3340215",
+      "fecha": "31 Dec 2026, 05:02 hrs"
     }
   ]
 }
