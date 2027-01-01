@@ -1,7 +1,43 @@
 {
-  "actualizado": "31/12/2026 17:59 hrs",
+  "actualizado": "01/01/2027 00:31 hrs",
   "total": 24,
   "noticias": [
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Trump abre la puerta a menores aranceles automotrices con un guiño al T-MEC",
+      "resumen": "La Casa Blanca condiciona el alivio arancelario a nuevas inversiones en territorio estadounidense y mayores compras de componentes locales.",
+      "link": "https://expansion.mx/economia/2026/12/31/trump-menores-aranceles-automotrices-tmec",
+      "fecha": "31 Dec 2026, 16:13 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Trump pone arancel de 15% al cobre refinado, un negocio pequeño pero al alza para México",
+      "resumen": "Las exportaciones mexicanas de los productos de cobre que EU gravará en 2027 crecieron 240.5% anual entre enero y octubre.",
+      "link": "https://expansion.mx/economia/2026/12/31/trump-aranceles-cobre-refinado-mexico-2027",
+      "fecha": "31 Dec 2026, 09:06 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "Gasolinas iniciarán 2027 sin subsidios, mientras el diésel tendrá descuento en su impuesto IEPS",
+      "resumen": "Del 1 al 8 de enero de 2027, Hacienda no otorgará subsidios al IEPS que se cobra a las gasolinas Magna y Premium, por lo que cobrará el 100% de las nuevas cuotas recién actualizadas por inflación.",
+      "link": "https://expansion.mx/economia/2026/12/31/gasolina-subsidios-ieps-impuestos-diesel-enero-2027",
+      "fecha": "31 Dec 2026, 06:36 hrs"
+    },
+    {
+      "fuente": "Expansión",
+      "seccion": "Economía",
+      "color": "#C8102E",
+      "titulo": "El SAT se aleja de su meta de recaudación del 2026, queda a más de medio billón de distancia en noviembre",
+      "resumen": "Un menor ritmo en la recaudación del ISR, de los ingresos por importación y del IEPS a gasolinas le pusieron el pie al fisco para lograr la meta de fin de año",
+      "link": "https://expansion.mx/economia/2026/12/31/sat-recaudacion-se-aleja-meta-2026",
+      "fecha": "31 Dec 2026, 05:50 hrs"
+    },
     {
       "fuente": "Expansión",
       "seccion": "Economía",
@@ -40,39 +76,30 @@
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "México pone orden en su industria exportadora para evitar sospechas de Estados Unidos",
-      "resumen": "Los industriales buscan reforzar la trazabilidad de las mercancías para evitar que EU señale a México como una puerta trasera comercial.",
-      "link": "https://expansion.mx/economia/2026/12/30/mexico-immex-4-0-presion-estados-unidos",
-      "fecha": "30 Dec 2026, 05:50 hrs"
+      "titulo": "Producción de camiones crece 17%: asiáticas y estadounidenses llevan la delantera",
+      "resumen": "El escenario con el que cierra este año la industria luce muy diferente al de cuando inició 2026 y la producción cayó en poco más de la mitad.",
+      "link": "https://expansion.mx/empresas/2026/12/31/produccion-camiones-crece-mexico-asiaticas-y-estadounidenses",
+      "fecha": "31 Dec 2026, 14:22 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Contribuyentes esperan de 1 a 10 días para una cita con el SAT",
-      "resumen": "De acuerdo con el SAT, este lapso de espera obedece a un promedio de 93% registrado en el Semáforo de Disponibilidad de Citas durante 2026.",
-      "link": "https://expansion.mx/economia/2026/12/29/sat-tiempo-espera-cita-2026",
-      "fecha": "29 Dec 2026, 15:21 hrs"
+      "titulo": "Cualquier auto puede incendiarse, pero apagar uno eléctrico toma más tiempo: un ingeniero explica por qué",
+      "resumen": "Jacobo Mitrani, preparador del Tesla que participó en la Carrera Panamericana 2026, explica por qué se necesitan equipos especiales para contener el fuego de un vehículo eléctrico.",
+      "link": "https://expansion.mx/empresas/2026/12/31/cualquier-auto-puede-incendiarse-pero-apagar-uno-electrico-toma-mas-tiempo-un-ingeniero-explica-por-que",
+      "fecha": "31 Dec 2026, 11:22 hrs"
     },
     {
       "fuente": "Expansión",
-      "seccion": "Economía",
+      "seccion": "Empresas",
       "color": "#C8102E",
-      "titulo": "Ron, puros y medicamentos, lo que México aún compra a Cuba",
-      "resumen": "Cuba representa apenas el 0.01% de las exportaciones mexicanas, mientras sus productos más emblemáticos conservan espacio en el mercado nacional.",
-      "link": "https://expansion.mx/economia/2026/12/29/que-compra-mexico-a-cuba-comercio-exterior",
-      "fecha": "29 Dec 2026, 05:55 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Economía",
-      "color": "#C8102E",
-      "titulo": "El gobierno extiende un año más el IVA de 8% en fronteras norte y sur",
-      "resumen": "En 2027, el Impuesto al Valor Agregado (IVA) en las fronteras norte y sur será la mitad, de lo que se paga en el resto del país: 16%, confirmó Presidencia en el Diario Oficial de la Federación.",
-      "link": "https://expansion.mx/economia/2026/12/28/iva-8-frontera-sur-norte-2027-decreto-dof",
-      "fecha": "28 Dec 2026, 20:33 hrs"
+      "titulo": "Con una firma, Trump le cierra las puertas de EU a los autos chinos hasta 2042 y desata un nuevo choque con Pekín",
+      "resumen": "La legislación también restringe la fabricación y venta de tecnologías vinculadas con China, mientras legisladores de ambos partidos defienden la protección de la industria automotriz estadounidense.",
+      "link": "https://expansion.mx/empresas/2026/12/31/trump-firma-ley-prohibe-autos-chinos-en-eu-hasta-2042",
+      "fecha": "31 Dec 2026, 11:16 hrs"
     },
     {
       "fuente": "Expansión",
@@ -118,33 +145,6 @@
       "resumen": "Casi un siglo después de su fundación, la empresa conserva un esquema de distribución que conecta su establecimiento del Centro Histórico con cientos de vendedores.",
       "link": "https://expansion.mx/empresas/2026/12/30/pasteleria-ideal-historia-modelo-negocio-centenario",
       "fecha": "30 Dec 2026, 09:34 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Pemex enfrenta más de 20 incidentes en 2026 y aumenta 106% su índice de gravedad",
-      "resumen": "El derrame en el Golfo de México, una fuga de gas activa durante 150 días en Veracruz y los incendios en Dos Bocas marcaron un año en el que la seguridad industrial volvió a ser una asignatura pendien…",
-      "link": "https://expansion.mx/empresas/2026/12/29/pemex-accidentes-derrames-incendios-2026",
-      "fecha": "29 Dec 2026, 16:06 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "Los fabricantes de autos eléctricos dejarán atrás cuatro tipos de cargadores y apuntan a dos estándares a partir de 2027",
-      "resumen": "La llegada de marcas chinas modifica el mapa de carga en el país. Ahora, las automotrices buscan alinear sus vehículos con los conectores que tendrán mayor disponibilidad y velocidad de carga.",
-      "link": "https://expansion.mx/empresas/2026/12/29/dos-estandares-carga-autos-electricos-mexico-gbt-nacs-2027",
-      "fecha": "29 Dec 2026, 12:52 hrs"
-    },
-    {
-      "fuente": "Expansión",
-      "seccion": "Empresas",
-      "color": "#C8102E",
-      "titulo": "La conectividad aérea incentiva la competitividad del norte de México",
-      "resumen": "Según datos de Aeroméxico, los vuelos a destinos estratégicos resultan determinantes para  estrechar las alianzas corporativas y expandir los negocios.",
-      "link": "https://expansion.mx/empresas/2026/12/29/la-conectividad-aerea-incentiva-la-competitividad-del-norte-de-mexico",
-      "fecha": "29 Dec 2026, 12:50 hrs"
     },
     {
       "fuente": "Reforma",
