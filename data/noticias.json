@@ -1,5 +1,5 @@
 {
-  "actualizado": "01/01/2027 15:58 hrs",
+  "actualizado": "01/01/2027 20:33 hrs",
   "total": 24,
   "noticias": [
     {
@@ -150,6 +150,15 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
+      "titulo": "Despide BMV 2026 con alza anual de 9.69%",
+      "resumen": "La Bolsa Mexicana de Valores (BMV) cerró 2026 con una alza anual de 9.69% y en el nivel de 70 mil 558 unidades.",
+      "link": "https://www.reforma.com/despide-bmv-2026-con-alza-anual-de-9-69/ar3341729",
+      "fecha": "01 Jan 2027, 19:02 hrs"
+    },
+    {
+      "fuente": "Reforma",
+      "seccion": "Negocios",
+      "color": "#2563EB",
       "titulo": "Quiere EU atraer inversiones con reducción de aranceles",
       "resumen": "Gobierno de Estados Unidos firmó una proclamación para reducir a 10% el arancel sobre las importaciones de automóviles.",
       "link": "https://www.reforma.com/quiere-eu-atraer-inversiones-con-reduccion-de-aranceles/ar3341637",
@@ -168,9 +177,9 @@
       "fuente": "Reforma",
       "seccion": "Negocios",
       "color": "#2563EB",
-      "titulo": "Obligan a gasolineras a aceptar pagos digitales en 2027",
+      "titulo": "Empezarán pagos digitales en gasolinerías en julio",
       "resumen": "CNE informó mediante el DOF que todas las gasolineras del País deberán habilitar pagos digitales durante el primer semestre de 2027.",
-      "link": "https://www.reforma.com/obligan-a-gasolineras-a-aceptar-pagos-digitales-en-2027/ar3341572",
+      "link": "https://www.reforma.com/empezaran-pagos-digitales-en-gasolinerias-en-julio/ar3341572",
       "fecha": "01 Jan 2027, 13:02 hrs"
     },
     {
@@ -208,15 +217,6 @@
       "resumen": "Los conflictos bélicos en Latinoamérica y Medio Oriente dominaron la agenda de Washington, lo que repercutió a México.",
       "link": "https://www.reforma.com/desvia-conflicto-en-cuba-atencion-comercial/ar3341396",
       "fecha": "01 Jan 2027, 09:30 hrs"
-    },
-    {
-      "fuente": "Reforma",
-      "seccion": "Negocios",
-      "color": "#2563EB",
-      "titulo": "Revela GNP Seguros hackeo",
-      "resumen": "GNP Seguros informó ayer que identificó un incidente de seguridad de la información, que ya notificó a las autoridades.",
-      "link": "https://www.reforma.com/revela-gnp-seguros-hackeo/ar3341493",
-      "fecha": "01 Jan 2027, 09:33 hrs"
     }
   ]
 }
